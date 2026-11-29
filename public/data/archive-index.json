@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 81472006,
+    "published_date": "2026-11-29",
+    "article_title": "Carmen de la Torre",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a Spanish poet manage to become an expert and published author dedicated entirely to the traditional Spanish cloak?"
+  },
+  {
+    "wikipedia_page_id": 62883266,
+    "published_date": "2026-11-29",
+    "article_title": "Anglican Church of the Annunciation, Broome",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Built during an economic boom funded by pearl-diving, this historic Western Australian church houses a 250-kilogram bronze bell donated by a commercial diving rival."
+  },
+  {
+    "wikipedia_page_id": 62790901,
+    "published_date": "2026-11-29",
+    "article_title": "Ren (South Korean singer)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Breaking traditional K-pop styling norms from day one, Ren carved an unconventional path through boundary-pushing theatrical roles and acclaimed solo artistry."
+  },
+  {
+    "wikipedia_page_id": 62603022,
+    "published_date": "2026-11-29",
+    "article_title": "David Wynn",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A routine license plate check on a quiet night tragically ended the life of a Canadian officer and sparked a national legislative battle over bail reform."
+  },
+  {
+    "wikipedia_page_id": 62307607,
+    "published_date": "2026-11-29",
+    "article_title": "The Bunyip (musical)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before modern blockbusters, an early 20th-century Australian pantomime featured a live on-stage magical transformation of a princess into a mythical bunyip."
+  },
+  {
+    "wikipedia_page_id": 60215752,
+    "published_date": "2026-11-29",
+    "article_title": "K-116 (Kansas highway)",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Long before official numbers guided drivers across Kansas, the asphalt beneath K-116 was already trodden by adventurous travelers navigating informal auto trails like the Southwest Trail."
+  },
+  {
+    "wikipedia_page_id": 58581778,
+    "published_date": "2026-11-29",
+    "article_title": "Mount St Marys College and Convent",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Originally conceived as a peaceful mountain sanctuary for exhausted nuns, Mount St Mary's ultimately became a crucial wartime refuge sheltering evacuees from Sydney Harbour and bushfire victims."
+  },
+  {
+    "wikipedia_page_id": 54340741,
+    "published_date": "2026-11-29",
+    "article_title": "Ayako Sakuramoto",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Elite Japanese badminton player Ayako Sakuramoto recorded a staggering smash speed of 467.5 km/h, obliterating previous female performance marks."
+  },
+  {
+    "wikipedia_page_id": 51839424,
+    "published_date": "2026-11-29",
+    "article_title": "2017 San Francisco Giants season",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Even the best-laid preseason plans can completely unravel when a wave of catastrophic injuries and a historic slump collide."
+  },
+  {
+    "wikipedia_page_id": 51631439,
+    "published_date": "2026-11-29",
+    "article_title": "Cheryl Glass",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a pioneering professional racing driver, Cheryl Glass funded her early racing career at age nine by building and selling high-end ceramic dolls."
+  },
+  {
+    "wikipedia_page_id": 48628666,
+    "published_date": "2026-11-29",
+    "article_title": "Andrea Lodovichetti",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Discover how an Italian director swept 30 international awards with a single thesis film judged by Spike Lee."
+  },
+  {
+    "wikipedia_page_id": 46325085,
+    "published_date": "2026-11-29",
+    "article_title": "Serhiy Podolynsky",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Long before modern green economics, a 19th-century Ukrainian visionary merged Karl Marx with thermodynamics to prove that human labor is actually captured solar energy."
+  },
+  {
+    "wikipedia_page_id": 44115169,
+    "published_date": "2026-11-29",
+    "article_title": "Rayagada Autonomous College, Rayagada",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Established in 1966 before transitioning across multiple university affiliations, Rayagada Autonomous College has stood as a vital educational anchor in Odisha for nearly six decades."
+  },
+  {
+    "wikipedia_page_id": 43697303,
+    "published_date": "2026-11-29",
+    "article_title": "Shin Seung-chan",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did an elite South Korean badminton player manage to dominate international podiums while simultaneously balancing a rigorous university schedule?"
+  },
+  {
+    "wikipedia_page_id": 38698383,
+    "published_date": "2026-11-29",
+    "article_title": "Banzendorf",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Founded in medieval times and repeatedly ravaged by war, fire, and plague, this small German village survived centuries of shifting feudal powers to become a resilient rural community."
+  },
+  {
+    "wikipedia_page_id": 36652199,
+    "published_date": "2026-11-29",
+    "article_title": "Vend (software)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Discover how a cloud-based retail startup from New Zealand leveraged browser technology to keep stores selling even when the internet went completely dark."
+  },
+  {
+    "wikipedia_page_id": 29829005,
+    "published_date": "2026-11-29",
+    "article_title": "Kasagami-Kurohae Station",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Discover the quirky Japanese railway station that temporarily rebranded its name to mean 'hair grows black' through a clever marketing stunt."
+  },
+  {
+    "wikipedia_page_id": 27683146,
+    "published_date": "2026-11-29",
+    "article_title": "African Cats",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "A single nature documentary about the African savannah managed to directly save 50,000 acres of vital wildlife land through its ticket sales."
+  },
+  {
+    "wikipedia_page_id": 24373757,
+    "published_date": "2026-11-29",
+    "article_title": "They Learned About Women",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before color cinema became the industry standard, this 1930 musical snuck a vibrant Technicolor sequence into an otherwise black-and-white feature."
+  },
+  {
+    "wikipedia_page_id": 23010561,
+    "published_date": "2026-11-29",
+    "article_title": "John Monash Science School",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What happens when a top-tier university teams up with a government to build a futuristic high school right on a university campus?"
+  },
+  {
+    "wikipedia_page_id": 18360781,
+    "published_date": "2026-11-29",
+    "article_title": "Michel Bégon (naturalist)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A 17th-century French colonial bureaucrat immortalized his own name not through politics or war, but by funding the discovery of a vibrant tropical flower."
+  },
+  {
+    "wikipedia_page_id": 15344275,
+    "published_date": "2026-11-29",
+    "article_title": "Roman Catholic Diocese of Soroti",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "When early European missionaries first arrived in Teso, Uganda in 1903, locals initially thought they were wasting their time because they had never heard of praying."
+  },
+  {
+    "wikipedia_page_id": 12403809,
+    "published_date": "2026-11-29",
+    "article_title": "Vázquez de Coronado (canton)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the Vázquez de Coronado canton spans volcanic highlands and fierce historical rebellions, yet takes its name from a governor who was nephew to a famous explorer?"
+  },
+  {
+    "wikipedia_page_id": 11321665,
+    "published_date": "2026-11-29",
+    "article_title": "130 53 TK",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Hidden deep inside Finnish bedrock, the 130 53 TK turret cannon can hurl shells up to 40 kilometers with lethal precision."
+  },
+  {
+    "wikipedia_page_id": 8941504,
+    "published_date": "2026-11-29",
+    "article_title": "Raymond A. Price",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Discover how a single Canadian geologist profoundly shaped our understanding of mountain formation, nuclear waste safety, and global climate change."
+  },
+  {
+    "wikipedia_page_id": 8903291,
+    "published_date": "2026-11-29",
+    "article_title": "Pier Terrace, West Bay",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Discover how a rejected resort development plan inadvertently birthed one of the most significant early works of Arts and Crafts architecture."
+  },
+  {
+    "wikipedia_page_id": 8514137,
+    "published_date": "2026-11-29",
+    "article_title": "Redfern Park Speech",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "For the first time in Australian history, a sitting Prime Minister looked his nation in the eye and uttered three transformative words: 'It was we who did the dispossessing.'"
+  },
+  {
+    "wikipedia_page_id": 7378102,
+    "published_date": "2026-11-29",
+    "article_title": "Precious (Chanté Moore album)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before dropping her acclaimed debut album, Chanté Moore had an entire Warner Bros. project completely shelved at age 19."
+  },
+  {
+    "wikipedia_page_id": 6256196,
+    "published_date": "2026-11-29",
+    "article_title": "Kubuś",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Built completely from scratch in just 13 days during the Warsaw Uprising, a civilian truck was transformed into a fearsome improvised armored car named after a beloved children's character."
+  },
+  {
+    "wikipedia_page_id": 5801035,
+    "published_date": "2026-11-29",
+    "article_title": "Follistatin",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What if a single protein in your body held the hidden key to unlocking radical muscle growth while simultaneously influencing complex metabolic diseases?"
+  },
+  {
+    "wikipedia_page_id": 5630116,
+    "published_date": "2026-11-29",
+    "article_title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe (video game)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before movie tie-in games became notorious for rushed mediocrity, the 2005 Narnia game actually managed to ship over 2 million copies while retaining original film voice actors."
+  },
+  {
+    "wikipedia_page_id": 4141384,
+    "published_date": "2026-11-29",
+    "article_title": "Glamoč",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Once known under the Ottoman Empire as 'White town', Glamoč holds layers of ancient Illyrian, Roman, and medieval history buried beneath its mountain-ringed fields."
+  },
+  {
+    "wikipedia_page_id": 4077338,
+    "published_date": "2026-11-29",
+    "article_title": "Big Bertha (character)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ashley Crawford lives a double life as a high-fashion slim model in Milwaukee and a bulletproof superhero who manipulates her own body mass."
+  },
+  {
+    "wikipedia_page_id": 3261260,
+    "published_date": "2026-11-29",
+    "article_title": "Paititi",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Deep within the dense Amazonian rainforests lies Paititi, a legendary Incan golden refuge that has lured explorers to their disappearances for centuries."
+  },
+  {
+    "wikipedia_page_id": 3232491,
+    "published_date": "2026-11-29",
+    "article_title": "B. Virtanen",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Meet the ultimate everyday underdog whose first name is hidden from readers because it is simply too humiliating to bear."
+  },
+  {
+    "wikipedia_page_id": 3155969,
+    "published_date": "2026-11-29",
+    "article_title": "East Bowling",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before Bradford became a textile powerhouse known as Worstedopolis, it was a booming iron hub called Ironopolis fueled by local coal and clay-heavy soils."
+  },
+  {
+    "wikipedia_page_id": 2811336,
+    "published_date": "2026-11-29",
+    "article_title": "Doctor Fischer of Geneva",
+    "category": "Psychology & Philosophy",
+    "read_time_minutes": 3,
+    "hook": "In Graham Greene's dark satire, a wealthy inventor tests human greed by hosting cruel dinner parties culminating in a deadly game of Russian roulette with Christmas crackers."
+  },
+  {
+    "wikipedia_page_id": 2610851,
+    "published_date": "2026-11-29",
+    "article_title": "Adams Township, Warren County, Indiana",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Home to just over 500 residents, this Midwestern township features an ancient-looking circular cemetery built directly around a massive 30-foot mound."
+  },
+  {
+    "wikipedia_page_id": 2148045,
+    "published_date": "2026-11-29",
+    "article_title": "British Columbia K-class ferry",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Often called 'K-barges' for their utilitarian hulls, these Canadian ferries have a history that includes being cut into four pieces for a cross-continent road trip."
+  },
+  {
+    "wikipedia_page_id": 1185945,
+    "published_date": "2026-11-29",
+    "article_title": "Chain Reaction (game show)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Created by Bob Stewart, the game show Chain Reaction challenged contestants to link everyday words together into logical two-word phrases, spawning multiple revivals over four decades."
+  },
+  {
+    "wikipedia_page_id": 824704,
+    "published_date": "2026-11-29",
+    "article_title": "Perfluorooctanesulfonic acid",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Once celebrated as the magic stain-repelling ingredient in Scotchgard, PFOS is now a virtually indestructible global pollutant found in the blood of nearly every human on Earth."
+  },
+  {
+    "wikipedia_page_id": 769066,
+    "published_date": "2026-11-29",
+    "article_title": "Alice in Wonderland (1951 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Despite becoming a timeless Disney classic, 1951's Alice in Wonderland was initially a box office failure and met with harsh critical backlash."
+  },
+  {
+    "wikipedia_page_id": 727852,
+    "published_date": "2026-11-29",
+    "article_title": "David Keith (actor)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "From playing aspiring Navy pilots opposite Richard Gere to portraying Elvis Presley, David Keith built a prolific Hollywood career spanning decades."
+  },
+  {
+    "wikipedia_page_id": 708001,
+    "published_date": "2026-11-29",
+    "article_title": "Bayswater railway station, Melbourne",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ever wondered how a major Melbourne transit hub was named after a London birthplace via a 19th-century bookmaker's estate?"
+  },
+  {
+    "wikipedia_page_id": 596136,
+    "published_date": "2026-11-29",
+    "article_title": "Wembley Arena",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Originally built as a swimming pool for the 1934 British Empire Games, this legendary London venue achieved structural brilliance without a single internal pillar."
+  },
+  {
+    "wikipedia_page_id": 518526,
+    "published_date": "2026-11-29",
+    "article_title": "Neneh Cherry",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Dropping out of school at age 14 to live in a London squat, Neneh Cherry went on to pioneer a genre-blending sound that redefined modern pop."
+  },
+  {
+    "wikipedia_page_id": 309510,
+    "published_date": "2026-11-29",
+    "article_title": "Zwickauer Land",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "For centuries, the city of Zwickau completely surrounded its surrounding administrative district while remaining an independent urban entity."
+  },
+  {
+    "wikipedia_page_id": 228439,
+    "published_date": "2026-11-29",
+    "article_title": "30th United States Congress",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "During a single two-year term, the 30th United States Congress managed to launch the California Gold Rush, end the Mexican-American War, and feature the only term of future president Abraham Lincoln."
+  },
+  {
+    "wikipedia_page_id": 89522,
+    "published_date": "2026-11-29",
+    "article_title": "Enigma Variations",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Edward Elgar built his masterpiece around a famous unsolved musical puzzle—a hidden main theme that supposedly mirrors a larger, unrevealed melody no one has ever decoded."
+  },
+  {
+    "wikipedia_page_id": 47878,
+    "published_date": "2026-11-29",
+    "article_title": "Huntington's disease",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "An inherited genetic stutter in the brain's code can trigger a devastating neurological cascade that uniquely presents with involuntary, dance-like movements."
+  },
+  {
     "wikipedia_page_id": 83677657,
     "published_date": "2026-11-28",
     "article_title": "2026 Bangkok pub fire",
