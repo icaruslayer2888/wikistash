@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 77371762,
+    "published_date": "2026-11-30",
+    "article_title": "C. Allan Stewart",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a shared background in journalism pave the way for a journalist to become a vital US Ambassador during the Cold War?"
+  },
+  {
+    "wikipedia_page_id": 76612649,
+    "published_date": "2026-11-30",
+    "article_title": "Boston Adventure",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Jean Stafford's debut novel became a massive surprise best-seller despite using slow, old-fashioned language that critics found burdensome."
+  },
+  {
+    "wikipedia_page_id": 72766863,
+    "published_date": "2026-11-30",
+    "article_title": "Benji Cavalli",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Forced to flee his homeland during a civil war at a young age, Benji Cavalli turned childhood displacement into a celebrated international music career bridging Afrobeats and traditional Liberian sounds."
+  },
+  {
+    "wikipedia_page_id": 71995786,
+    "published_date": "2026-11-30",
+    "article_title": "Interior Chinatown (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a background extra in a police procedural realizes his entire existence is a scripted television trope?"
+  },
+  {
+    "wikipedia_page_id": 71879397,
+    "published_date": "2026-11-30",
+    "article_title": "Kaman-Kalehöyük Archaeological Museum",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Built in the shape of an ancient mound, this Turkish museum bridges Anatolian history with Japanese heritage through award-winning architecture."
+  },
+  {
+    "wikipedia_page_id": 66395111,
+    "published_date": "2026-11-30",
+    "article_title": "Walter A. Hill",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Agricultural scientist Walter A. Hill proposed fueling deep-space missions by growing sweet potatoes using hydroponics."
+  },
+  {
+    "wikipedia_page_id": 66027006,
+    "published_date": "2026-11-30",
+    "article_title": "Dinsdale v R",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Can a sentence be deemed manifestly inadequate without an appellate court having to explain its specific mathematical errors?"
+  },
+  {
+    "wikipedia_page_id": 63363295,
+    "published_date": "2026-11-30",
+    "article_title": "COVID-19 pandemic in New Hampshire",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "When a single patient defied quarantine orders in early 2020, it catalyzed the chain reaction that brought unprecedented emergency measures to New Hampshire."
+  },
+  {
+    "wikipedia_page_id": 62489112,
+    "published_date": "2026-11-30",
+    "article_title": "Richard Roland Holst",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before digital multi-disciplinary collectives, this Dutch socialist painter viewed art not as isolated genius, but as an idealistic public service."
+  },
+  {
+    "wikipedia_page_id": 54743347,
+    "published_date": "2026-11-30",
+    "article_title": "Ticketer",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Traditional bus ticket machines required physical docking at a depot for updates, but modern cloud-based systems now manage an entire fleet over the air in real time."
+  },
+  {
+    "wikipedia_page_id": 54361567,
+    "published_date": "2026-11-30",
+    "article_title": "CareFirst Arena",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Built as a community catalyst, the 4,200-seat CareFirst Arena illustrates how public-private stadium projects frequently battle significant budget overruns and operational shortfalls."
+  },
+  {
+    "wikipedia_page_id": 48802963,
+    "published_date": "2026-11-30",
+    "article_title": "Edgar Nelson Transeau",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Can a delicate balance between rainfall and evaporation explain why expansive grasslands cut deep into eastern forests?"
+  },
+  {
+    "wikipedia_page_id": 36709770,
+    "published_date": "2026-11-30",
+    "article_title": "Parson's Lodge Battery",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Perched on the Rock of Gibraltar, Parson's Lodge Battery utilized massive 400-pound shells protected by innovative Gibraltar Shields made of thick iron and teak planks."
+  },
+  {
+    "wikipedia_page_id": 34693307,
+    "published_date": "2026-11-30",
+    "article_title": "Qavurt",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A founding Seljuk prince carved out his own regional empire in southern Persia only to risk it all in ambitious power struggles against his own imperial family."
+  },
+  {
+    "wikipedia_page_id": 32000533,
+    "published_date": "2026-11-30",
+    "article_title": "Marine microorganisms",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Hidden beneath the ocean waves, invisible marine microorganisms make up to 90 percent of all ocean biomass and quietly drive every major global system on Earth."
+  },
+  {
+    "wikipedia_page_id": 28635851,
+    "published_date": "2026-11-30",
+    "article_title": "Deadly Hero",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a corrupt cop becomes an overnight celebrity for an extrajudicial execution he desperately wanted to cover up?"
+  },
+  {
+    "wikipedia_page_id": 27871514,
+    "published_date": "2026-11-30",
+    "article_title": "Graduate tax",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Instead of paying upfront tuition fees, what if university education was funded by a lifetime income levy that some fear could spark mass emigration among top earners?"
+  },
+  {
+    "wikipedia_page_id": 26684436,
+    "published_date": "2026-11-30",
+    "article_title": "The Smurf Apprentice",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An ambitious young Smurf learns that cutting corners by stealing a magic spell page leads straight to turning into a lizard-like monster."
+  },
+  {
+    "wikipedia_page_id": 26222133,
+    "published_date": "2026-11-30",
+    "article_title": "John W. Gallivan",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A single presidential favor in the 1960s rescued a dying mining town and ultimately planted the seeds for Salt Lake City's 2002 Olympic Winter Games."
+  },
+  {
+    "wikipedia_page_id": 24227919,
+    "published_date": "2026-11-30",
+    "article_title": "Henry Trigg (public servant)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An alleged rooftop apparition on an unfinished colonial building completely transformed a struggling alcoholic into a pioneering public servant and church founder."
+  },
+  {
+    "wikipedia_page_id": 22681213,
+    "published_date": "2026-11-30",
+    "article_title": "A. Craig Copetas",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "From sharing a London house with counterculture icons to being wrongfully detained as a terrorism suspect, international journalist A. Craig Copetas lived at the volatile intersection of investigative reporting and historical upheaval."
+  },
+  {
+    "wikipedia_page_id": 19344598,
+    "published_date": "2026-11-30",
+    "article_title": "The Nurturing Network",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Founded after a personal tragedy, Mary Cunningham Agee realized that nine out of ten women in crisis pregnancies felt they had only one choice because society failed to offer viable alternatives."
+  },
+  {
+    "wikipedia_page_id": 18227137,
+    "published_date": "2026-11-30",
+    "article_title": "Collin Balester",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Growing up in California with a surfboard-maker father, Collin Balester threw an 83 mph fastball in Little League that instantly sparked major league dreams."
+  },
+  {
+    "wikipedia_page_id": 16457383,
+    "published_date": "2026-11-30",
+    "article_title": "1st Fighter Squadron",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine having a comic book superheroine as your official squadron emblem while flying combat missions in World War II."
+  },
+  {
+    "wikipedia_page_id": 15778257,
+    "published_date": "2026-11-30",
+    "article_title": "Rongorongo text G",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Hidden inside one of Easter Island's rare surviving wooden tablets lies a coded sequence that may record ancient royal genealogies."
+  },
+  {
+    "wikipedia_page_id": 15515673,
+    "published_date": "2026-11-30",
+    "article_title": "R Coronae Borealis variable",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Imagine a star that suddenly plunges into total darkness without warning, only to be revealed as a giant cosmic soot factory formed by colliding dead stars."
+  },
+  {
+    "wikipedia_page_id": 13278223,
+    "published_date": "2026-11-30",
+    "article_title": "TGC (musical duo)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before going viral on TikTok with over 2 billion views, this atmospheric electropop duo funded a rural eye hospital in Bangladesh through their debut fundraising CD."
+  },
+  {
+    "wikipedia_page_id": 9062741,
+    "published_date": "2026-11-30",
+    "article_title": "King of the Road (song)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A simple barn sign spotted while driving sparked a global megahit that swept five Grammy Awards in a single night."
+  },
+  {
+    "wikipedia_page_id": 8757552,
+    "published_date": "2026-11-30",
+    "article_title": "Globus Jagellonicus",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Crafted before 1510, the French mechanical Jagiellonian globe famously features America in two completely different oceans."
+  },
+  {
+    "wikipedia_page_id": 7223007,
+    "published_date": "2026-11-30",
+    "article_title": "Millie and Christine McKoy",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Born into slavery as conjoined twins, Millie and Christine McKoy mastered five languages, performed before Queen Victoria, and built an international entertainment empire on their own terms."
+  },
+  {
+    "wikipedia_page_id": 6828297,
+    "published_date": "2026-11-30",
+    "article_title": "Greek cruiser Elli (1912)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Originally ordered by China as the 'Flying Swan', this legendary warship survived global conflicts only to be torpedoed in peacetime by a stealthy submarine."
+  },
+  {
+    "wikipedia_page_id": 6554913,
+    "published_date": "2026-11-30",
+    "article_title": "Prosecutions Division",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Hong Kong's public prosecutors were once officially titled 'Crown Counsel' before a historic rebranding to emphasize constitutional independence?"
+  },
+  {
+    "wikipedia_page_id": 5368011,
+    "published_date": "2026-11-30",
+    "article_title": "132nd Infantry Brigade (United Kingdom)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "While most combat units rushed toward European battlefields during World War I, this entire British brigade spent the war stationed in British India."
+  },
+  {
+    "wikipedia_page_id": 5166803,
+    "published_date": "2026-11-30",
+    "article_title": "Marcel Tiemann",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine winning one of the world's most grueling endurance races five times, only for a career spanning decades to be abruptly halted by a single horrific start-line crash."
+  },
+  {
+    "wikipedia_page_id": 2787167,
+    "published_date": "2026-11-30",
+    "article_title": "The Lost City of Faar",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "When Bobby Pendragon returns home after his first heroic quest, he discovers his entire life has been erased from existence, launching him into a watery world on the brink of ecological collapse."
+  },
+  {
+    "wikipedia_page_id": 2592892,
+    "published_date": "2026-11-30",
+    "article_title": "Arts town",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before modern tourism boards existed, ancient Athens deliberately chose culture and art over military might, inventing the blueprint for the modern arts town."
+  },
+  {
+    "wikipedia_page_id": 2570455,
+    "published_date": "2026-11-30",
+    "article_title": "F5, Inc.",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "From hardware load balancers to AI guardrails, F5 evolved from a simple networking tool into a critical shield protecting 48 of the Fortune 50 companies."
+  },
+  {
+    "wikipedia_page_id": 2329755,
+    "published_date": "2026-11-30",
+    "article_title": "Silver Islet",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An entire multi-million dollar silver mining operation in Lake Superior was permanently lost simply because a single shipment of coal failed to arrive before winter freeze."
+  },
+  {
+    "wikipedia_page_id": 2103879,
+    "published_date": "2026-11-30",
+    "article_title": "Axelay",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Long before founding legendary studio Treasure, a rogue group of Konami developers quietly built a Super Nintendo shooter that revolutionized how players handle damage."
+  },
+  {
+    "wikipedia_page_id": 2068751,
+    "published_date": "2026-11-30",
+    "article_title": "Nel blu, dipinto di blu",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A surreal dream fueled by wine and Marc Chagall paintings gave birth to 'Volare', a global anthem that nearly got rejected by festival judges."
+  },
+  {
+    "wikipedia_page_id": 1096221,
+    "published_date": "2026-11-30",
+    "article_title": "Sherman W. Tribbitt",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Sherman W. Tribbitt navigated naval warfare against U-boats and severe state financial crises, yet famously admitted he would lose a debate against a courtroom-trained opponent."
+  },
+  {
+    "wikipedia_page_id": 916270,
+    "published_date": "2026-11-30",
+    "article_title": "Keratin 1",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Without a single microscopic protein chain acting like molecular velcro, your skin would literally fall apart under the slightest touch."
+  },
+  {
+    "wikipedia_page_id": 503783,
+    "published_date": "2026-11-30",
+    "article_title": "Clan MacLeod",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Tracing their lineage back to a 13th-century Norse-Gael adventurer, the MacLeods split into rival branches that shaped the rugged landscapes of the Scottish Highlands through centuries of fierce feuds."
+  },
+  {
+    "wikipedia_page_id": 452434,
+    "published_date": "2026-11-30",
+    "article_title": "Leon Botstein",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Appointed college president at just 23, Leon Botstein spent over half a century radically transforming higher education and classical music before his tenure ended in controversy."
+  },
+  {
+    "wikipedia_page_id": 354575,
+    "published_date": "2026-11-30",
+    "article_title": "Melvin Calvin",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Without a radioactive isotope tracer and a uniquely shaped circular lab, we might still not fully understand how plants turn sunlight into the food we eat."
+  },
+  {
+    "wikipedia_page_id": 236387,
+    "published_date": "2026-11-30",
+    "article_title": "Tony Robbins",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "From working as a penniless janitor to building a multi-million-dollar empire, Tony Robbins grew 10 inches in a single year during high school due to a pituitary tumor."
+  },
+  {
+    "wikipedia_page_id": 187748,
+    "published_date": "2026-11-30",
+    "article_title": "McDonnell Douglas MD-90",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Emerging from the legendary DC-9 lineage, the MD-90 featured a stretched fuselage and quieter engines, only to be quietly sidelined by its own corporate parent."
+  },
+  {
+    "wikipedia_page_id": 170593,
+    "published_date": "2026-11-30",
+    "article_title": "Stage management",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before dedicated directors existed, ancient Greek playwrights and Elizabethan bookkeepers carried the chaotic weight of backstage production entirely on their own."
+  },
+  {
+    "wikipedia_page_id": 139575,
+    "published_date": "2026-11-30",
+    "article_title": "Junction City, Wisconsin",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Born entirely from the crossing of two nineteenth-century railroad lines in a dense forest, Junction City transformed from two log shanties into a bustling hub of sawmills, graphite mining, and agriculture."
+  },
+  {
+    "wikipedia_page_id": 117915,
+    "published_date": "2026-11-30",
+    "article_title": "Rich Township, Michigan",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Despite having a population of only 1,500 people, Rich Township covers over 35 square miles of vast Michigan land."
+  },
+  {
     "wikipedia_page_id": 81472006,
     "published_date": "2026-11-29",
     "article_title": "Carmen de la Torre",
