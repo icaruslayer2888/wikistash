@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 83662256,
+    "published_date": "2026-12-02",
+    "article_title": "Agency for Regulation and Development of the Financial Market (Kazakhstan)",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Created directly by presidential decree to oversee the financial sector, Kazakhstan's financial regulatory agency reports straight to the head of state rather than a traditional legislative ministry."
+  },
+  {
+    "wikipedia_page_id": 82263460,
+    "published_date": "2026-12-02",
+    "article_title": "Jimmy Morales (American politician)",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Jimmy Morales transitioned from managing multi-million dollar city budgets to directing massive billion-dollar county infrastructures before stepping down over a high-stakes real estate dispute."
+  },
+  {
+    "wikipedia_page_id": 79973779,
+    "published_date": "2026-12-02",
+    "article_title": "The Next Best Thing (soundtrack)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Even when a film underperforms, a cleverly curated soundtrack can single-handedly spawn global chart-topping hits and revive forgotten classics."
+  },
+  {
+    "wikipedia_page_id": 76785002,
+    "published_date": "2026-12-02",
+    "article_title": "Ōshima-tsumugi",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ranked among the world's three finest textiles, this Japanese silk kimono fabric relies on a chemical reaction with iron-rich mud to achieve its signature deep black color."
+  },
+  {
+    "wikipedia_page_id": 75323528,
+    "published_date": "2026-12-02",
+    "article_title": "Isaac de Thellusson",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A refugee family's banking ambitions and royal connections ultimately planted a direct ancestral seed reaching straight to the modern British royal family."
+  },
+  {
+    "wikipedia_page_id": 66112506,
+    "published_date": "2026-12-02",
+    "article_title": "Arten Gill Viaduct",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "By shifting a railway line slightly to the east, Victorian engineers saved massive amounts of building materials by turning a valley obstacle into an engineering triumph."
+  },
+  {
+    "wikipedia_page_id": 61397258,
+    "published_date": "2026-12-02",
+    "article_title": "A Soldier's Heart",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An action-packed military drama had to survive a pandemic shutdown, a major network franchise expiration, and public controversies before clinching international accolades."
+  },
+  {
+    "wikipedia_page_id": 58041218,
+    "published_date": "2026-12-02",
+    "article_title": "Blue Lake Peak",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Despite standing nearly 8,000 feet tall in Washington's rugged North Cascades, this striking mountain summit still lacks an officially adopted federal name."
+  },
+  {
+    "wikipedia_page_id": 56360122,
+    "published_date": "2026-12-02",
+    "article_title": "Graham Hill plane crash",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Former Formula One champion Graham Hill piloted his plane through thick fog toward an unequipped airfield while holding expired flying licenses and flying an unregistered, technically stateless aircraft."
+  },
+  {
+    "wikipedia_page_id": 56276757,
+    "published_date": "2026-12-02",
+    "article_title": "Sentetsu Matei-class locomotive",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Engineered to conquer brutal mountain slopes, the massive Matei-class locomotives became vital workhorses across a divided Korean peninsula."
+  },
+  {
+    "wikipedia_page_id": 56091398,
+    "published_date": "2026-12-02",
+    "article_title": "White Dew (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An aging veteran fights to keep his family's moral compass intact as their ancestral village is swallowed by the modern city."
+  },
+  {
+    "wikipedia_page_id": 53710294,
+    "published_date": "2026-12-02",
+    "article_title": "Eastern Zhou",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An ancient Chinese dynasty survived for decades with almost zero political power, kept alive purely through diplomacy and intricate court conspiracies."
+  },
+  {
+    "wikipedia_page_id": 52674120,
+    "published_date": "2026-12-02",
+    "article_title": "Top Secret (company)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Founder Kazuhiko \"Smoky\" Nagata earned his company's name by secretly working on his own high-performance cars inside his employer's facility after hours."
+  },
+  {
+    "wikipedia_page_id": 51577365,
+    "published_date": "2026-12-02",
+    "article_title": "Magalir Mattum (2017 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Can a single impromptu road trip across North India completely rewrite the life trajectories of three estranged friends who lost touch for nearly 40 years?"
+  },
+  {
+    "wikipedia_page_id": 51573658,
+    "published_date": "2026-12-02",
+    "article_title": "Saif Sporting Club",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A pioneering corporate-backed football club in Bangladesh achieved historic continental qualification within two years of formation, only to voluntarily withdraw from professional play due to low commercial returns."
+  },
+  {
+    "wikipedia_page_id": 50863619,
+    "published_date": "2026-12-02",
+    "article_title": "Barbarossa decree",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "The Barbarossa decree officially stripped millions of Soviet civilians of military justice protection, turning routine military operations into a sanctioned war of extermination."
+  },
+  {
+    "wikipedia_page_id": 44461499,
+    "published_date": "2026-12-02",
+    "article_title": "Phil Klay",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Marine veteran turned acclaimed author Phil Klay argues that telling soldiers 'I can never imagine what you've been through' is actually a dangerous form of emotional avoidance."
+  },
+  {
+    "wikipedia_page_id": 40618881,
+    "published_date": "2026-12-02",
+    "article_title": "John Scott Porter",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "An influential 19th-century Irish biblical scholar and Unitarian minister who shaped theological education also found time to tutor future playwright Dion Boucicault."
+  },
+  {
+    "wikipedia_page_id": 40464807,
+    "published_date": "2026-12-02",
+    "article_title": "My Own Lane",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Originating from a background as a producer, Kid Ink deliberately defied genre boundaries to forge an entirely unique path with his breakthrough studio album."
+  },
+  {
+    "wikipedia_page_id": 39797708,
+    "published_date": "2026-12-02",
+    "article_title": "Jackie Carmichael",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "Despite going undrafted in the 2013 NBA draft, Jackie Carmichael carved out a remarkable, globetrotting professional basketball career across seven different countries."
+  },
+  {
+    "wikipedia_page_id": 36539184,
+    "published_date": "2026-12-02",
+    "article_title": "Jorge Cañete",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming an award-winning Swiss interior designer, Jorge Cañete spent his career marketing luxury watches and launching global perfumes."
+  },
+  {
+    "wikipedia_page_id": 33967938,
+    "published_date": "2026-12-02",
+    "article_title": "Mahamaham stampede",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A sacred gathering meant to wash away sins turned deadly in minutes when VIP security cordons choked off critical crowd exit routes."
+  },
+  {
+    "wikipedia_page_id": 31794464,
+    "published_date": "2026-12-02",
+    "article_title": "Inujima",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a tiny, nearly deserted Japanese island with a toxic copper refinery transform into a globally renowned sanctuary for contemporary art and sustainable architecture?"
+  },
+  {
+    "wikipedia_page_id": 31255687,
+    "published_date": "2026-12-02",
+    "article_title": "Ghost from the Machine",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What happens when an invention designed to reconnect with deceased loved ones accidentally resurrects dangerous murderers instead?"
+  },
+  {
+    "wikipedia_page_id": 29877589,
+    "published_date": "2026-12-02",
+    "article_title": "Basque Radical Rock",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Born from the raw fury of underground punk and post-Franco disillusionment, Basque Radical Rock turned music into a massive political weapon."
+  },
+  {
+    "wikipedia_page_id": 29696397,
+    "published_date": "2026-12-02",
+    "article_title": "David Skae",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before modern psychiatric categories, 19th-century physician David Skae radically argued that insanity was simply a physical disease of the brain."
+  },
+  {
+    "wikipedia_page_id": 29458871,
+    "published_date": "2026-12-02",
+    "article_title": "Chip Cravaack",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A political novice and former Navy pilot pulled off one of the biggest electoral upsets in Minnesota history by running his campaign like a military operation and dethroning an 18-term incumbent."
+  },
+  {
+    "wikipedia_page_id": 29203199,
+    "published_date": "2026-12-02",
+    "article_title": "The Warriors of Qiugang",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Can an ordinary village of illiterate farmers defeat powerful chemical polluters backed by corrupt local officials?"
+  },
+  {
+    "wikipedia_page_id": 29019799,
+    "published_date": "2026-12-02",
+    "article_title": "Pliny the Younger on Christians",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Around AD 110, a Roman governor executed people simply for refusing to worship Roman gods, finding no actual crimes committed other than holding a 'depraved superstition.'"
+  },
+  {
+    "wikipedia_page_id": 28746623,
+    "published_date": "2026-12-02",
+    "article_title": "Farin Ruwa Falls",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Hidden in central Nigeria, this staggering waterfall drops from a greater height than the world-famous Victoria Falls, yet remains largely undiscovered by global tourism."
+  },
+  {
+    "wikipedia_page_id": 28025712,
+    "published_date": "2026-12-02",
+    "article_title": "French ironclad Thétis",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine setting sail for a major overseas deployment only to have your ship's propeller literally fall off into the ocean."
+  },
+  {
+    "wikipedia_page_id": 24211707,
+    "published_date": "2026-12-02",
+    "article_title": "Borderline (1980 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "In the 1980 action drama Borderline, Charles Bronson plays a Border Patrol agent who relies on tracking and agricultural forensics to outsmart a ruthless ex-Marine smuggler."
+  },
+  {
+    "wikipedia_page_id": 14310575,
+    "published_date": "2026-12-02",
+    "article_title": "Ashland University",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Born out of a grassroots $10,000 town fundraising campaign in 1877, Ashland University transformed from a modest church-affiliated college into a comprehensive multi-campus institution."
+  },
+  {
+    "wikipedia_page_id": 12618963,
+    "published_date": "2026-12-02",
+    "article_title": "The Young Mr. Pitt",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Commissioned during the darkest hours of WWII, this biographical film weaponized history by secretly swapping its protagonist's anti-Napoleon speeches with Churchill's fiery warnings against Hitler."
+  },
+  {
+    "wikipedia_page_id": 12031402,
+    "published_date": "2026-12-02",
+    "article_title": "Microvan",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Why are millions of tiny vehicles worldwide affectionately nicknamed after loaves of bread?"
+  },
+  {
+    "wikipedia_page_id": 10917382,
+    "published_date": "2026-12-02",
+    "article_title": "WASK-FM",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Before becoming a local staple, an Indiana radio station pioneered a format that achieved the highest ratings in the United States before going bankrupt."
+  },
+  {
+    "wikipedia_page_id": 5297327,
+    "published_date": "2026-12-02",
+    "article_title": "HMS Perseus (N36)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Only one man miraculously survived a catastrophic submarine sinking in 1941, swimming five miles to shore only to hide from occupying forces for 18 months."
+  },
+  {
+    "wikipedia_page_id": 3791501,
+    "published_date": "2026-12-02",
+    "article_title": "Sabah (singer)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Amused by persistent rumors of her own death shortly before she actually passed away, legendary Lebanese diva Sabah famously joked, \"Even in my death, I am making news.\""
+  },
+  {
+    "wikipedia_page_id": 3194301,
+    "published_date": "2026-12-02",
+    "article_title": "Texas Cyclone",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Unable to afford moving the legendary Coney Island Cyclone to Texas, Six Flags built a mirror-image replica that was even larger and faster."
+  },
+  {
+    "wikipedia_page_id": 2002860,
+    "published_date": "2026-12-02",
+    "article_title": "Portugal Day",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "While his birthdate remains entirely unknown, Portugal's national day commemorates the exact date a legendary poet allegedly swam to save his epic manuscript."
+  },
+  {
+    "wikipedia_page_id": 2001377,
+    "published_date": "2026-12-02",
+    "article_title": "New Hampshire Route 11",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Spanning over 108 miles, New Hampshire Route 11 connects two state borders while seamlessly tracing the recreational heart of the Granite State."
+  },
+  {
+    "wikipedia_page_id": 1859836,
+    "published_date": "2026-12-02",
+    "article_title": "Evolver (film)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What happens when a fictional virtual reality laser-tag robot meant for civilians secretly harbors a terminated military AI designed for lethal elimination?"
+  },
+  {
+    "wikipedia_page_id": 1821838,
+    "published_date": "2026-12-02",
+    "article_title": "Gerald Ratner",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A single ill-conceived joke at a business conference instantly wiped £500 million off a retail empire and birthed a brand-new corporate insult."
+  },
+  {
+    "wikipedia_page_id": 1475192,
+    "published_date": "2026-12-02",
+    "article_title": "Delbhna",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before modern counties mapped Ireland, the ancient Delbhna tribe scattered across the island, deriving their name from a linguistic root that translates simply to 'the beautiful people.'"
+  },
+  {
+    "wikipedia_page_id": 1249292,
+    "published_date": "2026-12-02",
+    "article_title": "Nenets languages",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the word 'parka' is the only term besides 'Nenets' that this indigenous Arctic language has contributed to the English language?"
+  },
+  {
+    "wikipedia_page_id": 867154,
+    "published_date": "2026-12-02",
+    "article_title": "Battle of Largs",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A masterclass in asymmetric warfare, the Battle of Largs was decided not by brute force, but by deliberate diplomacy that weaponized the calendar and a ferocious autumn storm against a mighty Viking armada."
+  },
+  {
+    "wikipedia_page_id": 545001,
+    "published_date": "2026-12-02",
+    "article_title": "Vehicle blind spot",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Most drivers adjust their side mirrors completely wrong, inadvertently creating massive invisible zones right next to their cars."
+  },
+  {
+    "wikipedia_page_id": 250790,
+    "published_date": "2026-12-02",
+    "article_title": "Philip Doddridge",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he could even read, Philip Doddridge learned biblical history from illustrated tiles on his family's fireplace."
+  },
+  {
+    "wikipedia_page_id": 94403,
+    "published_date": "2026-12-02",
+    "article_title": "Yeading",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before modern London swallowed it up, Yeading was a Saxon tribal territory whose earliest recorded mention dates all the way back to 757 AD."
+  },
+  {
+    "wikipedia_page_id": 48697,
+    "published_date": "2026-12-02",
+    "article_title": "Richard Hughes (British writer)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he penned famous novels about amoral children captured by pirates, Richard Hughes quietly invented an entirely new entertainment medium: the radio play."
+  },
+  {
     "wikipedia_page_id": 81665202,
     "published_date": "2026-12-01",
     "article_title": "Young Republicans of Texas",
