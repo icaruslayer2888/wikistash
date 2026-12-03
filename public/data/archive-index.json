@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 80152960,
+    "published_date": "2026-12-03",
+    "article_title": "M-Hero M817",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Packing a staggering 1,014 horsepower, the M-Hero M817 Ultimate luxury SUV can perform full tank turns and crab walks like a military vehicle yet features crystal grab handles."
+  },
+  {
+    "wikipedia_page_id": 76303314,
+    "published_date": "2026-12-03",
+    "article_title": "Ursynów-Centrum",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "From a thatched-roof farming village destroyed by fire to a bustling modern urban hub connected by rapid transit, Ursynów-Centrum encapsulates Warsaw's dramatic transformation."
+  },
+  {
+    "wikipedia_page_id": 73485041,
+    "published_date": "2026-12-03",
+    "article_title": "Kenton Koch",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Discover how American racing driver Kenton Koch turned a childhood visit to the LA Auto Show into a relentless chain of championship victories and professional endurance success."
+  },
+  {
+    "wikipedia_page_id": 72263190,
+    "published_date": "2026-12-03",
+    "article_title": "Juan Brito (infielder)",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "Imagine missing chunks of entire seasons due to freak injuries, only to have Major League Baseball grant you an unprecedented fourth option year."
+  },
+  {
+    "wikipedia_page_id": 71779499,
+    "published_date": "2026-12-03",
+    "article_title": "TSX Broadway",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Engineers literally lifted a landmarked 1913 Broadway theater 30 feet into the air while leaving its structural integrity untouched to build a futuristic skyscraper."
+  },
+  {
+    "wikipedia_page_id": 71477665,
+    "published_date": "2026-12-03",
+    "article_title": "Association of Writers of Yugoslavia",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before the geopolitical collapse of Yugoslavia, its federal institutions began to fracture over literature, language, and cultural leadership."
+  },
+  {
+    "wikipedia_page_id": 68039290,
+    "published_date": "2026-12-03",
+    "article_title": "Bryan Baker (baseball)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "From being drafted in the 40th round out of high school without signing, Bryan Baker completed a remarkable journey to win the Mariano Rivera AL Reliever of the Year Award."
+  },
+  {
+    "wikipedia_page_id": 62997649,
+    "published_date": "2026-12-03",
+    "article_title": "Blast Premier",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Forced by game developer Valve to abandon its exclusive partnership model, elite esports league Blast Premier completely reinvented its competitive ecosystem in 2025."
+  },
+  {
+    "wikipedia_page_id": 61525218,
+    "published_date": "2026-12-03",
+    "article_title": "Panzer Paladin",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "In the retro-inspired game Panzer Paladin, players can intentionally shatter their weapons to cast powerful magic spells or leave them behind as physical checkpoints."
+  },
+  {
+    "wikipedia_page_id": 58479233,
+    "published_date": "2026-12-03",
+    "article_title": "Sam Klebanov",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "An applied mathematics graduate and former Soviet radio intelligence soldier unexpectedly became the titan who single-handedly brought global arthouse cinema to Russia."
+  },
+  {
+    "wikipedia_page_id": 54937695,
+    "published_date": "2026-12-03",
+    "article_title": "Subsurface Circular",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Developed in secret during a lull between major projects, a video game about a robotic subway detective successfully proved that players will gladly pay for tightly focused, single-session storytelling."
+  },
+  {
+    "wikipedia_page_id": 52632925,
+    "published_date": "2026-12-03",
+    "article_title": "Carmen Nigro",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "For decades, an American chef successfully convinced the media that he was the legendary man inside the gorilla suit for the 1933 classic King Kong."
+  },
+  {
+    "wikipedia_page_id": 51845765,
+    "published_date": "2026-12-03",
+    "article_title": "Old Pahang kingdom",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before European colonization, the ancient Malay kingdom of Pahang was already trading globally and interacting with imperial Chinese courts as early as the 5th century."
+  },
+  {
+    "wikipedia_page_id": 51053167,
+    "published_date": "2026-12-03",
+    "article_title": "Inga Fischer-Hjalmars",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Though she was the first to methodically synthesize the molecule that became lidocaine, Inga Fischer-Hjalmars' name was left entirely off the patent."
+  },
+  {
+    "wikipedia_page_id": 48864405,
+    "published_date": "2026-12-03",
+    "article_title": "Karolina Kowalkiewicz",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine fighting professional mixed martial arts at the highest level with double vision and a broken facial bone for an entire match."
+  },
+  {
+    "wikipedia_page_id": 48506850,
+    "published_date": "2026-12-03",
+    "article_title": "2016 Tamil Nadu Legislative Assembly election",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Breaking a three-decade political curse, J. Jayalalithaa achieved the impossible by becoming the first ruling party leader in Tamil Nadu to win consecutive elections since 1984."
+  },
+  {
+    "wikipedia_page_id": 47738047,
+    "published_date": "2026-12-03",
+    "article_title": "Willis Towers Watson",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "A mega-merger worth $30 billion was completely dismantled by antitrust regulators, resulting in a massive $1 billion breakup fee paid for nothing."
+  },
+  {
+    "wikipedia_page_id": 46944550,
+    "published_date": "2026-12-03",
+    "article_title": "Fortifications of Valletta",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Described as one of the best fortified cities in the world, Valletta's massive walls once prompted Napoleon to remark that he was very glad the gates were simply opened for him."
+  },
+  {
+    "wikipedia_page_id": 44352926,
+    "published_date": "2026-12-03",
+    "article_title": "Will Guzzardi",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "How did a former journalist turn a razor-thin 125-vote defeat into a massive landslide victory against a deeply entrenched political dynasty?"
+  },
+  {
+    "wikipedia_page_id": 43413969,
+    "published_date": "2026-12-03",
+    "article_title": "Suma Shirur",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine hitting a flawless, maximum possible score of 400 out of 400 in an international shooting championship—a feat that matches the absolute pinnacle of human precision."
+  },
+  {
+    "wikipedia_page_id": 39677254,
+    "published_date": "2026-12-03",
+    "article_title": "Chicago in the 1930s",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "While Al Capone bought off Washington politicians, it was tax evasion and an unyielding federal team that ultimately brought down his empire."
+  },
+  {
+    "wikipedia_page_id": 38491091,
+    "published_date": "2026-12-03",
+    "article_title": "Austria at the 2014 Winter Olympics",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Beyond the medals and competitive slopes, Austria's historic 2014 Winter Olympic run was shadowed by active kidnap threats and unexpected retroactive doping disqualifications."
+  },
+  {
+    "wikipedia_page_id": 37215626,
+    "published_date": "2026-12-03",
+    "article_title": "Julie O'Neill",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a novelist, Julie O'Neill lived a remarkably unconventional life that included working as a dominatrix, traveling the Far East on an elephant, and walking a 182-mile trail completely naked."
+  },
+  {
+    "wikipedia_page_id": 35021259,
+    "published_date": "2026-12-03",
+    "article_title": "Luke Brugnara",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a convicted felon involved in multimillion-dollar fraud, Luke Brugnara was a teenage flycasting prodigy who set national accuracy records that still stand today."
+  },
+  {
+    "wikipedia_page_id": 34502883,
+    "published_date": "2026-12-03",
+    "article_title": "Flying Tiger Copenhagen",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Ever wondered why a popular global retail chain is named after a feline? In Danish, the word 'tiger' sounds nearly identical to 'tier', which means a ten-kroner coin because every single item in the very first store cost precisely that amount."
+  },
+  {
+    "wikipedia_page_id": 33376527,
+    "published_date": "2026-12-03",
+    "article_title": "Michele Parrinello",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "By merging quantum mechanics with computer simulations, Michele Parrinello revolutionized how scientists watch atoms move in real time."
+  },
+  {
+    "wikipedia_page_id": 29403574,
+    "published_date": "2026-12-03",
+    "article_title": "Pandora's Kiss / Don't Give Up",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a pop star's hit single unintentionally shares its melody with a supermarket commercial jingle?"
+  },
+  {
+    "wikipedia_page_id": 28632696,
+    "published_date": "2026-12-03",
+    "article_title": "Lovre Kalinić",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Discover how a record-breaking goalkeeper spent 17 formative years with his boyhood club, conquered Belgium, and reached a World Cup final."
+  },
+  {
+    "wikipedia_page_id": 23992427,
+    "published_date": "2026-12-03",
+    "article_title": "The Unborn (1991 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a legendary Oscar-winning cinematographer, Wally Pfister cut his teeth on a low-budget killer baby horror movie that even he described as ghastly."
+  },
+  {
+    "wikipedia_page_id": 19217034,
+    "published_date": "2026-12-03",
+    "article_title": "Paul Troger",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How a Tyrolean shepherd's boy revolutionized Austrian art by ditching heavy shadows for dazzling light."
+  },
+  {
+    "wikipedia_page_id": 18509915,
+    "published_date": "2026-12-03",
+    "article_title": "Kimura's disease",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Despite looking like a typical infection or tumor, Kimura's disease is a rare inflammatory mystery primarily driven by runaway immune cells called eosinophils."
+  },
+  {
+    "wikipedia_page_id": 14430266,
+    "published_date": "2026-12-03",
+    "article_title": "Kamenický Šenov",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Hidden in the Czech Republic lies Kamenický Šenov, a town shaped entirely by fire, glass, and a geological wonder nicknamed the stone organ pipes."
+  },
+  {
+    "wikipedia_page_id": 12429777,
+    "published_date": "2026-12-03",
+    "article_title": "White-bellied imperial pigeon",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "A simple typographical error during 19th-century scientific correspondence accidentally named a striking Indonesian bird after a mysterious, unintended Mr. Forster."
+  },
+  {
+    "wikipedia_page_id": 12008345,
+    "published_date": "2026-12-03",
+    "article_title": "Chaotic Trading Card Game",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before its major revival, this cult-classic trading card game originally started life in Denmark under the quirky name 'Grolls & Gorks'."
+  },
+  {
+    "wikipedia_page_id": 11867626,
+    "published_date": "2026-12-03",
+    "article_title": "The Cleverest",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before viral internet trivia, a rigorous Russian-Ukrainian game show called 'The Cleverest' pitted gifted children against each other using an alphanumeric T9 keypad decipherer."
+  },
+  {
+    "wikipedia_page_id": 8764049,
+    "published_date": "2026-12-03",
+    "article_title": "Matsunosuke Onoe",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Known affectionately as 'Eyeballs' Matsu, Matsunosuke Onoe starred in over 1,000 films and became Japan's very first cinematic superstar."
+  },
+  {
+    "wikipedia_page_id": 8438255,
+    "published_date": "2026-12-03",
+    "article_title": "Town Hall Tower",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Standing proudly in Kraków's bustling market square, this 70-meter medieval tower has spent centuries leaning dramatically due to a single historic storm."
+  },
+  {
+    "wikipedia_page_id": 8099893,
+    "published_date": "2026-12-03",
+    "article_title": "Esha Ness",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Beneath the rugged cliffs of a remote Scottish peninsula lies a massive dormant volcano that once unleashed violent pyroclastic explosions 395 million years ago."
+  },
+  {
+    "wikipedia_page_id": 6033320,
+    "published_date": "2026-12-03",
+    "article_title": "Jeff Taffe",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Can a professional athlete receive a Stanley Cup ring and take part in the championship photo without ever appearing in a single playoff game?"
+  },
+  {
+    "wikipedia_page_id": 3981201,
+    "published_date": "2026-12-03",
+    "article_title": "Earl Warren High School",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a public high school in Texas proudly displays the actual judicial robe worn during the historic Brown v. Board of Education ruling in its front office?"
+  },
+  {
+    "wikipedia_page_id": 3044441,
+    "published_date": "2026-12-03",
+    "article_title": "Nasir El-Rufai",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Known as 'Mr Demolition,' Nigerian politician Nasir El-Rufai once famously ordered the removal of even the ruling party chairman's residence to restore Abuja's original master plan."
+  },
+  {
+    "wikipedia_page_id": 2323494,
+    "published_date": "2026-12-03",
+    "article_title": "You Look So Fine",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An iconic 90s rock single gained its cinematic orchestral outro purely because the lead singer was grumpy after watching the movie Titanic."
+  },
+  {
+    "wikipedia_page_id": 1720492,
+    "published_date": "2026-12-03",
+    "article_title": "The Squid and the Whale",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A terrifying museum exhibit becomes a powerful psychological metaphor for childhood trauma and parental detachment in Noah Baumbach's semi-autobiographical masterpiece."
+  },
+  {
+    "wikipedia_page_id": 1479381,
+    "published_date": "2026-12-03",
+    "article_title": "Henry Peach Robinson",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before digital manipulation and Photoshop, Victorian photographer Henry Peach Robinson was shocking the public by seamlessly combining multiple negatives into single, emotionally charged scenes."
+  },
+  {
+    "wikipedia_page_id": 915841,
+    "published_date": "2026-12-03",
+    "article_title": "Bhutan at the 2004 Summer Olympics",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Despite sending a delegation of only two athletes, tiny Bhutan pulled off one of the biggest archery upsets at the 2004 Athens Olympics."
+  },
+  {
+    "wikipedia_page_id": 478466,
+    "published_date": "2026-12-03",
+    "article_title": "Rice Village",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Born out of an unplanned hodge-podge in 1938, this historic Houston shopping district grew organically without any master blueprint."
+  },
+  {
+    "wikipedia_page_id": 172428,
+    "published_date": "2026-12-03",
+    "article_title": "Music tracker",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Long before modern digital audio workstations existed, complex electronic music was meticulously typed out as a grid of numbers and hexadecimal codes on vertical timelines."
+  },
+  {
+    "wikipedia_page_id": 124973,
+    "published_date": "2026-12-03",
+    "article_title": "Bergenfield, New Jersey",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Spurred by a late-19th-century political phenomenon known as boroughitis, Bergenfield was carved into existence alongside dozens of other tiny New Jersey municipalities."
+  },
+  {
+    "wikipedia_page_id": 63090,
+    "published_date": "2026-12-03",
+    "article_title": "Piet Pieterszoon Hein",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "From a former Spanish galley slave to the mastermind behind history's most lucrative maritime heist, Piet Hein brought an entire empire to the brink of bankruptcy without firing a single lethal shot."
+  },
+  {
+    "wikipedia_page_id": 2813,
+    "published_date": "2026-12-03",
+    "article_title": "Aragonese language",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Spoken by only about 12,000 people today, Aragonese is the sole surviving modern descendant of medieval Navarro-Aragonese that managed to remain distinct from Spanish."
+  },
+  {
     "wikipedia_page_id": 83662256,
     "published_date": "2026-12-02",
     "article_title": "Agency for Regulation and Development of the Financial Market (Kazakhstan)",
