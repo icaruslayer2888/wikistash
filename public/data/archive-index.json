@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 83836978,
+    "published_date": "2026-12-04",
+    "article_title": "Alirio García Flamenco",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine surviving extreme 73°C desert heat only to find yourself navigating the unpredictable political crosscurrents of a changing national leadership."
+  },
+  {
+    "wikipedia_page_id": 80515809,
+    "published_date": "2026-12-04",
+    "article_title": "Borsano",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "This modest Italian village hosted the opening moves of a historic medieval battle against Emperor Barbarossa and later became a sanctuary for post-war refugees."
+  },
+  {
+    "wikipedia_page_id": 79692077,
+    "published_date": "2026-12-04",
+    "article_title": "Russian landing ship Nikolai Vilkov",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A Cold War-era amphibious warfare ship built in Kaliningrad once found itself under fire in the Indian Ocean and fending off pirates in the South China Sea."
+  },
+  {
+    "wikipedia_page_id": 78501566,
+    "published_date": "2026-12-04",
+    "article_title": "Siege of Córdoba (1146)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "When a Christian king conquered the glittering Islamic metropolis of Córdoba in 1146, he bypassed total annihilation for a precarious vassalage as greater imperial threats loomed."
+  },
+  {
+    "wikipedia_page_id": 75287963,
+    "published_date": "2026-12-04",
+    "article_title": "Nala (cat)",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "An ordinary ginger tabby cat became an internet sensation and unofficial station officer simply by greeting commuters at a railway ticket barrier."
+  },
+  {
+    "wikipedia_page_id": 74941861,
+    "published_date": "2026-12-04",
+    "article_title": "St. Mary's School (Knoxville, Illinois)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Born from the ashes of a failed university, a 19th-century girls' school in rural Illinois managed to educate students who eventually spread across the globe from Alaska to Ceylon."
+  },
+  {
+    "wikipedia_page_id": 74706568,
+    "published_date": "2026-12-04",
+    "article_title": "Leskov Island",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Deep in the icy Southern Ocean lies a tiny island heated by sub-surface steam vents where moss thrives, but penguins cannot land."
+  },
+  {
+    "wikipedia_page_id": 62214327,
+    "published_date": "2026-12-04",
+    "article_title": "Trevon Diggs",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before locking down NFL receivers, Trevon Diggs dominated high school football as an elite wide receiver with over 1,000 yards in a single season."
+  },
+  {
+    "wikipedia_page_id": 59939918,
+    "published_date": "2026-12-04",
+    "article_title": "The Misfits (2021 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Beyond its critical panning and heist plot, this 2021 Pierce Brosnan film sparked a real-world geopolitical controversy in the Gulf over alleged anti-Qatar propaganda."
+  },
+  {
+    "wikipedia_page_id": 57138412,
+    "published_date": "2026-12-04",
+    "article_title": "Hajime Syacho",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "After a devastating college exam failure and a breakup, a Japanese student turned his initial video with just three views into Japan's most-subscribed YouTube empire."
+  },
+  {
+    "wikipedia_page_id": 48493629,
+    "published_date": "2026-12-04",
+    "article_title": "Almost Christmas (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before becoming 'Almost Christmas', this holiday comedy-drama underwent two separate title changes during its production journey."
+  },
+  {
+    "wikipedia_page_id": 46376609,
+    "published_date": "2026-12-04",
+    "article_title": "Brunettes Shoot Blondes",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An indie rock band achieved global viral fame not through standard studio effects, but by choreographing an animated rabbit across 14 Apple devices in real-time."
+  },
+  {
+    "wikipedia_page_id": 42467027,
+    "published_date": "2026-12-04",
+    "article_title": "Otabek Mahkamov",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Can a person juggle law, internet blogging, villainous movie roles, and international celebrity interviews while hiding conflicting life details?"
+  },
+  {
+    "wikipedia_page_id": 40381727,
+    "published_date": "2026-12-04",
+    "article_title": "March on the Drina (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A 1964 Yugoslav war film immortalized a landmark World War I battle where the Allied forces secured their very first victory over the Central Powers."
+  },
+  {
+    "wikipedia_page_id": 40246376,
+    "published_date": "2026-12-04",
+    "article_title": "Naraiv",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An ordinary Ukrainian rural village once had a vibrant multi-ethnic community whose legacy lives on through a synagogue thousands of miles away in Toronto."
+  },
+  {
+    "wikipedia_page_id": 37389589,
+    "published_date": "2026-12-04",
+    "article_title": "Georgia State Route 97",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Spanning over 57 miles in southwestern Georgia, State Route 97 seamlessly connects rural wilderness areas with bustling municipal hubs like Bainbridge and Camilla."
+  },
+  {
+    "wikipedia_page_id": 31735357,
+    "published_date": "2026-12-04",
+    "article_title": "USS Cherokee (AT-66)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An unassuming fleet tug found itself as the sole tug accompanying a massive World War II invasion fleet across the Atlantic."
+  },
+  {
+    "wikipedia_page_id": 26411546,
+    "published_date": "2026-12-04",
+    "article_title": "Ivy Substation",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Who would guess that a historic electric railway powerhouse in California would eventually find its second life as an experimental theatre?"
+  },
+  {
+    "wikipedia_page_id": 25878346,
+    "published_date": "2026-12-04",
+    "article_title": "Emily Chang (journalist)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Detained by police in Shanghai for covering a controversial t-shirt, Emily Chang's fearless global reporting built the foundation for her later crusade against Silicon Valley's entrenched gender inequality."
+  },
+  {
+    "wikipedia_page_id": 20662458,
+    "published_date": "2026-12-04",
+    "article_title": "Il regalo più grande",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Discover how a hit song originally shelved for years transformed into a multi-national collaboration and a launching pad for future stardom."
+  },
+  {
+    "wikipedia_page_id": 19399892,
+    "published_date": "2026-12-04",
+    "article_title": "Lloyd Bitzer",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What if speeches do not create the moment, but the moment actually creates the speech?"
+  },
+  {
+    "wikipedia_page_id": 19373979,
+    "published_date": "2026-12-04",
+    "article_title": "Colt Police Positive",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Engineered to revolutionize police safety, the Colt Police Positive became just as famous in the hands of notorious criminals, literary spies, and would-be assassins."
+  },
+  {
+    "wikipedia_page_id": 18463114,
+    "published_date": "2026-12-04",
+    "article_title": "Don't Come Around Here No More",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A hit song was born from a bizarre late-night party involving Victorian clothing, a broken-up romance, and an accidental Alice in Wonderland inspiration."
+  },
+  {
+    "wikipedia_page_id": 16401446,
+    "published_date": "2026-12-04",
+    "article_title": "Christopher Cocksworth",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "From leading Cambridge theological colleges to the House of Lords and Windsor Castle, Christopher Cocksworth has shaped modern Anglican liturgy and higher education leadership."
+  },
+  {
+    "wikipedia_page_id": 15302986,
+    "published_date": "2026-12-04",
+    "article_title": "The Blessing (novel)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Can a cunning child with a genius for sabotage become the ultimate guardian of a dysfunctional marriage?"
+  },
+  {
+    "wikipedia_page_id": 14848579,
+    "published_date": "2026-12-04",
+    "article_title": "Antenna farm",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Even though competing broadcasters fight fiercely for viewers, they often share the exact same secluded mountain peaks and towers to transmit their signals."
+  },
+  {
+    "wikipedia_page_id": 13974129,
+    "published_date": "2026-12-04",
+    "article_title": "Pierre Mac Orlan",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before becoming an influential French novelist and war correspondent, Pierre Mac Orlan secretly wrote prolific sado-masochistic pulp fiction under various colorful pseudonyms to spite his uncle."
+  },
+  {
+    "wikipedia_page_id": 11070740,
+    "published_date": "2026-12-04",
+    "article_title": "Anemone hepatica",
+    "category": "Nature & Space",
+    "read_time_minutes": 2,
+    "hook": "Known as the liverwort because its three-lobed leaves resemble a human liver, this delicate woodland flower survives harsh winters by keeping its leaves green all year round."
+  },
+  {
+    "wikipedia_page_id": 7665043,
+    "published_date": "2026-12-04",
+    "article_title": "Sniper equipment",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "While modern sniper equipment relies heavily on precision engineering and computers, the famous ghillie camouflage suit was originally invented by Scottish game wardens to catch poachers."
+  },
+  {
+    "wikipedia_page_id": 6826233,
+    "published_date": "2026-12-04",
+    "article_title": "Y. B. Mangunwijaya",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A teenage freedom fighter was so horrified by military cruelty toward civilians that he abandoned the gun to become a priest, architect, and champion of the marginalized."
+  },
+  {
+    "wikipedia_page_id": 6130756,
+    "published_date": "2026-12-04",
+    "article_title": "Lonne Elder III",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a groundbreaking Hollywood screenwriter, Lonne Elder III spent his childhood collecting betting slips for his uncle who worked as a numbers runner in New Jersey."
+  },
+  {
+    "wikipedia_page_id": 5857416,
+    "published_date": "2026-12-04",
+    "article_title": "Shock Wave (Six Flags Over Texas)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Would you brave a legendary roller coaster that subjects your body to an astonishing 5.5 G's of force?"
+  },
+  {
+    "wikipedia_page_id": 4787684,
+    "published_date": "2026-12-04",
+    "article_title": "Metropolitan Special Constabulary",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Despite receiving no standard salary, volunteer officers in the Metropolitan Special Constabulary hold the exact same legal powers, uniform, and responsibilities as regular British police officers."
+  },
+  {
+    "wikipedia_page_id": 4660063,
+    "published_date": "2026-12-04",
+    "article_title": "Clogheen, County Tipperary",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Beneath the quiet rural charm of an Irish village lies the forgotten ghost of a John Nash masterpiece and a dark history of political martyrdom."
+  },
+  {
+    "wikipedia_page_id": 3769844,
+    "published_date": "2026-12-04",
+    "article_title": "Bannu",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before it became a heavily fortified British frontier outpost, the ancient city of Bannu was venerated in Zoroastrian scripture as one of the sixteen perfect lands on Earth."
+  },
+  {
+    "wikipedia_page_id": 3165586,
+    "published_date": "2026-12-04",
+    "article_title": "Abel-Nicolas Bergasse du Petit-Thouars",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a French naval officer accidentally become immortalized as the Savior of Lima on the other side of the world?"
+  },
+  {
+    "wikipedia_page_id": 3030004,
+    "published_date": "2026-12-04",
+    "article_title": "Iraqi aluminum tubes",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "An ordinary shipment of high-strength metal cylinders was transformed into the ultimate justification for a modern military invasion, despite deep internal warnings."
+  },
+  {
+    "wikipedia_page_id": 2834941,
+    "published_date": "2026-12-04",
+    "article_title": "Martin Škoula",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a first-round NHL draft pick manage to play for six different franchises and traverse multiple international leagues before finishing his career?"
+  },
+  {
+    "wikipedia_page_id": 2537210,
+    "published_date": "2026-12-04",
+    "article_title": "Schuylkill Canal",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Even as late as 1812, a state senator famously declared there was no coal in his district, insisting the black stone was entirely incapable of burning."
+  },
+  {
+    "wikipedia_page_id": 2456896,
+    "published_date": "2026-12-04",
+    "article_title": "Marine Park (Brooklyn park)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What is now a sprawling Brooklyn oasis and athletic hub once served as an active landfill so overrun with rats that local children hunted them with bows and arrows."
+  },
+  {
+    "wikipedia_page_id": 1913508,
+    "published_date": "2026-12-04",
+    "article_title": "Kyoto Sanga FC",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Despite having star players like Park Ji-sung on their roster, Kyoto Sanga infamously holds the record for the J.League's most relegated side."
+  },
+  {
+    "wikipedia_page_id": 1601592,
+    "published_date": "2026-12-04",
+    "article_title": "Bat-Signal",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Beyond calling a vigilante, the Bat-Signal actually served as a clever legal loophole and a psychological weapon to terrify Gotham's criminals."
+  },
+  {
+    "wikipedia_page_id": 1578432,
+    "published_date": "2026-12-04",
+    "article_title": "World Curling",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the global governing body of curling started simply as a committee in Scotland born out of a single annual tournament series?"
+  },
+  {
+    "wikipedia_page_id": 1545226,
+    "published_date": "2026-12-04",
+    "article_title": "Roman client kingdoms in Britain",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Rome conquered much of ancient Britain without a single legion, instead weaponizing local tribal rivalries through the ingenious system of client kings."
+  },
+  {
+    "wikipedia_page_id": 1213678,
+    "published_date": "2026-12-04",
+    "article_title": "Jack Coe",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Nicknamed 'the man of reckless faith,' this post-WWII evangelist built a tent larger than the circus, only to be consumed by the very illness he claimed to cure."
+  },
+  {
+    "wikipedia_page_id": 861863,
+    "published_date": "2026-12-04",
+    "article_title": "Sylvia Daoust",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Living to the extraordinary age of 102, Sylvia Daoust spent her life shattering boundaries as one of Quebec's first female sculptors and revitalizing sacred art."
+  },
+  {
+    "wikipedia_page_id": 811242,
+    "published_date": "2026-12-04",
+    "article_title": "1st Canadian Division",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Forged in the chaos of 1914 with nearly 5,000 horses, the 1st Canadian Division evolved from a massive First World War expeditionary force into a modern, high-readiness global deployment headquarters."
+  },
+  {
+    "wikipedia_page_id": 452679,
+    "published_date": "2026-12-04",
+    "article_title": "Frederic Goudy",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Considered a failure at age 40, this bookkeeper went on to design over 100 typefaces and became one of the most prolific type designers in history."
+  },
+  {
+    "wikipedia_page_id": 392900,
+    "published_date": "2026-12-04",
+    "article_title": "Sloe gin",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Sloe gin is the only liqueur in the European Union that can legally be marketed as 'gin' without appending the word 'liqueur'."
+  },
+  {
+    "wikipedia_page_id": 126285,
+    "published_date": "2026-12-04",
+    "article_title": "North Norwich, New York",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Spanning less than 30 square miles, this quiet New York town was forged out of history in 1849 from its southern neighbor."
+  },
+  {
     "wikipedia_page_id": 80152960,
     "published_date": "2026-12-03",
     "article_title": "M-Hero M817",
