@@ -98,10 +98,10 @@ export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewPr
               <button
                 key={cat.value}
                 onClick={() => setSelectedCategory(cat.value)}
-                className={`text-xs px-3 py-1.5 rounded-full whitespace-nowrap transition-all flex items-center gap-1.5 font-semibold ${
+                className={`text-xs px-3 py-1.5 rounded-full whitespace-nowrap transition-all flex items-center gap-1.5 font-semibold border ${
                   isActive
-                    ? `${activeClass} font-bold`
-                    : 'bg-[#121322] border border-white/10 text-slate-300 hover:text-white'
+                    ? `${activeClass} font-bold border-transparent`
+                    : 'bg-[#121322] border-white/10 text-slate-300 hover:text-white'
                 }`}
               >
                 <span>{cat.emoji}</span>
