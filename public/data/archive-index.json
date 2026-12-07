@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 75422735,
+    "published_date": "2026-12-07",
+    "article_title": "Mostéfa Merarda",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before commanding rebel forces in the Algerian War, Mostéfa Merarda was mistakenly reported dead by colonial media—allowing him to build resistance networks entirely under the radar."
+  },
+  {
+    "wikipedia_page_id": 72475731,
+    "published_date": "2026-12-07",
+    "article_title": "Bob Donovan",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "From an early aspiration to become a Catholic priest to decades in local government, Bob Donovan's political survival in a heavily Democratic city is a masterclass in adapting political branding."
+  },
+  {
+    "wikipedia_page_id": 72273940,
+    "published_date": "2026-12-07",
+    "article_title": "Foodsi",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "What if buying mystery packages of leftover restaurant food could slash your grocery bills by up to 70% while fighting climate change?"
+  },
+  {
+    "wikipedia_page_id": 67551326,
+    "published_date": "2026-12-07",
+    "article_title": "Michal Menet",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "From blocking crucial punts in high school to navigating multiple NFL practice squads and the XFL, Michal Menet's journey showcases the relentless grit required to survive in professional football."
+  },
+  {
+    "wikipedia_page_id": 60483582,
+    "published_date": "2026-12-07",
+    "article_title": "2020 NBA Finals",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "The 2020 Lakers achieved an unprecedented 57-0 record when leading into the fourth quarter, making them the only team in NBA history to remain undefeated in that scenario."
+  },
+  {
+    "wikipedia_page_id": 59136462,
+    "published_date": "2026-12-07",
+    "article_title": "Hanaa Al-Ramli",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before modern digital safety was mainstream, one pioneering engineer was already teaching Arab youth how to navigate the web safely and fight poverty with books."
+  },
+  {
+    "wikipedia_page_id": 53179993,
+    "published_date": "2026-12-07",
+    "article_title": "Ralph Ahn",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Though famous globally as the silent, wise grandfather figure Tran in the hit sitcom New Girl, Ralph Ahn led a remarkable real-life journey that included serving in the U.S. Navy during WWII and being the son of a legendary Korean independence activist."
+  },
+  {
+    "wikipedia_page_id": 49604957,
+    "published_date": "2026-12-07",
+    "article_title": "Alice Oldham",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Despite being the master strategist who forced open the doors of higher education for women in Ireland, Alice Oldham was shockingly passed over for the university's very first honorary degrees."
+  },
+  {
+    "wikipedia_page_id": 47068055,
+    "published_date": "2026-12-07",
+    "article_title": "Terrasses du port",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "How did a controversial policy change transform a closed-off industrial port in Marseille into a sprawling seafront shopping terrace?"
+  },
+  {
+    "wikipedia_page_id": 46192109,
+    "published_date": "2026-12-07",
+    "article_title": "Rosa Torre González",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before women across most of Mexico could even cast a ballot, Rosa Torre González shattered the political glass ceiling by winning a city council seat in 1922."
+  },
+  {
+    "wikipedia_page_id": 44391474,
+    "published_date": "2026-12-07",
+    "article_title": "The Balconies",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Formed out of a university classical music friendship and sibling collaboration, The Balconies spent a decade rocking international stages before evolving into a production collective."
+  },
+  {
+    "wikipedia_page_id": 39080353,
+    "published_date": "2026-12-07",
+    "article_title": "John Bacon Sawrey Morritt",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A wealthy English traveller's 18th-century expedition through the East permanently changed how the West names the Balkan mountains and peninsula."
+  },
+  {
+    "wikipedia_page_id": 34005717,
+    "published_date": "2026-12-07",
+    "article_title": "Subtropical Indian Ocean Dipole",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "A subtle shift in ocean temperatures between Madagascar and Australia can alter torrential rain across southern Africa and even weaken India's monsoon."
+  },
+  {
+    "wikipedia_page_id": 32756754,
+    "published_date": "2026-12-07",
+    "article_title": "John Francis Ashby",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a pioneer of international rugby and a decorated wartime captain, John Francis Ashby mastered law and local politics by the age of 24."
+  },
+  {
+    "wikipedia_page_id": 24593376,
+    "published_date": "2026-12-07",
+    "article_title": "Dendrobium trilamellatum",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Nature possesses remarkable lookalikes that can only be told apart by their scent and blooming seasons."
+  },
+  {
+    "wikipedia_page_id": 24329047,
+    "published_date": "2026-12-07",
+    "article_title": "Arkansas Highway 308",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Discover how a quiet rural Arkansas road system functions with traffic volumes so low they are officially classified as 'very low volume local roads'."
+  },
+  {
+    "wikipedia_page_id": 19126489,
+    "published_date": "2026-12-07",
+    "article_title": "Mozambique rule",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An 1893 British legal rule made it legally impossible for English courts to judge property disputes abroad, rooted strangely in the ancient duty of local juries."
+  },
+  {
+    "wikipedia_page_id": 18385844,
+    "published_date": "2026-12-07",
+    "article_title": "It's Anybody's Guess",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Behind the cheerful facade of a forgotten 1970s game show lies a brutal archival tragedy where nearly an entire television run was permanently erased to save on tape costs."
+  },
+  {
+    "wikipedia_page_id": 18000216,
+    "published_date": "2026-12-07",
+    "article_title": "Théodule Devéria",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A brilliant 19th-century Egyptologist chose to risk his life during the siege of Paris simply to protect the ancient archaeological treasures entrusted to his care."
+  },
+  {
+    "wikipedia_page_id": 16345137,
+    "published_date": "2026-12-07",
+    "article_title": "Khawaja Asif",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "From working at a controversial international bank to becoming Pakistan's multi-portfolio defense minister, Khawaja Asif's political journey spans over three decades of high-stakes diplomacy."
+  },
+  {
+    "wikipedia_page_id": 15237967,
+    "published_date": "2026-12-07",
+    "article_title": "Willamette Iron and Steel Works",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An ordinary Pacific Northwest foundry quietly built over 800 Russian gauge steam locomotives during World War II, shipping them across active war zones."
+  },
+  {
+    "wikipedia_page_id": 14390857,
+    "published_date": "2026-12-07",
+    "article_title": "Arthur Rodgers",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Australian politician Arthur Rodgers once raised a fortune for returned soldiers during World War I, only to lose his own parliamentary seat due to a ministerial miscommunication."
+  },
+  {
+    "wikipedia_page_id": 12489370,
+    "published_date": "2026-12-07",
+    "article_title": "Edenton Steamers",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Built in 1939 as a WPA project, Historic Hicks Field houses a collegiate baseball team named after steamed clams and features a quirky Fenway Park-style layout."
+  },
+  {
+    "wikipedia_page_id": 9452607,
+    "published_date": "2026-12-07",
+    "article_title": "Henry William McKenney",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "A pioneer politician once won an election by a razor-thin margin of just a single vote in a district with only 74 residents."
+  },
+  {
+    "wikipedia_page_id": 8310733,
+    "published_date": "2026-12-07",
+    "article_title": "Pera Museum",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Behind a historic 19th-century hotel facade in Istanbul lies a modern cultural powerhouse that bridges European and Ottoman artistic worlds."
+  },
+  {
+    "wikipedia_page_id": 8249584,
+    "published_date": "2026-12-07",
+    "article_title": "Cozumel raccoon",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Confined exclusively to a single Mexican island, the critically endangered Cozumel raccoon shrinks in size due to evolutionary forces while playing with rolled-up paper toys."
+  },
+  {
+    "wikipedia_page_id": 6855260,
+    "published_date": "2026-12-07",
+    "article_title": "Hot (Israel)",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Created in 2003 through a government-delayed merger, Israel's telecom giant Hot was formed only after its satellite rival grew large enough to compete."
+  },
+  {
+    "wikipedia_page_id": 6580905,
+    "published_date": "2026-12-07",
+    "article_title": "Capital District Islanders",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "To launch a minor league hockey team in Troy, New York, the owner had to pay a staggering one-million-dollar indemnity fee to a rival team and rely on controversial municipal funding."
+  },
+  {
+    "wikipedia_page_id": 6049164,
+    "published_date": "2026-12-07",
+    "article_title": "Ted Gatsas",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "How does a politician survive decades of high-stakes local government only to stumble over a razor-thin election margin and a hidden scandal?"
+  },
+  {
+    "wikipedia_page_id": 5518604,
+    "published_date": "2026-12-07",
+    "article_title": "Domine (band)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before fantasy metal went mainstream, Italian power metal outfit Domine spent over a decade in the underground converting classic sword-and-sorcery sagas into epic multi-part metal suites."
+  },
+  {
+    "wikipedia_page_id": 4929533,
+    "published_date": "2026-12-07",
+    "article_title": "Bench (furniture)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before they were placed in public parks for relaxation, simple benches served as communal seats for courts, schools, and dining rooms across medieval Europe."
+  },
+  {
+    "wikipedia_page_id": 4011324,
+    "published_date": "2026-12-07",
+    "article_title": "Air & Space Forces Association",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before the U.S. Air Force became an independent military branch, legendary generals and Hollywood icons teamed up to campaign for its survival."
+  },
+  {
+    "wikipedia_page_id": 3368753,
+    "published_date": "2026-12-07",
+    "article_title": "Jind",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the ancient city of Jind in India was originally named Jayantapura after the Pandavas built a temple dedicated to the goddess of victory before the Mahabharata war?"
+  },
+  {
+    "wikipedia_page_id": 3209371,
+    "published_date": "2026-12-07",
+    "article_title": "Baháʼí marriage",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "In this unique tradition, individuals choose their own life partners freely, yet they cannot legally marry without the explicit consent of all living parents."
+  },
+  {
+    "wikipedia_page_id": 3168087,
+    "published_date": "2026-12-07",
+    "article_title": "Martha McClellan Brown",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "A 19th-century female educator single-handedly drafted the blueprint for the national temperance movement and forced a new political party to endorse women's suffrage as a strict condition for her support."
+  },
+  {
+    "wikipedia_page_id": 3136802,
+    "published_date": "2026-12-07",
+    "article_title": "Barratt Redrow",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Frustrated by the high cost of housing in 1953, an accountant named Lawrie Barratt decided to build his own home, accidentally sparking one of the largest residential property empires in British history."
+  },
+  {
+    "wikipedia_page_id": 3084859,
+    "published_date": "2026-12-07",
+    "article_title": "William H. Waste",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Despite a name that sounds like an administrative oversight, William H. Waste held the absolute number one registration spot for the entire State Bar of California."
+  },
+  {
+    "wikipedia_page_id": 2606661,
+    "published_date": "2026-12-07",
+    "article_title": "The Human Bullet",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Financed by mortgaging a home and scoring music in stolen studio gaps, a Japanese masterpiece was born from pure defiance."
+  },
+  {
+    "wikipedia_page_id": 1519985,
+    "published_date": "2026-12-07",
+    "article_title": "Ceres, Victoria",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Founded entirely by private enterprise without government planning, the tiny Victorian village of Ceres grew from a squatter's estate into a thriving 19th-century hub before shrinking back to a quiet rural enclave."
+  },
+  {
+    "wikipedia_page_id": 1344544,
+    "published_date": "2026-12-07",
+    "article_title": "Get Happy!!",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "After nearly destroying his career with a drunken racist rant on tour, Elvis Costello fled to the Netherlands and reinvented his sound through 1960s soul records."
+  },
+  {
+    "wikipedia_page_id": 1238351,
+    "published_date": "2026-12-07",
+    "article_title": "Frederica von Stade",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming the pre-eminent lyric mezzo-soprano of her generation and singing for multiple US Presidents, Frederica von Stade worked as a salesgirl at Tiffany's in New York City."
+  },
+  {
+    "wikipedia_page_id": 913990,
+    "published_date": "2026-12-07",
+    "article_title": "Robert Krulwich",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Just two months after earning his law degree, Robert Krulwich completely abandoned the legal path to cover the Watergate hearings and reinvent science journalism."
+  },
+  {
+    "wikipedia_page_id": 888626,
+    "published_date": "2026-12-07",
+    "article_title": "Christopher Augustus Cox",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Instead of seeking personal glory or a military commission, a humble farm labourer who won Britain's highest gallantry award quietly returned to work at a local factory."
+  },
+  {
+    "wikipedia_page_id": 879551,
+    "published_date": "2026-12-07",
+    "article_title": "Sarah Churchill (actress)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Beyond being Winston Churchill's daughter, Sarah Churchill was a wartime photo interpreter, a Hollywood actress, and a key diplomatic aide at the Yalta Conference."
+  },
+  {
+    "wikipedia_page_id": 826661,
+    "published_date": "2026-12-07",
+    "article_title": "The Killer Angels",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An unforgettable Pulitzer Prize-winning novel inspired by Shakespeare's phrase about man being both a creation of wonder and a murdering angel."
+  },
+  {
+    "wikipedia_page_id": 679408,
+    "published_date": "2026-12-07",
+    "article_title": "Zoe Karbonopsina",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Known literally as 'the Coal-Black Eyes,' Empress Zoe shattered imperial protocol by forcing her way through a controversial fourth royal marriage and seizing the regency of the Byzantine Empire."
+  },
+  {
+    "wikipedia_page_id": 577186,
+    "published_date": "2026-12-07",
+    "article_title": "Sussan Ley",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Sussan Ley made history as the first female leader of the Liberal Party and Opposition, navigating a nomadic childhood across multiple continents and an unconventional path through farming, aviation, and taxation before entering politics."
+  },
+  {
+    "wikipedia_page_id": 190028,
+    "published_date": "2026-12-07",
+    "article_title": "The Queen Is Dead",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "To escape the suffocating pressures of London and their record label, the Smiths retreated to a suburban home in Bowdon and accidentally forged what many consider the greatest indie album of all time."
+  },
+  {
+    "wikipedia_page_id": 134533,
+    "published_date": "2026-12-07",
+    "article_title": "Loris, South Carolina",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Founded as a humble railroad outpost in 1887, this small South Carolina city later became famous for hosting an annual festival dedicated entirely to a savory local dish known as chicken bog."
+  },
+  {
+    "wikipedia_page_id": 771,
+    "published_date": "2026-12-07",
+    "article_title": "American Revolutionary War",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Despite facing the mightiest military empire in the world, an underfunded and ragged band of colonial rebels successfully carved out a brand-new nation against all mathematical and historical odds."
+  },
+  {
     "wikipedia_page_id": 74680483,
     "published_date": "2026-12-06",
     "article_title": "Micah Baskerville",
