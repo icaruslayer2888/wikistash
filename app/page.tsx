@@ -1,25 +1,15 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import {
-  Sparkles,
-  Zap,
-  TrendingUp,
-  RotateCcw,
-  BookMarked,
-  Filter,
-  CheckCircle,
-  Flame,
-  ArrowRight,
-} from 'lucide-react';
-import { ArticleDigest, ArticleCategory, UserStats, StashedIdea } from '@/lib/types';
+import React, { useState, useEffect, useMemo } from 'react';
+import { Sparkles, Zap, RotateCcw, Filter } from 'lucide-react';
+import { ArticleDigest, UserStats, StashedIdea } from '@/lib/types';
 import { loadStashedIdeas, loadUserStats } from '@/lib/storage';
+import { CATEGORIES, getCategoryTheme } from '@/lib/category-styles';
 import { Navbar } from '@/components/Navbar';
 import { ArticleCard } from '@/components/ArticleCard';
 import { QuickFlipDeck } from '@/components/QuickFlipDeck';
 import { StashDrawer } from '@/components/StashDrawer';
 import { ArchiveView } from '@/components/ArchiveView';
-import { ArchitectureModal } from '@/components/ArchitectureModal';
 
 export default function HomePage() {
   const [articles, setArticles] = useState<ArticleDigest[]>([]);
@@ -30,7 +20,7 @@ export default function HomePage() {
 
   const [stashedIdeas, setStashedIdeas] = useState<StashedIdea[]>([]);
   const [userStats, setUserStats] = useState<UserStats>({
-    streak: 1,
+    streak: 0,
     lastReadDate: '',
     ideasReadToday: 0,
     quizzesSolved: 0,
@@ -38,9 +28,8 @@ export default function HomePage() {
   });
 
   const [isStashOpen, setIsStashOpen] = useState(false);
-  const [isArchModalOpen, setIsArchModalOpen] = useState(false);
 
-  // Load static JSON feed from Cloudflare Pages static CDN (/data/latest.json)
+  // Load static JSON feed (/data/latest.json)
   useEffect(() => {
     async function fetchLatestFeed() {
       try {
@@ -50,7 +39,7 @@ export default function HomePage() {
           setArticles(data);
         }
       } catch (err) {
-        console.warn('Using local pre-seeded articles feed fallback:', err);
+        console.warn('Failed to load latest feed:', err);
       } finally {
         setLoading(false);
       }
@@ -69,32 +58,35 @@ export default function HomePage() {
     setUserStats(loadUserStats());
   };
 
-  const categories = [
-    'All',
-    'Science & Tech',
-    'History & Culture',
-    'Psychology & Philosophy',
-    'Biography',
-    'Nature & Space',
-    'Society & Economics',
-  ];
+  const latestArticleIds = useMemo(
+    () => new Set(articles.map((a) => a.wikipedia_page_id)),
+    [articles]
+  );
 
   // Filter articles based on search & category
-  const filteredArticles = articles.filter((art) => {
-    const matchesCat = selectedCategory === 'All' || art.category === selectedCategory;
-    const matchesSearch =
-      !searchQuery ||
-      art.article_title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      art.hook.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      art.idea_cards.some(
-        (c) =>
-          c.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          c.key_takeaway.toLowerCase().includes(searchQuery.toLowerCase())
-      );
-    return matchesCat && matchesSearch;
-  });
+  const filteredArticles = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
+    return articles.filter((art) => {
+      const matchesCat = selectedCategory === 'All' || art.category === selectedCategory;
+      const matchesSearch =
+        !q ||
+        art.article_title.toLowerCase().includes(q) ||
+        art.hook.toLowerCase().includes(q) ||
+        art.idea_cards.some(
+          (c) =>
+            c.title.toLowerCase().includes(q) ||
+            c.key_takeaway.toLowerCase().includes(q) ||
+            c.insight.toLowerCase().includes(q)
+        );
+      return matchesCat && matchesSearch;
+    });
+  }, [articles, selectedCategory, searchQuery]);
 
   const handleSelectArchiveArticle = (pageId: number) => {
+    if (!latestArticleIds.has(pageId)) {
+      window.open(`https://en.wikipedia.org/?curid=${pageId}`, '_blank', 'noopener,noreferrer');
+      return;
+    }
     setActiveView('feed');
     setSelectedCategory('All');
     setSearchQuery('');
@@ -107,13 +99,12 @@ export default function HomePage() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#080c14] text-slate-100">
+    <div className="min-h-screen flex flex-col text-slate-100">
       {/* Sticky Navigation Header */}
       <Navbar
         stats={userStats}
         stashedCount={stashedIdeas.length}
         onOpenStash={() => setIsStashOpen(true)}
-        onOpenArchitecture={() => setIsArchModalOpen(true)}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         activeView={activeView}
@@ -121,111 +112,108 @@ export default function HomePage() {
       />
 
       {/* Main Content Area */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-7">
         {/* VIEW 1: Quick-Flip Flashcard Mode */}
         {activeView === 'quick-flip' && (
           <QuickFlipDeck
             articles={filteredArticles}
             onClose={() => setActiveView('feed')}
             onStashChange={refreshStash}
+            onIdeaRead={refreshStats}
           />
         )}
 
         {/* VIEW 2: Historical Archive */}
         {activeView === 'archive' && (
-          <ArchiveView onSelectArticle={handleSelectArchiveArticle} />
+          <ArchiveView
+            latestArticleIds={latestArticleIds}
+            onSelectArticle={handleSelectArchiveArticle}
+          />
         )}
 
         {/* VIEW 3: Standard Card Feed */}
         {activeView === 'feed' && (
           <>
-            {/* Hero / Daily Motivation Banner */}
-            <div className="relative rounded-3xl p-6 sm:p-8 mb-8 bg-gradient-to-r from-cyan-950/40 via-indigo-950/30 to-purple-950/40 border border-cyan-800/30 overflow-hidden shadow-2xl">
-              <div className="absolute top-0 right-0 -mt-12 -mr-12 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
-              <div className="relative z-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-                <div className="max-w-2xl">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-950/80 border border-cyan-700/60 text-cyan-300 text-xs font-semibold uppercase tracking-wider mb-3">
-                    <Sparkles className="w-3.5 h-3.5" />
-                    Daily Wikipedia Drops • Curated by Gemini
-                  </div>
-                  <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-white mb-2 leading-tight">
-                    Micro-learning made effortless.
-                  </h1>
-                  <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-                    Transform dense Wikipedia articles into bite-sized mental models in 3 minutes.
-                    Engineered to run forever at <strong className="text-emerald-400 font-semibold">$0/month</strong> with zero runtime DB queries.
-                  </p>
-                </div>
+            {/* Compact Category Filter & Quick-Flip Bar */}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+              <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0">
+                {CATEGORIES.map((cat) => {
+                  const isActive = selectedCategory === cat.value;
+                  const activeClass =
+                    cat.value === 'All'
+                      ? 'bg-gradient-to-r from-violet-400 to-cyan-400 text-slate-950 shadow-md shadow-violet-500/20'
+                      : `${getCategoryTheme(cat.value).pillActive} shadow-md`;
 
-                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
-                  <button
-                    onClick={() => setActiveView('quick-flip')}
-                    className="px-5 py-3 rounded-2xl bg-gradient-to-r from-cyan-500 to-sky-500 hover:from-cyan-400 hover:to-sky-400 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-cyan-500/20 transition-all"
-                  >
-                    <Zap className="w-4 h-4 fill-slate-950" />
-                    <span>Start 3-Min Session</span>
-                  </button>
-                  <button
-                    onClick={() => setIsArchModalOpen(true)}
-                    className="px-4 py-3 rounded-2xl bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-slate-200 text-sm font-semibold flex items-center justify-center gap-1.5 transition-all"
-                  >
-                    <span>Why $0/Month?</span>
-                  </button>
-                </div>
-              </div>
-            </div>
+                  return (
+                    <button
+                      key={cat.value}
+                      onClick={() => setSelectedCategory(cat.value)}
+                      className={`text-xs px-3.5 py-2 rounded-full whitespace-nowrap transition-all flex items-center gap-1.5 font-semibold active:scale-95 ${
+                        isActive
+                          ? `${activeClass} font-bold`
+                          : 'bg-[#121322] text-slate-300 hover:text-white border border-white/10 hover:border-white/20'
+                      }`}
+                    >
+                      <span>{cat.emoji}</span>
+                      <span>{cat.label}</span>
+                    </button>
+                  );
+                })}
 
-            {/* Category Filter Pills */}
-            <div className="flex items-center justify-between gap-3 mb-6 pb-2 overflow-x-auto no-scrollbar">
-              <div className="flex items-center gap-2">
-                {categories.map((cat) => (
+                {selectedCategory !== 'All' && (
                   <button
-                    key={cat}
-                    onClick={() => setSelectedCategory(cat)}
-                    className={`text-xs px-3.5 py-1.5 rounded-full whitespace-nowrap transition-all font-medium ${
-                      selectedCategory === cat
-                        ? 'bg-cyan-500 text-slate-950 font-bold shadow-md shadow-cyan-500/20'
-                        : 'bg-slate-900/90 text-slate-400 hover:text-slate-200 border border-slate-800 hover:border-slate-700'
-                    }`}
+                    onClick={() => setSelectedCategory('All')}
+                    className="text-xs text-slate-400 hover:text-white flex items-center gap-1 px-2.5 py-2 shrink-0"
+                    title="Reset category filter"
                   >
-                    {cat}
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    <span>Reset</span>
                   </button>
-                ))}
+                )}
               </div>
 
-              {selectedCategory !== 'All' && (
+              <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+                <span className="text-xs text-slate-400 font-medium">
+                  {loading ? 'Loading...' : `${filteredArticles.length} stories`}
+                </span>
                 <button
-                  onClick={() => setSelectedCategory('All')}
-                  className="text-xs text-slate-400 hover:text-slate-200 flex items-center gap-1 shrink-0"
+                  onClick={() => setActiveView('quick-flip')}
+                  disabled={filteredArticles.length === 0}
+                  className="px-4 py-2 rounded-full bg-gradient-to-r from-violet-500 to-cyan-400 hover:from-violet-400 hover:to-cyan-300 disabled:opacity-40 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-lg shadow-violet-500/20 active:scale-95 transition-all"
                 >
-                  <RotateCcw className="w-3 h-3" />
-                  <span>Reset</span>
+                  <Zap className="w-3.5 h-3.5 fill-slate-950" />
+                  <span>Quick-Flip Mode</span>
                 </button>
-              )}
+              </div>
             </div>
 
             {/* Articles Grid */}
             {loading ? (
-              <div className="text-center py-20 text-slate-400 text-sm">
-                Loading today&apos;s curated micro-learning drops...
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {[0, 1, 2, 3].map((n) => (
+                  <div
+                    key={n}
+                    className="rounded-3xl bg-[#121322]/80 border border-white/10 p-6 h-80 animate-pulse"
+                  />
+                ))}
               </div>
             ) : filteredArticles.length === 0 ? (
-              <div className="rounded-2xl p-12 text-center bg-slate-900/50 border border-slate-800 text-slate-400">
-                <Filter className="w-10 h-10 mx-auto mb-3 opacity-30 text-slate-300" />
-                <p className="text-base font-semibold text-slate-200 mb-1">
-                  No ideas match your filter
+              <div className="rounded-3xl p-12 text-center bg-[#121322]/70 border border-white/10 text-slate-400">
+                <Filter className="w-10 h-10 mx-auto mb-3 opacity-40 text-violet-300" />
+                <p className="text-base font-bold text-white mb-1">
+                  No drops match that vibe
                 </p>
-                <p className="text-xs text-slate-400 mb-4">
-                  Try adjusting your search query or selecting a different category.
+                <p className="text-xs text-slate-400 mb-5">
+                  Try clearing your search or switching to another topic.
                 </p>
                 <button
                   onClick={() => {
                     setSelectedCategory('All');
                     setSearchQuery('');
                   }}
-                  className="px-4 py-2 rounded-xl bg-slate-800 text-xs font-semibold text-cyan-400 hover:bg-slate-700"
+                  className="px-4 py-2 rounded-full bg-white/10 hover:bg-white/15 text-xs font-bold text-cyan-300 transition-colors"
                 >
-                  Clear Filters
+                  Show All Topics
                 </button>
               </div>
             ) : (
@@ -245,39 +233,23 @@ export default function HomePage() {
         )}
       </main>
 
-      {/* Footer */}
-      <footer className="mt-auto border-t border-slate-800/80 bg-[#060910] py-8 text-xs text-slate-500">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      {/* Clean Footer */}
+      <footer className="mt-auto border-t border-white/10 bg-[#07070d] py-6 text-xs text-slate-500">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-cyan-400" />
-            <span className="font-bold text-slate-300">WikiStash</span>
-            <span>— Free Tier Architecture: GitHub Actions • Gemini 2.5 • Cloudflare D1 • Cloudflare Pages</span>
+            <Sparkles className="w-4 h-4 text-violet-400" />
+            <span className="font-bold text-slate-200">WikiStash</span>
+            <span>• Daily bite-sized knowledge from Wikipedia</span>
           </div>
 
-          <div className="flex items-center gap-4">
-            <button
-              onClick={() => setIsArchModalOpen(true)}
-              className="text-slate-400 hover:text-cyan-400 transition-colors"
-            >
-              Architecture Specs
-            </button>
-            <a
-              href="https://en.wikipedia.org"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-400 hover:text-slate-200"
-            >
-              Wikipedia REST API
-            </a>
-            <a
-              href="https://ai.google.dev"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-400 hover:text-slate-200"
-            >
-              Google AI Studio
-            </a>
-          </div>
+          <a
+            href="https://en.wikipedia.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-slate-400 hover:text-cyan-300 transition-colors"
+          >
+            Powered by Wikipedia
+          </a>
         </div>
       </footer>
 
@@ -287,12 +259,6 @@ export default function HomePage() {
         onClose={() => setIsStashOpen(false)}
         stashedIdeas={stashedIdeas}
         onUpdate={refreshStash}
-      />
-
-      {/* Architecture Explainer Modal */}
-      <ArchitectureModal
-        isOpen={isArchModalOpen}
-        onClose={() => setIsArchModalOpen(false)}
       />
     </div>
   );

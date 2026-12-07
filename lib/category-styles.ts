@@ -2,68 +2,99 @@ import { ArticleCategory } from './types';
 
 export interface CategoryTheme {
   label: ArticleCategory;
+  emoji: string;
+  shortLabel: string;
   text: string;
   badgeBg: string;
   border: string;
   glow: string;
   gradient: string;
   cardBorder: string;
+  pillActive: string;
 }
+
+export const CATEGORIES: Array<{ value: 'All' | ArticleCategory; label: string; emoji: string }> = [
+  { value: 'All', label: 'All Drops', emoji: '✨' },
+  { value: 'Science & Tech', label: 'Science & Tech', emoji: '🚀' },
+  { value: 'History & Culture', label: 'History & Culture', emoji: '🏛️' },
+  { value: 'Psychology & Philosophy', label: 'Mind & Psych', emoji: '🧠' },
+  { value: 'Biography', label: 'Icons & Bios', emoji: '⚡' },
+  { value: 'Nature & Space', label: 'Nature & Space', emoji: '🌌' },
+  { value: 'Society & Economics', label: 'Society & Money', emoji: '🌍' },
+];
 
 export const CATEGORY_THEMES: Record<ArticleCategory, CategoryTheme> = {
   'Science & Tech': {
     label: 'Science & Tech',
-    text: 'text-cyan-400',
-    badgeBg: 'bg-cyan-950/70 text-cyan-300 border-cyan-800/80',
-    border: 'border-cyan-500/40',
-    glow: 'shadow-cyan-500/10',
-    gradient: 'from-cyan-500/10 via-sky-500/5 to-transparent',
-    cardBorder: 'hover:border-cyan-500/50',
+    emoji: '🚀',
+    shortLabel: 'Science & Tech',
+    text: 'text-cyan-300',
+    badgeBg: 'bg-cyan-500/15 text-cyan-200 border-cyan-400/30',
+    border: 'border-cyan-400/35',
+    glow: 'shadow-cyan-500/15',
+    gradient: 'from-cyan-400 via-sky-400 to-indigo-400',
+    cardBorder: 'hover:border-cyan-400/50',
+    pillActive: 'bg-cyan-400 text-slate-950 shadow-cyan-500/25',
   },
   'History & Culture': {
     label: 'History & Culture',
-    text: 'text-amber-400',
-    badgeBg: 'bg-amber-950/70 text-amber-300 border-amber-800/80',
-    border: 'border-amber-500/40',
-    glow: 'shadow-amber-500/10',
-    gradient: 'from-amber-500/10 via-orange-500/5 to-transparent',
-    cardBorder: 'hover:border-amber-500/50',
+    emoji: '🏛️',
+    shortLabel: 'History & Culture',
+    text: 'text-amber-300',
+    badgeBg: 'bg-amber-500/15 text-amber-200 border-amber-400/30',
+    border: 'border-amber-400/35',
+    glow: 'shadow-amber-500/15',
+    gradient: 'from-amber-400 via-orange-400 to-rose-400',
+    cardBorder: 'hover:border-amber-400/50',
+    pillActive: 'bg-amber-400 text-slate-950 shadow-amber-500/25',
   },
   'Psychology & Philosophy': {
     label: 'Psychology & Philosophy',
-    text: 'text-purple-400',
-    badgeBg: 'bg-purple-950/70 text-purple-300 border-purple-800/80',
-    border: 'border-purple-500/40',
-    glow: 'shadow-purple-500/10',
-    gradient: 'from-purple-500/10 via-indigo-500/5 to-transparent',
-    cardBorder: 'hover:border-purple-500/50',
+    emoji: '🧠',
+    shortLabel: 'Mind & Psych',
+    text: 'text-violet-300',
+    badgeBg: 'bg-violet-500/15 text-violet-200 border-violet-400/30',
+    border: 'border-violet-400/35',
+    glow: 'shadow-violet-500/15',
+    gradient: 'from-violet-400 via-fuchsia-400 to-pink-400',
+    cardBorder: 'hover:border-violet-400/50',
+    pillActive: 'bg-violet-400 text-slate-950 shadow-violet-500/25',
   },
   'Biography': {
     label: 'Biography',
-    text: 'text-rose-400',
-    badgeBg: 'bg-rose-950/70 text-rose-300 border-rose-800/80',
-    border: 'border-rose-500/40',
-    glow: 'shadow-rose-500/10',
-    gradient: 'from-rose-500/10 via-pink-500/5 to-transparent',
-    cardBorder: 'hover:border-rose-500/50',
+    emoji: '⚡',
+    shortLabel: 'Icons & Bios',
+    text: 'text-pink-300',
+    badgeBg: 'bg-pink-500/15 text-pink-200 border-pink-400/30',
+    border: 'border-pink-400/35',
+    glow: 'shadow-pink-500/15',
+    gradient: 'from-pink-400 via-rose-400 to-orange-400',
+    cardBorder: 'hover:border-pink-400/50',
+    pillActive: 'bg-pink-400 text-slate-950 shadow-pink-500/25',
   },
   'Nature & Space': {
     label: 'Nature & Space',
-    text: 'text-emerald-400',
-    badgeBg: 'bg-emerald-950/70 text-emerald-300 border-emerald-800/80',
-    border: 'border-emerald-500/40',
-    glow: 'shadow-emerald-500/10',
-    gradient: 'from-emerald-500/10 via-teal-500/5 to-transparent',
-    cardBorder: 'hover:border-emerald-500/50',
+    emoji: '🌌',
+    shortLabel: 'Nature & Space',
+    text: 'text-emerald-300',
+    badgeBg: 'bg-emerald-500/15 text-emerald-200 border-emerald-400/30',
+    border: 'border-emerald-400/35',
+    glow: 'shadow-emerald-500/15',
+    gradient: 'from-emerald-400 via-teal-400 to-cyan-400',
+    cardBorder: 'hover:border-emerald-400/50',
+    pillActive: 'bg-emerald-400 text-slate-950 shadow-emerald-500/25',
   },
   'Society & Economics': {
     label: 'Society & Economics',
-    text: 'text-blue-400',
-    badgeBg: 'bg-blue-950/70 text-blue-300 border-blue-800/80',
-    border: 'border-blue-500/40',
-    glow: 'shadow-blue-500/10',
-    gradient: 'from-blue-500/10 via-indigo-500/5 to-transparent',
-    cardBorder: 'hover:border-blue-500/50',
+    emoji: '🌍',
+    shortLabel: 'Society & Money',
+    text: 'text-indigo-300',
+    badgeBg: 'bg-indigo-500/15 text-indigo-200 border-indigo-400/30',
+    border: 'border-indigo-400/35',
+    glow: 'shadow-indigo-500/15',
+    gradient: 'from-indigo-400 via-blue-400 to-cyan-400',
+    cardBorder: 'hover:border-indigo-400/50',
+    pillActive: 'bg-indigo-400 text-slate-950 shadow-indigo-500/25',
   },
 };
 

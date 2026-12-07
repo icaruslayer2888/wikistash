@@ -3,9 +3,25 @@ import { StashedIdea, UserStats } from './types';
 const STASH_KEY = 'wikistash_saved_ideas_v1';
 const STATS_KEY = 'wikistash_user_stats_v1';
 const QUIZ_KEY = 'wikistash_quiz_answers_v1';
+const READ_CARDS_KEY = 'wikistash_read_cards_v1';
+
+export const DAILY_GOAL_TARGET = 5;
+
+function formatLocalDate(date: Date): string {
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
 
 export function getTodayString(): string {
-  return new Date().toISOString().split('T')[0];
+  return formatLocalDate(new Date());
+}
+
+function getYesterdayString(): string {
+  const yesterday = new Date();
+  yesterday.setDate(yesterday.getDate() - 1);
+  return formatLocalDate(yesterday);
 }
 
 export function loadStashedIdeas(): StashedIdea[] {
@@ -54,8 +70,8 @@ export function toggleStashIdea(item: Omit<StashedIdea, 'saved_at'>): boolean {
 
 export function loadUserStats(): UserStats {
   const defaultStats: UserStats = {
-    streak: 1,
-    lastReadDate: getTodayString(),
+    streak: 0,
+    lastReadDate: '',
     ideasReadToday: 0,
     quizzesSolved: 0,
     totalIdeasRead: 0,
@@ -70,32 +86,47 @@ export function loadUserStats(): UserStats {
     const parsed: UserStats = JSON.parse(raw);
     const today = getTodayString();
 
-    // Check if streak is maintained
-    if (parsed.lastReadDate !== today) {
-      const yesterday = new Date();
-      yesterday.setDate(yesterday.getDate() - 1);
-      const yesterdayStr = yesterday.toISOString().split('T')[0];
-
-      if (parsed.lastReadDate === yesterdayStr) {
-        // Consecutive day
-        return {
-          ...parsed,
-          ideasReadToday: 0,
-        };
-      } else {
-        // Streak broken
-        return {
-          ...parsed,
-          streak: 1,
-          ideasReadToday: 0,
-        };
-      }
+    if (parsed.lastReadDate === today) {
+      return parsed;
     }
 
-    return parsed;
+    const yesterdayStr = getYesterdayString();
+    if (parsed.lastReadDate === yesterdayStr) {
+      // Consecutive day: preserve streak until today's first activity
+      return {
+        ...parsed,
+        ideasReadToday: 0,
+      };
+    }
+
+    // Streak broken or not started yet
+    return {
+      ...parsed,
+      streak: 0,
+      ideasReadToday: 0,
+    };
   } catch {
     return defaultStats;
   }
+}
+
+function saveUserStats(stats: UserStats): void {
+  if (typeof window === 'undefined') return;
+  try {
+    localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+  } catch {}
+}
+
+function resolveStreakOnActivity(current: UserStats): number {
+  const today = getTodayString();
+  if (current.lastReadDate === today) {
+    return Math.max(1, current.streak);
+  }
+  const yesterdayStr = getYesterdayString();
+  if (current.lastReadDate === yesterdayStr && current.streak > 0) {
+    return current.streak + 1;
+  }
+  return 1;
 }
 
 export function incrementIdeasRead(): UserStats {
@@ -104,18 +135,37 @@ export function incrementIdeasRead(): UserStats {
 
   const updated: UserStats = {
     ...current,
+    streak: resolveStreakOnActivity(current),
     lastReadDate: today,
     ideasReadToday: current.ideasReadToday + 1,
     totalIdeasRead: current.totalIdeasRead + 1,
   };
 
-  if (typeof window !== 'undefined') {
-    try {
-      localStorage.setItem(STATS_KEY, JSON.stringify(updated));
-    } catch {}
-  }
-
+  saveUserStats(updated);
   return updated;
+}
+
+export function markIdeaCardRead(articleId: number, cardNumber: number): UserStats {
+  if (typeof window === 'undefined') return loadUserStats();
+  const today = getTodayString();
+  const cardId = `${articleId}-${cardNumber}`;
+
+  try {
+    const raw = localStorage.getItem(READ_CARDS_KEY);
+    const parsed: { date?: string; ids?: string[] } = raw ? JSON.parse(raw) : {};
+    const ids = parsed.date === today && Array.isArray(parsed.ids) ? parsed.ids : [];
+
+    if (ids.includes(cardId)) {
+      return loadUserStats();
+    }
+
+    localStorage.setItem(
+      READ_CARDS_KEY,
+      JSON.stringify({ date: today, ids: [...ids, cardId] })
+    );
+  } catch {}
+
+  return incrementIdeasRead();
 }
 
 export function recordQuizSolved(articleId: number): void {
@@ -127,9 +177,14 @@ export function recordQuizSolved(articleId: number): void {
       solved.push(articleId);
       localStorage.setItem(QUIZ_KEY, JSON.stringify(solved));
 
-      const stats = loadUserStats();
-      stats.quizzesSolved += 1;
-      localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+      const current = loadUserStats();
+      const updated: UserStats = {
+        ...current,
+        streak: resolveStreakOnActivity(current),
+        lastReadDate: getTodayString(),
+        quizzesSolved: current.quizzesSolved + 1,
+      };
+      saveUserStats(updated);
     }
   } catch {}
 }
