@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useCallback, useMemo } from 'react';
+import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import {
   ChevronLeft,
   ChevronRight,
@@ -16,6 +16,7 @@ import {
 import { ArticleDigest, IdeaCard } from '@/lib/types';
 import { getCategoryTheme } from '@/lib/category-styles';
 import { isIdeaStashed, toggleStashIdea, markIdeaCardRead } from '@/lib/storage';
+import { playCardNarration, stopNarration } from '@/lib/speech';
 
 interface DeckItem {
   article: ArticleDigest;
@@ -48,6 +49,7 @@ export function QuickFlipDeck({
   const [currentIndex, setCurrentIndex] = useState(0);
   const [copied, setCopied] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
+  const speechTokenRef = useRef<number | undefined>(undefined);
 
   const safeIndex = deck.length > 0 ? Math.min(currentIndex, deck.length - 1) : 0;
   const currentItem = deck[safeIndex];
@@ -60,15 +62,16 @@ export function QuickFlipDeck({
 
   useEffect(() => {
     return () => {
-      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
+      if (speechTokenRef.current !== undefined) {
+        stopNarration(speechTokenRef.current);
       }
     };
   }, []);
 
   const stopSpeechIfActive = useCallback(() => {
-    if (isSpeaking && typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
+    if (isSpeaking && speechTokenRef.current !== undefined) {
+      stopNarration(speechTokenRef.current);
+      speechTokenRef.current = undefined;
       setIsSpeaking(false);
     }
   }, [isSpeaking]);
@@ -155,25 +158,24 @@ Source: ${currentItem.article.article_title} (${currentItem.article.wikipedia_ur
   };
 
   const handleSpeech = () => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
     if (isSpeaking) {
-      window.speechSynthesis.cancel();
-      setIsSpeaking(false);
+      stopSpeechIfActive();
       return;
     }
 
     if (!currentItem) return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(
-      `${currentItem.card.title}. ${currentItem.card.insight} ${currentItem.card.key_takeaway}`
-    );
-    utterance.rate = 1.0;
-    utterance.onend = () => setIsSpeaking(false);
-    utterance.onerror = () => setIsSpeaking(false);
-    setIsSpeaking(true);
-    window.speechSynthesis.speak(utterance);
     markIdeaCardRead(currentItem.article.wikipedia_page_id, currentItem.card.card_number);
     onIdeaRead?.();
+
+    speechTokenRef.current = playCardNarration({
+      articleId: currentItem.article.wikipedia_page_id,
+      card: currentItem.card,
+      onStart: () => setIsSpeaking(true),
+      onEnd: () => {
+        speechTokenRef.current = undefined;
+        setIsSpeaking(false);
+      },
+    });
   };
 
   if (!currentItem) {

@@ -1,6 +1,11 @@
 # Dependencies
 node_modules/
 .pnpm-store/
+.venv-tts/
+__pycache__/
+
+# Generated static audio (built in CI)
+public/audio/
 
 # Next.js
 .next/

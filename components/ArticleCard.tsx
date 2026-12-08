@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import {
   ChevronLeft,
   ChevronRight,
@@ -25,6 +25,7 @@ import {
   recordQuizSolved,
   markIdeaCardRead,
 } from '@/lib/storage';
+import { playCardNarration, stopNarration } from '@/lib/speech';
 
 interface ArticleCardProps {
   article: ArticleDigest;
@@ -40,6 +41,7 @@ export function ArticleCard({ article, onStashChange, onIdeaRead }: ArticleCardP
   const [selectedQuizOption, setSelectedQuizOption] = useState<number | null>(null);
   const [quizAnswered, setQuizAnswered] = useState(() => isQuizSolved(article.wikipedia_page_id));
   const [thumbError, setThumbError] = useState(false);
+  const speechTokenRef = useRef<number | undefined>(undefined);
 
   const theme = getCategoryTheme(article.category);
   const ideaCards = article.idea_cards || [];
@@ -51,15 +53,16 @@ export function ArticleCard({ article, onStashChange, onIdeaRead }: ArticleCardP
 
   useEffect(() => {
     return () => {
-      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
+      if (speechTokenRef.current !== undefined) {
+        stopNarration(speechTokenRef.current);
       }
     };
   }, []);
 
   const stopSpeechIfActive = () => {
-    if (isSpeaking && typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
+    if (isSpeaking && speechTokenRef.current !== undefined) {
+      stopNarration(speechTokenRef.current);
+      speechTokenRef.current = undefined;
       setIsSpeaking(false);
     }
   };
@@ -119,27 +122,24 @@ Source: ${article.article_title} (${article.wikipedia_url})`;
   };
 
   const handleToggleSpeech = () => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-
     if (isSpeaking) {
-      window.speechSynthesis.cancel();
-      setIsSpeaking(false);
+      stopSpeechIfActive();
       return;
     }
 
     if (!currentCard) return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(
-      `${currentCard.title}. ${currentCard.insight} ${currentCard.key_takeaway}`
-    );
-    utterance.rate = 1.0;
-    utterance.onend = () => setIsSpeaking(false);
-    utterance.onerror = () => setIsSpeaking(false);
-
-    setIsSpeaking(true);
-    window.speechSynthesis.speak(utterance);
     markIdeaCardRead(article.wikipedia_page_id, currentCard.card_number);
     onIdeaRead?.();
+
+    speechTokenRef.current = playCardNarration({
+      articleId: article.wikipedia_page_id,
+      card: currentCard,
+      onStart: () => setIsSpeaking(true),
+      onEnd: () => {
+        speechTokenRef.current = undefined;
+        setIsSpeaking(false);
+      },
+    });
   };
 
   const handleSelectQuizOption = (index: number) => {

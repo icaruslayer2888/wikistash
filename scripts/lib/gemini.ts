@@ -176,14 +176,14 @@ export async function summarizeArticleWithGemini(
     .slice(0, 1200)
     .join(' ');
 
-  const systemInstruction = `You are the lead curator at WikiStash, a Deepstash-style micro-learning platform.
-Transform this Wikipedia article into bite-sized, high-signal knowledge nuggets readable in under 3 minutes.
+  const systemInstruction = `You are the lead curator at WikiStash, a punchy micro-learning app for curious teens and young adults.
+Transform this Wikipedia article into bite-sized, high-signal stories readable or listenable in under 3 minutes.
 Rules:
 1. Category: strictly one of 'Science & Tech', 'History & Culture', 'Psychology & Philosophy', 'Biography', 'Nature & Space', 'Society & Economics'.
-2. Hook: 1 provocative, intriguing sentence highlighting an unexpected fact or counter-intuitive truth.
-3. Idea Cards: 3 to 5 cards. Each card needs:
+2. Hook: 1 provocative, conversational sentence highlighting a wild fact or counter-intuitive twist.
+3. Idea Cards: 3 to 5 cards. Write in crisp, natural spoken-friendly English (avoid stiff academic jargon or parenthesis clutter):
    - title: 3–6 words punchy headline.
-   - insight: 2–3 vivid, clear sentences explaining the mechanism or context.
+   - insight: 2–3 vivid, energetic sentences explaining what happened and why it's fascinating.
    - key_takeaway: 1 memorable mental model or practical takeaway starting with "Takeaway:" or "Mental Model:".
 4. Quiz: 1 question, 3 plausible options, correct_index (0, 1, or 2), and a 1–2 sentence explanation.
 5. Date: "${targetDate}". Page ID: ${candidate.pageId}. Title: "${candidate.title}".

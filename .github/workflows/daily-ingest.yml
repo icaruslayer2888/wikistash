@@ -73,6 +73,21 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_D1_DATABASE_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
 
+      - name: 🎙️ Restore Cached Narration Audio
+        uses: actions/cache@v4
+        with:
+          path: public/audio
+          key: wikistash-audio-${{ github.run_id }}
+          restore-keys: |
+            wikistash-audio-
+
+      - name: 🔊 Generate Neural Narration MP3s (Free Edge TTS)
+        continue-on-error: true
+        run: |
+          python3 -m venv .venv-tts
+          .venv-tts/bin/pip install --quiet --upgrade edge-tts
+          .venv-tts/bin/python scripts/generate-audio.py
+
       - name: 🏗️ Build Static Next.js Application (out/)
         run: pnpm run build
         env:
