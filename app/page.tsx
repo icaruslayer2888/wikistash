@@ -10,6 +10,7 @@ import { ArticleCard } from '@/components/ArticleCard';
 import { QuickFlipDeck } from '@/components/QuickFlipDeck';
 import { StashDrawer } from '@/components/StashDrawer';
 import { ArchiveView } from '@/components/ArchiveView';
+import { StatsModal } from '@/components/StatsModal';
 
 export default function HomePage() {
   const [articles, setArticles] = useState<ArticleDigest[]>([]);
@@ -21,6 +22,7 @@ export default function HomePage() {
   const [stashedIdeas, setStashedIdeas] = useState<StashedIdea[]>([]);
   const [userStats, setUserStats] = useState<UserStats>({
     streak: 0,
+    longestStreak: 0,
     lastReadDate: '',
     ideasReadToday: 0,
     quizzesSolved: 0,
@@ -28,6 +30,8 @@ export default function HomePage() {
   });
 
   const [isStashOpen, setIsStashOpen] = useState(false);
+  const [isStatsOpen, setIsStatsOpen] = useState(false);
+  const [highlightedId, setHighlightedId] = useState<number | null>(null);
 
   // Load static JSON feed (/data/latest.json)
   useEffect(() => {
@@ -49,6 +53,64 @@ export default function HomePage() {
     setStashedIdeas(loadStashedIdeas());
     setUserStats(loadUserStats());
   }, []);
+
+  // Support deep-linking via ?story=<wikipedia_page_id>
+  useEffect(() => {
+    if (loading || articles.length === 0 || typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    const storyParam = params.get('story');
+    if (!storyParam) return;
+
+    const storyId = Number.parseInt(storyParam, 10);
+    if (Number.isNaN(storyId)) return;
+
+    const focusStory = (id: number) => {
+      setActiveView('feed');
+      setSelectedCategory('All');
+      setSearchQuery('');
+      setHighlightedId(id);
+      setTimeout(() => {
+        const el = document.getElementById(`article-${id}`);
+        el?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 120);
+      setTimeout(() => setHighlightedId((curr) => (curr === id ? null : curr)), 3500);
+    };
+
+    if (articles.some((a) => a.wikipedia_page_id === storyId)) {
+      focusStory(storyId);
+      return;
+    }
+
+    // Fallback: look up older story via archive-index + per-date JSON
+    let cancelled = false;
+    void (async () => {
+      try {
+        const idxRes = await fetch('/data/archive-index.json');
+        if (!idxRes.ok) return;
+        const indexEntries = (await idxRes.json()) as Array<{
+          wikipedia_page_id: number;
+          published_date: string;
+        }>;
+        const match = indexEntries.find((e) => e.wikipedia_page_id === storyId);
+        if (!match || !/^\d{4}-\d{2}-\d{2}$/.test(match.published_date)) return;
+
+        const dayRes = await fetch(`/data/by-date/${match.published_date}.json`);
+        if (!dayRes.ok) return;
+        const dayStories = (await dayRes.json()) as ArticleDigest[];
+        const found = dayStories.find((s) => s.wikipedia_page_id === storyId);
+        if (!found || cancelled) return;
+
+        setArticles((prev) =>
+          prev.some((a) => a.wikipedia_page_id === storyId) ? prev : [found, ...prev]
+        );
+        focusStory(storyId);
+      } catch {}
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [loading, articles]);
 
   const refreshStash = () => {
     setStashedIdeas(loadStashedIdeas());
@@ -105,6 +167,7 @@ export default function HomePage() {
         stats={userStats}
         stashedCount={stashedIdeas.length}
         onOpenStash={() => setIsStashOpen(true)}
+        onOpenStats={() => setIsStatsOpen(true)}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         activeView={activeView}
@@ -128,6 +191,8 @@ export default function HomePage() {
           <ArchiveView
             latestArticleIds={latestArticleIds}
             onSelectArticle={handleSelectArchiveArticle}
+            onStashChange={refreshStash}
+            onIdeaRead={refreshStats}
           />
         )}
 
@@ -219,7 +284,15 @@ export default function HomePage() {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
                 {filteredArticles.map((article) => (
-                  <div key={article.wikipedia_page_id} id={`article-${article.wikipedia_page_id}`}>
+                  <div
+                    key={article.wikipedia_page_id}
+                    id={`article-${article.wikipedia_page_id}`}
+                    className={
+                      highlightedId === article.wikipedia_page_id
+                        ? 'rounded-3xl ring-2 ring-cyan-400 shadow-lg shadow-cyan-500/20 transition-all'
+                        : ''
+                    }
+                  >
                     <ArticleCard
                       article={article}
                       onStashChange={refreshStash}
@@ -259,6 +332,14 @@ export default function HomePage() {
         onClose={() => setIsStashOpen(false)}
         stashedIdeas={stashedIdeas}
         onUpdate={refreshStash}
+      />
+
+      {/* Habit Stats & Milestones Modal */}
+      <StatsModal
+        isOpen={isStatsOpen}
+        onClose={() => setIsStatsOpen(false)}
+        stats={userStats}
+        stashedCount={stashedIdeas.length}
       />
     </div>
   );

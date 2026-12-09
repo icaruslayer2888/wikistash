@@ -71,6 +71,7 @@ export function toggleStashIdea(item: Omit<StashedIdea, 'saved_at'>): boolean {
 export function loadUserStats(): UserStats {
   const defaultStats: UserStats = {
     streak: 0,
+    longestStreak: 0,
     lastReadDate: '',
     ideasReadToday: 0,
     quizzesSolved: 0,
@@ -129,18 +130,26 @@ function resolveStreakOnActivity(current: UserStats): number {
   return 1;
 }
 
+function buildUpdatedStats(
+  current: UserStats,
+  delta: { ideas?: number; quizzes?: number }
+): UserStats {
+  const nextStreak = resolveStreakOnActivity(current);
+  const nextLongest = Math.max(current.longestStreak ?? 0, nextStreak);
+  return {
+    ...current,
+    streak: nextStreak,
+    longestStreak: nextLongest,
+    lastReadDate: getTodayString(),
+    ideasReadToday: current.ideasReadToday + (delta.ideas ?? 0),
+    totalIdeasRead: current.totalIdeasRead + (delta.ideas ?? 0),
+    quizzesSolved: current.quizzesSolved + (delta.quizzes ?? 0),
+  };
+}
+
 export function incrementIdeasRead(): UserStats {
   const current = loadUserStats();
-  const today = getTodayString();
-
-  const updated: UserStats = {
-    ...current,
-    streak: resolveStreakOnActivity(current),
-    lastReadDate: today,
-    ideasReadToday: current.ideasReadToday + 1,
-    totalIdeasRead: current.totalIdeasRead + 1,
-  };
-
+  const updated = buildUpdatedStats(current, { ideas: 1 });
   saveUserStats(updated);
   return updated;
 }
@@ -178,12 +187,7 @@ export function recordQuizSolved(articleId: number): void {
       localStorage.setItem(QUIZ_KEY, JSON.stringify(solved));
 
       const current = loadUserStats();
-      const updated: UserStats = {
-        ...current,
-        streak: resolveStreakOnActivity(current),
-        lastReadDate: getTodayString(),
-        quizzesSolved: current.quizzesSolved + 1,
-      };
+      const updated = buildUpdatedStats(current, { quizzes: 1 });
       saveUserStats(updated);
     }
   } catch {}

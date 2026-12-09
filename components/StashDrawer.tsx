@@ -1,7 +1,18 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
-import { X, Bookmark, Trash2, Download, Share2, Check } from 'lucide-react';
+import React, { useState, useEffect, useMemo } from 'react';
+import {
+  X,
+  Bookmark,
+  Trash2,
+  Download,
+  Share2,
+  Check,
+  Sparkles,
+  ChevronLeft,
+  ChevronRight,
+  Eye,
+} from 'lucide-react';
 import { StashedIdea, ArticleCategory } from '@/lib/types';
 import { saveStashedIdeas } from '@/lib/storage';
 import { getCategoryTheme } from '@/lib/category-styles';
@@ -22,11 +33,14 @@ export function StashDrawer({
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [copiedAll, setCopiedAll] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
+  const [reviewMode, setReviewMode] = useState(false);
+  const [reviewIndex, setReviewIndex] = useState(0);
+  const [revealed, setRevealed] = useState(false);
 
-  const categories: string[] = [
-    'All',
-    ...Array.from(new Set(stashedIdeas.map((s) => s.category))),
-  ];
+  const categories: string[] = useMemo(
+    () => ['All', ...Array.from(new Set(stashedIdeas.map((s) => s.category)))],
+    [stashedIdeas]
+  );
 
   useEffect(() => {
     if (selectedCategory !== 'All' && !categories.includes(selectedCategory)) {
@@ -37,6 +51,8 @@ export function StashDrawer({
   useEffect(() => {
     if (!isOpen) {
       setConfirmClear(false);
+      setReviewMode(false);
+      setRevealed(false);
       return;
     }
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -46,12 +62,23 @@ export function StashDrawer({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [isOpen, onClose]);
 
-  if (!isOpen) return null;
-
   const filtered =
     selectedCategory === 'All'
       ? stashedIdeas
       : stashedIdeas.filter((s) => s.category === selectedCategory);
+
+  useEffect(() => {
+    if (reviewIndex >= filtered.length && filtered.length > 0) {
+      setReviewIndex(0);
+      setRevealed(false);
+    }
+  }, [reviewIndex, filtered.length]);
+
+  if (!isOpen) return null;
+
+  const safeReviewIndex =
+    filtered.length > 0 ? Math.min(reviewIndex, filtered.length - 1) : 0;
+  const reviewItem = filtered[safeReviewIndex];
 
   const handleRemove = (id: string) => {
     const updated = stashedIdeas.filter((s) => s.id !== id);
@@ -66,6 +93,7 @@ export function StashDrawer({
     }
     saveStashedIdeas([]);
     setConfirmClear(false);
+    setReviewMode(false);
     onUpdate();
   };
 
@@ -125,7 +153,7 @@ ${item.card.insight}
       {/* Drawer */}
       <div className="relative w-full max-w-md bg-[#0d0e1a] border-l border-white/10 shadow-2xl h-full flex flex-col z-10 text-slate-100">
         {/* Header */}
-        <div className="p-5 border-b border-white/10 flex items-center justify-between">
+        <div className="p-5 border-b border-white/10 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2.5">
             <Bookmark className="w-5 h-5 text-cyan-300 fill-cyan-300/25" />
             <h2 className="text-lg font-extrabold">My Stash</h2>
@@ -134,13 +162,32 @@ ${item.card.insight}
             </span>
           </div>
 
-          <button
-            onClick={onClose}
-            className="p-1.5 rounded-full text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
-            aria-label="Close stash"
-          >
-            <X className="w-5 h-5" />
-          </button>
+          <div className="flex items-center gap-2">
+            {filtered.length > 0 && (
+              <button
+                onClick={() => {
+                  setReviewMode((v) => !v);
+                  setReviewIndex(0);
+                  setRevealed(false);
+                }}
+                className={`px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 transition-all ${
+                  reviewMode
+                    ? 'bg-gradient-to-r from-violet-400 to-cyan-400 text-slate-950'
+                    : 'bg-white/5 hover:bg-white/10 text-violet-200 border border-white/10'
+                }`}
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>{reviewMode ? 'List View' : 'Review'}</span>
+              </button>
+            )}
+            <button
+              onClick={onClose}
+              className="p-1.5 rounded-full text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
+              aria-label="Close stash"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
         </div>
 
         {/* Toolbar: Category filters & Actions */}
@@ -151,7 +198,11 @@ ${item.card.insight}
               {categories.map((cat) => (
                 <button
                   key={cat}
-                  onClick={() => setSelectedCategory(cat)}
+                  onClick={() => {
+                    setSelectedCategory(cat);
+                    setReviewIndex(0);
+                    setRevealed(false);
+                  }}
                   className={`text-xs px-3 py-1 rounded-full whitespace-nowrap transition-all font-semibold ${
                     selectedCategory === cat
                       ? 'bg-gradient-to-r from-violet-400 to-cyan-400 text-slate-950 font-bold'
@@ -213,7 +264,7 @@ ${item.card.insight}
           </div>
         )}
 
-        {/* Stash Items List */}
+        {/* Content: Empty, Flashcard Review Mode, or List */}
         <div className="flex-1 overflow-y-auto p-5 space-y-4">
           {stashedIdeas.length === 0 ? (
             <div className="h-full flex flex-col items-center justify-center text-center p-6 text-slate-500">
@@ -229,6 +280,84 @@ ${item.card.insight}
             <div className="text-center py-12 text-xs text-slate-400">
               No ideas saved under &ldquo;{selectedCategory}&rdquo;.
             </div>
+          ) : reviewMode && reviewItem ? (
+            (() => {
+              const theme = getCategoryTheme(reviewItem.category as ArticleCategory);
+              return (
+                <div className="h-full flex flex-col justify-between gap-4">
+                  <div className="flex items-center justify-between text-xs text-slate-400">
+                    <span className="font-bold text-violet-300 uppercase tracking-wider">
+                      Active Recall
+                    </span>
+                    <span className="font-mono">
+                      {safeReviewIndex + 1} / {filtered.length}
+                    </span>
+                  </div>
+
+                  <div className="flex-1 rounded-3xl p-5 bg-gradient-to-b from-[#17192d] to-[#10111f] border border-white/15 flex flex-col justify-between gap-4">
+                    <div>
+                      <span
+                        className={`inline-flex items-center gap-1 text-[10px] font-bold px-2.5 py-0.5 rounded-full border mb-3 ${theme.badgeBg}`}
+                      >
+                        <span>{theme.emoji}</span>
+                        <span>{theme.shortLabel}</span>
+                      </span>
+                      <p className="text-xs text-slate-400 mb-1">
+                        From: {reviewItem.article_title}
+                      </p>
+                      <h3 className="text-lg font-extrabold text-white leading-snug">
+                        {reviewItem.card.title}
+                      </h3>
+                    </div>
+
+                    {revealed ? (
+                      <div className="space-y-3">
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                          {reviewItem.card.insight}
+                        </p>
+                        <div className={`p-3 rounded-xl bg-[#090a14] border ${theme.border} text-xs text-slate-100 font-semibold`}>
+                          <span className="text-cyan-300 font-bold">🔑 </span>
+                          {reviewItem.card.key_takeaway}
+                        </div>
+                      </div>
+                    ) : (
+                      <button
+                        onClick={() => setRevealed(true)}
+                        className="w-full py-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-dashed border-white/20 text-xs font-bold text-cyan-300 flex items-center justify-center gap-2 transition-all"
+                      >
+                        <Eye className="w-4 h-4" />
+                        <span>Tap to Reveal Insight &amp; Takeaway</span>
+                      </button>
+                    )}
+                  </div>
+
+                  <div className="flex items-center justify-between gap-2">
+                    <button
+                      onClick={() => {
+                        setReviewIndex((i) => Math.max(0, i - 1));
+                        setRevealed(false);
+                      }}
+                      disabled={safeReviewIndex === 0}
+                      className="flex-1 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 disabled:opacity-30 text-xs font-bold text-slate-200 flex items-center justify-center gap-1"
+                    >
+                      <ChevronLeft className="w-4 h-4" />
+                      <span>Prev</span>
+                    </button>
+                    <button
+                      onClick={() => {
+                        setReviewIndex((i) => Math.min(filtered.length - 1, i + 1));
+                        setRevealed(false);
+                      }}
+                      disabled={safeReviewIndex === filtered.length - 1}
+                      className="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-violet-500 to-cyan-400 disabled:opacity-30 text-xs font-extrabold text-slate-950 flex items-center justify-center gap-1"
+                    >
+                      <span>Next</span>
+                      <ChevronRight className="w-4 h-4" />
+                    </button>
+                  </div>
+                </div>
+              );
+            })()
           ) : (
             filtered.map((item) => {
               const theme = getCategoryTheme(item.category as ArticleCategory);

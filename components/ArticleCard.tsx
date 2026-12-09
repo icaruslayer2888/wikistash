@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { motion, AnimatePresence, PanInfo } from 'framer-motion';
 import {
   ChevronLeft,
   ChevronRight,
@@ -25,7 +26,15 @@ import {
   recordQuizSolved,
   markIdeaCardRead,
 } from '@/lib/storage';
-import { playCardNarration, stopNarration } from '@/lib/speech';
+import {
+  playCardNarration,
+  stopNarration,
+  PLAYBACK_RATES,
+  PlaybackRate,
+  getSavedPlaybackRate,
+  savePlaybackRate,
+} from '@/lib/speech';
+import { shareOrCopyCard } from '@/lib/share';
 
 interface ArticleCardProps {
   article: ArticleDigest;
@@ -41,7 +50,12 @@ export function ArticleCard({ article, onStashChange, onIdeaRead }: ArticleCardP
   const [selectedQuizOption, setSelectedQuizOption] = useState<number | null>(null);
   const [quizAnswered, setQuizAnswered] = useState(() => isQuizSolved(article.wikipedia_page_id));
   const [thumbError, setThumbError] = useState(false);
+  const [playbackRate, setPlaybackRate] = useState<PlaybackRate>(1);
   const speechTokenRef = useRef<number | undefined>(undefined);
+
+  useEffect(() => {
+    setPlaybackRate(getSavedPlaybackRate());
+  }, []);
 
   const theme = getCategoryTheme(article.category);
   const ideaCards = article.idea_cards || [];
@@ -107,18 +121,18 @@ export function ArticleCard({ article, onStashChange, onIdeaRead }: ArticleCardP
 
   const handleCopyCard = async () => {
     if (!currentCard) return;
-    const textToCopy = `💡 "${currentCard.title}" — WikiStash
-${currentCard.insight}
-
-🔑 ${currentCard.key_takeaway}
-
-Source: ${article.article_title} (${article.wikipedia_url})`;
-
-    try {
-      await navigator.clipboard.writeText(textToCopy);
+    const outcome = await shareOrCopyCard(article, currentCard);
+    if (outcome === 'copied' || outcome === 'shared') {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
-    } catch {}
+    }
+  };
+
+  const handleCycleSpeed = () => {
+    const idx = PLAYBACK_RATES.indexOf(playbackRate);
+    const next = PLAYBACK_RATES[(idx + 1) % PLAYBACK_RATES.length];
+    setPlaybackRate(next);
+    savePlaybackRate(next);
   };
 
   const handleToggleSpeech = () => {
@@ -131,15 +145,27 @@ Source: ${article.article_title} (${article.wikipedia_url})`;
     markIdeaCardRead(article.wikipedia_page_id, currentCard.card_number);
     onIdeaRead?.();
 
+    const rate = getSavedPlaybackRate();
+    setPlaybackRate(rate);
+
     speechTokenRef.current = playCardNarration({
       articleId: article.wikipedia_page_id,
       card: currentCard,
+      playbackRate: rate,
       onStart: () => setIsSpeaking(true),
       onEnd: () => {
         speechTokenRef.current = undefined;
         setIsSpeaking(false);
       },
     });
+  };
+
+  const handleDragEnd = (_: MouseEvent | TouchEvent | PointerEvent, info: PanInfo) => {
+    if (info.offset.x < -55 && currentCardIndex < ideaCards.length - 1) {
+      handleNextCard();
+    } else if (info.offset.x > 55 && currentCardIndex > 0) {
+      handlePrevCard();
+    }
   };
 
   const handleSelectQuizOption = (index: number) => {
@@ -194,6 +220,7 @@ Source: ${article.article_title} (${article.wikipedia_url})`;
         {/* Article Title + Optional Thumbnail */}
         <div className="flex items-start gap-3 mb-3">
           {article.thumbnail_url && !thumbError && (
+            // eslint-disable-next-line @next/next/no-img-element
             <img
               src={article.thumbnail_url}
               alt={article.article_title}
@@ -243,31 +270,46 @@ Source: ${article.article_title} (${article.wikipedia_url})`;
             </div>
           </div>
 
-          {/* Active Idea Card Content */}
-          <div className="rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-[#17192d] to-[#0e101d] border border-white/10 flex-1 flex flex-col justify-between shadow-inner">
-            <div>
-              {/* Card Title */}
-              <h3 className="text-base sm:text-lg font-extrabold text-white mb-2">
-                {currentCard.title}
-              </h3>
+          {/* Active Idea Card Content (Swipeable) */}
+          <div className="rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-[#17192d] to-[#0e101d] border border-white/10 flex-1 flex flex-col justify-between shadow-inner overflow-hidden">
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.div
+                key={currentCard.card_number}
+                drag="x"
+                dragConstraints={{ left: 0, right: 0 }}
+                dragElastic={0.18}
+                onDragEnd={handleDragEnd}
+                initial={{ opacity: 0, x: 14 }}
+                animate={{ opacity: 1, x: 0 }}
+                exit={{ opacity: 0, x: -14 }}
+                transition={{ duration: 0.16, ease: 'easeOut' }}
+                className="flex-1 flex flex-col justify-between cursor-grab active:cursor-grabbing touch-pan-y"
+              >
+                <div>
+                  {/* Card Title */}
+                  <h3 className="text-base sm:text-lg font-extrabold text-white mb-2">
+                    {currentCard.title}
+                  </h3>
 
-              {/* Card Insight */}
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
-                {currentCard.insight}
-              </p>
-            </div>
+                  {/* Card Insight */}
+                  <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
+                    {currentCard.insight}
+                  </p>
+                </div>
 
-            {/* Key Takeaway Callout */}
-            <div
-              className={`p-3.5 rounded-xl border bg-[#090a14]/90 ${theme.border} ${theme.glow} shadow-sm`}
-            >
-              <div className="flex items-start gap-2.5">
-                <span className="text-base leading-none mt-0.5">🔑</span>
-                <p className="text-xs sm:text-sm font-semibold text-slate-100 leading-snug">
-                  {currentCard.key_takeaway}
-                </p>
-              </div>
-            </div>
+                {/* Key Takeaway Callout */}
+                <div
+                  className={`p-3.5 rounded-xl border bg-[#090a14]/90 ${theme.border} ${theme.glow} shadow-sm`}
+                >
+                  <div className="flex items-start gap-2.5">
+                    <span className="text-base leading-none mt-0.5">🔑</span>
+                    <p className="text-xs sm:text-sm font-semibold text-slate-100 leading-snug">
+                      {currentCard.key_takeaway}
+                    </p>
+                  </div>
+                </div>
+              </motion.div>
+            </AnimatePresence>
 
             {/* Quick Actions Bar */}
             <div className="flex items-center justify-between pt-4 mt-3.5 border-t border-white/10">
@@ -288,6 +330,15 @@ Source: ${article.article_title} (${article.wikipedia_url})`;
                     <Volume2 className="w-3.5 h-3.5" />
                   )}
                   <span className="hidden sm:inline">{isSpeaking ? 'Stop' : 'Listen'}</span>
+                </button>
+
+                {/* Playback Speed Button */}
+                <button
+                  onClick={handleCycleSpeed}
+                  className="px-2 py-1.5 rounded-xl text-[11px] font-mono font-bold text-slate-400 hover:text-cyan-300 hover:bg-white/5 active:scale-95 transition-all"
+                  title="Change audio speed"
+                >
+                  {playbackRate}x
                 </button>
 
                 {/* Copy Card Button */}

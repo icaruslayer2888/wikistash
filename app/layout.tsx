@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: 'WikiStash — Bite-Sized Daily Brain Fuel',
   description:
     'Turn wild Wikipedia rabbit holes into 3-minute swipeable idea cards, takeaways, and quick quizzes every day.',
+  manifest: '/manifest.json',
+  icons: {
+    icon: '/icon.svg',
+    apple: '/icon.svg',
+  },
   keywords: [
     'micro-learning',
     'Wikipedia facts',

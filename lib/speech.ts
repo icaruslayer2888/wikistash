@@ -1,11 +1,42 @@
 import { IdeaCard } from './types';
 
+export const PLAYBACK_RATES = [1, 1.25, 1.5] as const;
+export type PlaybackRate = (typeof PLAYBACK_RATES)[number];
+
+const PLAYBACK_RATE_KEY = 'wikistash_playback_rate_v1';
+
 interface NarrationOptions {
   articleId: number;
   card: IdeaCard;
   playbackRate?: number;
   onStart?: () => void;
   onEnd?: () => void;
+  onComplete?: () => void;
+}
+
+export function getSavedPlaybackRate(): PlaybackRate {
+  if (typeof window === 'undefined') return 1;
+  try {
+    const raw = Number(localStorage.getItem(PLAYBACK_RATE_KEY));
+    if (PLAYBACK_RATES.includes(raw as PlaybackRate)) {
+      return raw as PlaybackRate;
+    }
+  } catch {}
+  return 1;
+}
+
+export function savePlaybackRate(rate: PlaybackRate): void {
+  if (typeof window === 'undefined') return;
+  try {
+    localStorage.setItem(PLAYBACK_RATE_KEY, String(rate));
+  } catch {}
+  setActivePlaybackRate(rate);
+}
+
+export function setActivePlaybackRate(rate: number): void {
+  if (activeAudio) {
+    activeAudio.playbackRate = rate;
+  }
 }
 
 let activeToken = 0;
@@ -91,7 +122,8 @@ function speakWithBrowserFallback(
   card: IdeaCard,
   playbackRate: number,
   token: number,
-  onEnd?: () => void
+  onEnd?: () => void,
+  onComplete?: () => void
 ): boolean {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
     return false;
@@ -119,6 +151,7 @@ function speakWithBrowserFallback(
         activeOnEnd = null;
       }
       onEnd?.();
+      onComplete?.();
       return;
     }
 
@@ -171,6 +204,7 @@ export function playCardNarration({
   playbackRate = 1,
   onStart,
   onEnd,
+  onComplete,
 }: NarrationOptions): number {
   stopNarration();
 
@@ -197,12 +231,19 @@ export function playCardNarration({
         activeAudio = null;
         activeOnEnd = null;
         onEnd?.();
+        onComplete?.();
       };
 
       audio.onerror = () => {
         if (token !== activeToken) return;
         activeAudio = null;
-        const started = speakWithBrowserFallback(card, playbackRate, token, onEnd);
+        const started = speakWithBrowserFallback(
+          card,
+          playbackRate,
+          token,
+          onEnd,
+          onComplete
+        );
         if (!started) {
           activeOnEnd = null;
           onEnd?.();
@@ -218,7 +259,13 @@ export function playCardNarration({
       }
     }
 
-    const started = speakWithBrowserFallback(card, playbackRate, token, onEnd);
+    const started = speakWithBrowserFallback(
+      card,
+      playbackRate,
+      token,
+      onEnd,
+      onComplete
+    );
     if (!started && token === activeToken) {
       activeOnEnd = null;
       onEnd?.();

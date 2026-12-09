@@ -44,6 +44,7 @@ export interface StashedIdea {
 
 export interface UserStats {
   streak: number;
+  longestStreak?: number;
   lastReadDate: string;
   ideasReadToday: number;
   quizzesSolved: number;

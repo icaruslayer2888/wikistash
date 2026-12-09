@@ -1,9 +1,10 @@
 'use client';
 
 import React, { useState, useEffect, useMemo } from 'react';
-import { Calendar, Search, Clock, ExternalLink, ChevronRight, BookOpen, X } from 'lucide-react';
-import { ArticleCategory } from '@/lib/types';
+import { Calendar, Search, Clock, ChevronRight, BookOpen, X, Loader2 } from 'lucide-react';
+import { ArticleCategory, ArticleDigest } from '@/lib/types';
 import { CATEGORIES, getCategoryTheme } from '@/lib/category-styles';
+import { ArticleCard } from '@/components/ArticleCard';
 
 interface ArchiveIndexEntry {
   wikipedia_page_id: number;
@@ -19,13 +20,22 @@ interface ArchiveIndexEntry {
 interface ArchiveViewProps {
   latestArticleIds: Set<number>;
   onSelectArticle: (pageId: number) => void;
+  onStashChange?: () => void;
+  onIdeaRead?: () => void;
 }
 
-export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewProps) {
+export function ArchiveView({
+  latestArticleIds,
+  onSelectArticle,
+  onStashChange,
+  onIdeaRead,
+}: ArchiveViewProps) {
   const [archive, setArchive] = useState<ArchiveIndexEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
+  const [loadingPageId, setLoadingPageId] = useState<number | null>(null);
+  const [archivedStory, setArchivedStory] = useState<ArticleDigest | null>(null);
 
   useEffect(() => {
     async function loadArchive() {
@@ -43,6 +53,46 @@ export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewPr
     }
     loadArchive();
   }, []);
+
+  useEffect(() => {
+    if (!archivedStory) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setArchivedStory(null);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [archivedStory]);
+
+  const handleOpenEntry = async (art: ArchiveIndexEntry) => {
+    if (latestArticleIds.has(art.wikipedia_page_id)) {
+      onSelectArticle(art.wikipedia_page_id);
+      return;
+    }
+
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(art.published_date)) {
+      window.open(`https://en.wikipedia.org/?curid=${art.wikipedia_page_id}`, '_blank', 'noopener,noreferrer');
+      return;
+    }
+
+    setLoadingPageId(art.wikipedia_page_id);
+    try {
+      const res = await fetch(`/data/by-date/${art.published_date}.json`);
+      if (res.ok) {
+        const dayStories = (await res.json()) as ArticleDigest[];
+        const found = dayStories.find((s) => s.wikipedia_page_id === art.wikipedia_page_id);
+        if (found) {
+          setArchivedStory(found);
+          return;
+        }
+      }
+    } catch {
+      // Fallback below
+    } finally {
+      setLoadingPageId(null);
+    }
+
+    window.open(`https://en.wikipedia.org/?curid=${art.wikipedia_page_id}`, '_blank', 'noopener,noreferrer');
+  };
 
   const { groupedByDate, sortedDates } = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -80,7 +130,7 @@ export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewPr
           Story Archive
         </h1>
         <p className="text-sm text-slate-400">
-          Revisit past daily topics or explore older rabbit holes on Wikipedia.
+          Revisit past daily drops and explore every topic right inside WikiStash.
         </p>
       </div>
 
@@ -159,13 +209,13 @@ export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewPr
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {groupedByDate[date].map((art) => {
                   const theme = getCategoryTheme(art.category);
-                  const inLatestFeed = latestArticleIds.has(art.wikipedia_page_id);
+                  const isLoadingItem = loadingPageId === art.wikipedia_page_id;
 
                   return (
                     <button
                       key={art.wikipedia_page_id}
                       type="button"
-                      onClick={() => onSelectArticle(art.wikipedia_page_id)}
+                      onClick={() => handleOpenEntry(art)}
                       className={`text-left p-4 rounded-2xl bg-[#121322]/90 border border-white/10 ${theme.cardBorder} hover:bg-[#17192d] transition-all flex flex-col justify-between group`}
                     >
                       <div>
@@ -192,17 +242,15 @@ export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewPr
                       </div>
 
                       <div className="pt-2.5 border-t border-white/10 flex items-center justify-between text-xs font-semibold">
-                        <span className={inLatestFeed ? 'text-cyan-300' : 'text-slate-400 group-hover:text-violet-300'}>
+                        <span className="text-cyan-300">
                           {typeof art.idea_cards_count === 'number'
                             ? `${art.idea_cards_count} Idea Cards`
-                            : inLatestFeed
-                              ? 'Open idea cards'
-                              : 'Read on Wikipedia'}
+                            : 'Open story'}
                         </span>
-                        {inLatestFeed ? (
-                          <ChevronRight className="w-4 h-4 text-cyan-300 group-hover:translate-x-1 transition-transform" />
+                        {isLoadingItem ? (
+                          <Loader2 className="w-4 h-4 text-cyan-300 animate-spin" />
                         ) : (
-                          <ExternalLink className="w-3.5 h-3.5 text-slate-400 group-hover:text-violet-300 transition-colors" />
+                          <ChevronRight className="w-4 h-4 text-cyan-300 group-hover:translate-x-1 transition-transform" />
                         )}
                       </div>
                     </button>
@@ -211,6 +259,32 @@ export function ArchiveView({ latestArticleIds, onSelectArticle }: ArchiveViewPr
               </div>
             </div>
           ))}
+        </div>
+      )}
+
+      {/* In-App Archived Story Reader Modal */}
+      {archivedStory && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 overflow-y-auto">
+          <div
+            className="fixed inset-0 bg-black/80 backdrop-blur-sm"
+            onClick={() => setArchivedStory(null)}
+          />
+          <div className="relative z-10 w-full max-w-xl my-auto">
+            <div className="flex justify-end mb-2">
+              <button
+                onClick={() => setArchivedStory(null)}
+                className="px-3 py-1.5 rounded-full bg-[#17192d] border border-white/15 text-xs font-bold text-slate-200 hover:text-white flex items-center gap-1"
+              >
+                <X className="w-3.5 h-3.5" />
+                <span>Close</span>
+              </button>
+            </div>
+            <ArticleCard
+              article={archivedStory}
+              onStashChange={onStashChange}
+              onIdeaRead={onIdeaRead}
+            />
+          </div>
         </div>
       )}
     </div>

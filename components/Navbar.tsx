@@ -9,6 +9,7 @@ interface NavbarProps {
   stats: UserStats;
   stashedCount: number;
   onOpenStash: () => void;
+  onOpenStats: () => void;
   searchQuery: string;
   onSearchChange: (q: string) => void;
   activeView: 'feed' | 'quick-flip' | 'archive';
@@ -19,6 +20,7 @@ export function Navbar({
   stats,
   stashedCount,
   onOpenStash,
+  onOpenStats,
   searchQuery,
   onSearchChange,
   activeView,
@@ -98,13 +100,14 @@ export function Navbar({
           {/* Habit Stats & Stash */}
           <div className="flex items-center gap-2 sm:gap-2.5">
             {/* Daily Streak */}
-            <div
-              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-bold border transition-colors ${
+            <button
+              onClick={onOpenStats}
+              className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-full text-xs font-bold border active:scale-95 transition-all ${
                 stats.streak > 0
-                  ? 'bg-amber-500/15 text-amber-300 border-amber-400/35'
-                  : 'bg-[#131424] text-slate-400 border-white/10'
+                  ? 'bg-amber-500/15 text-amber-300 border-amber-400/35 hover:bg-amber-500/25'
+                  : 'bg-[#131424] text-slate-400 border-white/10 hover:text-white'
               }`}
-              title={`Daily Streak: ${stats.streak} day(s)`}
+              title={`Daily Streak: ${stats.streak} day(s) — click for stats & badges`}
             >
               <Flame
                 className={`w-3.5 h-3.5 ${
@@ -112,16 +115,17 @@ export function Navbar({
                 }`}
               />
               <span>{stats.streak}d</span>
-            </div>
+            </button>
 
             {/* Daily Goal Pill */}
-            <div
-              className={`hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full text-xs border transition-colors ${
+            <button
+              onClick={onOpenStats}
+              className={`hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full text-xs border active:scale-95 transition-all ${
                 goalComplete
-                  ? 'bg-emerald-500/15 border-emerald-400/35 text-emerald-300'
-                  : 'bg-[#131424] border-white/10 text-slate-300'
+                  ? 'bg-emerald-500/15 border-emerald-400/35 text-emerald-300 hover:bg-emerald-500/25'
+                  : 'bg-[#131424] border-white/10 text-slate-300 hover:border-white/20'
               }`}
-              title={`Daily Goal: ${stats.ideasReadToday}/${DAILY_GOAL_TARGET} ideas today`}
+              title={`Daily Goal: ${stats.ideasReadToday}/${DAILY_GOAL_TARGET} ideas today — click for stats & badges`}
             >
               <div className="w-12 h-1.5 bg-slate-800 rounded-full overflow-hidden">
                 <div
@@ -136,7 +140,7 @@ export function Navbar({
               <span className="font-mono text-[11px] font-semibold">
                 {stats.ideasReadToday}/{DAILY_GOAL_TARGET}
               </span>
-            </div>
+            </button>
 
             {/* Stash Drawer Button */}
             <button

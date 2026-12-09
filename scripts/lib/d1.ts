@@ -163,23 +163,52 @@ export async function insertArticlesToD1(
   return inserted;
 }
 
+interface D1ArticleRow {
+  wikipedia_page_id: number;
+  published_date: string;
+  article_title: string;
+  wikipedia_url: string;
+  thumbnail_url: string | null;
+  category: string;
+  read_time_minutes: number;
+  hook: string;
+  digest_json: string;
+}
+
+function mapD1RowToDigest(row: D1ArticleRow): ArticleDigest {
+  let parsedDigest: Partial<ArticleDigest> = {};
+  try {
+    parsedDigest = JSON.parse(row.digest_json || '{}');
+  } catch {
+    parsedDigest = {};
+  }
+
+  return {
+    wikipedia_page_id: row.wikipedia_page_id,
+    published_date: row.published_date,
+    article_title: row.article_title,
+    wikipedia_url: row.wikipedia_url,
+    thumbnail_url: row.thumbnail_url ?? null,
+    category: row.category,
+    read_time_minutes: row.read_time_minutes,
+    hook: row.hook || parsedDigest.hook || '',
+    idea_cards: Array.isArray(parsedDigest.idea_cards) ? parsedDigest.idea_cards : [],
+    quiz: parsedDigest.quiz || {
+      question: `What is a central focus of ${row.article_title}?`,
+      options: ['Core concepts & context', 'Unrelated topic', 'None of the above'],
+      correct_index: 0,
+      explanation: 'Based on the article summary.',
+    },
+  };
+}
+
 export async function exportFeedFromD1(
   overrideConfig?: D1Config,
   limit: number = 50
 ): Promise<ExportFeedResult> {
   const safeLimit = Number.isFinite(limit) && limit > 0 ? Math.min(Math.floor(limit), 500) : 50;
 
-  const latestResult = await queryD1<{
-    wikipedia_page_id: number;
-    published_date: string;
-    article_title: string;
-    wikipedia_url: string;
-    thumbnail_url: string | null;
-    category: string;
-    read_time_minutes: number;
-    hook: string;
-    digest_json: string;
-  }>(
+  const latestResult = await queryD1<D1ArticleRow>(
     `SELECT
       wikipedia_page_id,
       published_date,
@@ -197,33 +226,7 @@ export async function exportFeedFromD1(
     overrideConfig
   );
 
-  const latestRows = latestResult.results || [];
-  const feed: ArticleDigest[] = latestRows.map((row) => {
-    let parsedDigest: Partial<ArticleDigest> = {};
-    try {
-      parsedDigest = JSON.parse(row.digest_json || '{}');
-    } catch {
-      parsedDigest = {};
-    }
-
-    return {
-      wikipedia_page_id: row.wikipedia_page_id,
-      published_date: row.published_date,
-      article_title: row.article_title,
-      wikipedia_url: row.wikipedia_url,
-      thumbnail_url: row.thumbnail_url ?? null,
-      category: row.category,
-      read_time_minutes: row.read_time_minutes,
-      hook: row.hook || parsedDigest.hook || '',
-      idea_cards: Array.isArray(parsedDigest.idea_cards) ? parsedDigest.idea_cards : [],
-      quiz: parsedDigest.quiz || {
-        question: `What is a central focus of ${row.article_title}?`,
-        options: ['Core concepts & context', 'Unrelated topic', 'None of the above'],
-        correct_index: 0,
-        explanation: 'Based on the article summary.',
-      },
-    };
-  });
+  const feed: ArticleDigest[] = (latestResult.results || []).map(mapD1RowToDigest);
 
   const archiveResult = await queryD1<{
     wikipedia_page_id: number;
@@ -249,7 +252,8 @@ export async function exportFeedFromD1(
   const archiveRows = archiveResult.results || [];
 
   const outDir = path.join(process.cwd(), 'public', 'data');
-  await fs.mkdir(outDir, { recursive: true });
+  const byDateDir = path.join(outDir, 'by-date');
+  await fs.mkdir(byDateDir, { recursive: true });
   await fs.writeFile(path.join(outDir, 'latest.json'), JSON.stringify(feed, null, 2), 'utf8');
   await fs.writeFile(
     path.join(outDir, 'archive-index.json'),
@@ -257,8 +261,54 @@ export async function exportFeedFromD1(
     'utf8'
   );
 
+  const distinctDates = Array.from(
+    new Set(
+      archiveRows
+        .map((r) => r.published_date)
+        .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+    )
+  ).sort((a, b) => b.localeCompare(a));
+
+  let exportedDateFiles = 0;
+  for (let i = 0; i < distinctDates.length; i++) {
+    const date = distinctDates[i];
+    const dateFile = path.join(byDateDir, `${date}.json`);
+    let exists = false;
+    try {
+      await fs.access(dateFile);
+      exists = true;
+    } catch {
+      exists = false;
+    }
+
+    // Always refresh the 3 newest dates; write older dates once
+    if (i < 3 || !exists) {
+      const dateResult = await queryD1<D1ArticleRow>(
+        `SELECT
+          wikipedia_page_id,
+          published_date,
+          article_title,
+          wikipedia_url,
+          thumbnail_url,
+          category,
+          read_time_minutes,
+          hook,
+          digest_json
+        FROM articles
+        WHERE published_date = ?
+        ORDER BY wikipedia_page_id DESC`,
+        [date],
+        overrideConfig
+      );
+      const dateDigests = (dateResult.results || []).map(mapD1RowToDigest);
+      await fs.writeFile(dateFile, JSON.stringify(dateDigests), 'utf8');
+      exportedDateFiles++;
+    }
+  }
+
   console.log(`Exported ${feed.length} articles to public/data/latest.json.`);
   console.log(`Exported ${archiveRows.length} entries to public/data/archive-index.json.`);
+  console.log(`Updated ${exportedDateFiles} per-date archive files in public/data/by-date/.`);
 
   return {
     latestCount: feed.length,
