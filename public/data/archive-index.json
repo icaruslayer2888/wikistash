@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 80457127,
+    "published_date": "2026-12-09",
+    "article_title": "The Revolutionaries (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a major Indian period drama on Amazon Prime reimagines the gritty untold stories of freedom fighters like Rash Behari Bose?"
+  },
+  {
+    "wikipedia_page_id": 76385885,
+    "published_date": "2026-12-09",
+    "article_title": "Martha Lillard",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine living inside a massive metal cylinder for decades just to take your next breath."
+  },
+  {
+    "wikipedia_page_id": 76151285,
+    "published_date": "2026-12-09",
+    "article_title": "Pontic War",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "While Rome was tearing itself apart in a massive civil war, one king tried to sneakily rebuild a legendary empire right under Julius Caesar's nose."
+  },
+  {
+    "wikipedia_page_id": 75960863,
+    "published_date": "2026-12-09",
+    "article_title": "AdventHealth North Pinellas",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a tiny 12-bed hospital in Florida once caused a massive municipal feud, nearly went bankrupt with junk-bond debt, and had to be evacuated four times by hurricanes?"
+  },
+  {
+    "wikipedia_page_id": 66218435,
+    "published_date": "2026-12-09",
+    "article_title": "Donna Rozar",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know it took Donna Rozar five distinct election campaigns spanning decades before she finally won a seat in the Wisconsin State Assembly?"
+  },
+  {
+    "wikipedia_page_id": 65559087,
+    "published_date": "2026-12-09",
+    "article_title": "The Chill Factor (1993 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you ever play a makeshift Ouija board found in an abandoned, snow-covered religious camp in the middle of nowhere?"
+  },
+  {
+    "wikipedia_page_id": 64359868,
+    "published_date": "2026-12-09",
+    "article_title": "Domocao Alonto",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a Filipino senator secretly fought in the underground resistance during World War II while serving as a mayor under Japanese rule?"
+  },
+  {
+    "wikipedia_page_id": 57243272,
+    "published_date": "2026-12-09",
+    "article_title": "Asemonea tanikawai",
+    "category": "Nature & Space",
+    "read_time_minutes": 2,
+    "hook": "Meet the jumping spider that hates to jump and prefers a quiet walk on the underside of a leaf instead."
+  },
+  {
+    "wikipedia_page_id": 49484679,
+    "published_date": "2026-12-09",
+    "article_title": "Tiger Kirchharz",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine being named after a fictional wooden duck so convincingly that it legally and socially becomes your entire identity."
+  },
+  {
+    "wikipedia_page_id": 42342056,
+    "published_date": "2026-12-09",
+    "article_title": "Ashwini Kumar Choubey",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you claim you were deep in contemplation if caught napping during a national crisis meeting?"
+  },
+  {
+    "wikipedia_page_id": 41741171,
+    "published_date": "2026-12-09",
+    "article_title": "María J. Esteban",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "What happens when a top mathematician uses complex equations to predict how rigid objects interact with rushing fluids?"
+  },
+  {
+    "wikipedia_page_id": 38088631,
+    "published_date": "2026-12-09",
+    "article_title": "Resuscitative thoracotomy",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Colloquially known as cracking the chest, this high-stakes emergency procedure is an absolute last resort when a patient is actively slipping away from severe trauma."
+  },
+  {
+    "wikipedia_page_id": 33622938,
+    "published_date": "2026-12-09",
+    "article_title": "Sam Henry (musicologist)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "To get isolated country folk to share their secret folk tunes, this 1920s pension officer would show up at their door with a fiddle and a tin whistle."
+  },
+  {
+    "wikipedia_page_id": 27701398,
+    "published_date": "2026-12-09",
+    "article_title": "John D. Hickerson",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know a quiet diplomat born in tiny Crawford, Texas, became one of the secret architects behind the creation of NATO?"
+  },
+  {
+    "wikipedia_page_id": 27479435,
+    "published_date": "2026-12-09",
+    "article_title": "Canford Cliffs (horse)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine being one of the greatest racehorses on the planet, only to be remembered globally for starring in the legendary Duel on the Downs against the unstoppable Frankel."
+  },
+  {
+    "wikipedia_page_id": 25351007,
+    "published_date": "2026-12-09",
+    "article_title": "United States Navy SEAL selection and training",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Only a fraction of candidates survive Navy SEAL training, enduring a grueling gauntlet where sleeping for four hours total in a week is considered a luxury."
+  },
+  {
+    "wikipedia_page_id": 22832188,
+    "published_date": "2026-12-09",
+    "article_title": "Lawrence Clarke (hurdler)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you guess that an elite Olympic hurdler who went to Eton would later trade the track for a high-stakes career as a hedge fund manager and inherit a British baronetcy?"
+  },
+  {
+    "wikipedia_page_id": 18022495,
+    "published_date": "2026-12-09",
+    "article_title": "Cecily Mutitu Mbarire",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that out of forty-seven counties in Kenya, only seven women managed to win gubernatorial seats in 2022, and Cecily Mbarire was one of those trailblazers?"
+  },
+  {
+    "wikipedia_page_id": 16097072,
+    "published_date": "2026-12-09",
+    "article_title": "Ocozocoautla de Espinosa",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a Mexican town's carnival features epic street battles between biblical heroes, Spanish conquerors, and mystical tigers?"
+  },
+  {
+    "wikipedia_page_id": 15917254,
+    "published_date": "2026-12-09",
+    "article_title": "Ruger M77",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Ever wonder how a single rifle launch capitalized on a competitor's design mistake to completely reshape the hunting market?"
+  },
+  {
+    "wikipedia_page_id": 15463899,
+    "published_date": "2026-12-09",
+    "article_title": "Archdiocese of Rossano-Cariati",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine refusing to build warships for the Byzantine fleet, burning them in your own harbor instead, and still keeping your distinct cultural identity for centuries."
+  },
+  {
+    "wikipedia_page_id": 12448113,
+    "published_date": "2026-12-09",
+    "article_title": "Richard D. Gholson",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine quitting your job as governor thousands of miles away just so you don't have to spend a single day working under Abraham Lincoln."
+  },
+  {
+    "wikipedia_page_id": 11467158,
+    "published_date": "2026-12-09",
+    "article_title": "Nikolay Alexeyev",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine winning a landmark human rights case against an entire nation after years of having every single public march you planned officially banned."
+  },
+  {
+    "wikipedia_page_id": 9471668,
+    "published_date": "2026-12-09",
+    "article_title": "Wervicq-Sud",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine waking up one day to find a treaty has legally split your hometown from your family across the river."
+  },
+  {
+    "wikipedia_page_id": 9115037,
+    "published_date": "2026-12-09",
+    "article_title": "Browne-Clayton Monument",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you build a massive 94-foot Roman pillar in the Irish countryside just because your general died in battle?"
+  },
+  {
+    "wikipedia_page_id": 8610165,
+    "published_date": "2026-12-09",
+    "article_title": "Limkokwing University of Creative Technology",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Would you want to study at a private global university that expanded across multiple continents yet faced major political and cultural controversies along the way?"
+  },
+  {
+    "wikipedia_page_id": 7413655,
+    "published_date": "2026-12-09",
+    "article_title": "United States Court of Appeals for Veterans Claims",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that from the American Revolutionary War all the way until 1988, veterans denied benefits had zero right to appeal to an independent court?"
+  },
+  {
+    "wikipedia_page_id": 6046709,
+    "published_date": "2026-12-09",
+    "article_title": "Maryland Route 158",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Did you know a busy Maryland highway once featured four complex interchanges before getting completely downgraded into a simple two-lane road?"
+  },
+  {
+    "wikipedia_page_id": 6013186,
+    "published_date": "2026-12-09",
+    "article_title": "RAF Nicosia",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a bustling wartime Royal Air Force hub in Cyprus is now a quiet UN helicopter base frozen in time?"
+  },
+  {
+    "wikipedia_page_id": 5801779,
+    "published_date": "2026-12-09",
+    "article_title": "Natalie Press",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "Would you believe that a humble video store clerk went straight from working the counter to starring in an Oscar-winning film?"
+  },
+  {
+    "wikipedia_page_id": 4148294,
+    "published_date": "2026-12-09",
+    "article_title": "Kerala Yukthivadi Sangham",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a famous spiritual leader's own disciple rewrites a divine motto to say 'No caste, no religion, no God'?"
+  },
+  {
+    "wikipedia_page_id": 3919643,
+    "published_date": "2026-12-09",
+    "article_title": "Forest Lake, Queensland",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a thriving Australian suburb with over 22,000 residents was entirely built around a multi-million-dollar artificial lake?"
+  },
+  {
+    "wikipedia_page_id": 3119476,
+    "published_date": "2026-12-09",
+    "article_title": "Asko Appliances",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know a famous Swedish appliance brand had to think twice before launching in Spain because its name literally translates to disgust?"
+  },
+  {
+    "wikipedia_page_id": 2665499,
+    "published_date": "2026-12-09",
+    "article_title": "The Dogs D'Amour",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when you mix Rolling Stones-style blues rock with Charles Bukowski poetry and glam punk chaos?"
+  },
+  {
+    "wikipedia_page_id": 2348227,
+    "published_date": "2026-12-09",
+    "article_title": "Dornbusch (Frankfurt am Main)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you guess that a bustling modern neighborhood in Frankfurt was named entirely after ancient defensive thornbushes?"
+  },
+  {
+    "wikipedia_page_id": 2142481,
+    "published_date": "2026-12-09",
+    "article_title": "Macandrew Bay",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know this scenic New Zealand suburb was once nicknamed 'The Hundreds' because the foreshore was completely choked with giant boulders?"
+  },
+  {
+    "wikipedia_page_id": 2071500,
+    "published_date": "2026-12-09",
+    "article_title": "The Six Wives of Henry VIII (album)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ever heard of a chart-topping rock album about British royalty that has zero words and was inspired by an airport paperback?"
+  },
+  {
+    "wikipedia_page_id": 1321065,
+    "published_date": "2026-12-09",
+    "article_title": "Myoporum laetum",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Did you know New Zealand's native ngaio tree contains a liver toxin, yet ancient legend claims a woman was violently pulled up into the moon while desperately clinging to its branches?"
+  },
+  {
+    "wikipedia_page_id": 1318426,
+    "published_date": "2026-12-09",
+    "article_title": "Dundas light rail station",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Did you know a single expensive bridge caused the financial collapse of an entire private railway company, leaving behind a station that rose from the ashes?"
+  },
+  {
+    "wikipedia_page_id": 972190,
+    "published_date": "2026-12-09",
+    "article_title": "Fradley Junction",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you guess that a shortage of cash in the eighteenth century completely scrambled who actually owns parts of England's most famous waterways?"
+  },
+  {
+    "wikipedia_page_id": 826694,
+    "published_date": "2026-12-09",
+    "article_title": "Mariawald Abbey",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "For centuries, German monks at Mariawald Abbey survived wars, expulsions, and government crackdowns, only to see the historic monastery close its doors forever in 2018."
+  },
+  {
+    "wikipedia_page_id": 434128,
+    "published_date": "2026-12-09",
+    "article_title": "Earl of Westmorland",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a medieval English noble family manage to build a dynasty by marrying off their children to almost every royal rival in sight?"
+  },
+  {
+    "wikipedia_page_id": 430717,
+    "published_date": "2026-12-09",
+    "article_title": "Nicola Porpora",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "The master vocal coach who trained opera's richest superstars and mentored a young Joseph Haydn ended up dying so broke that his funeral had to be funded by charity."
+  },
+  {
+    "wikipedia_page_id": 260732,
+    "published_date": "2026-12-09",
+    "article_title": "Walworth, Wisconsin",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a tiny Wisconsin village of under 3,000 people played a massive role in American culinary history?"
+  },
+  {
+    "wikipedia_page_id": 172583,
+    "published_date": "2026-12-09",
+    "article_title": "Stuart Bell",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "From miner's son to international lawyer and knighted politician, Stuart Bell spent nearly three decades in Parliament while sparking major controversies over attendance and child abuse inquiries."
+  },
+  {
+    "wikipedia_page_id": 118177,
+    "published_date": "2026-12-09",
+    "article_title": "Riverside Township, Michigan",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you guess that a tiny rural township in Michigan once housed a post office with the incredibly optimistic name Communities Forward?"
+  },
+  {
+    "wikipedia_page_id": 63683,
+    "published_date": "2026-12-09",
+    "article_title": "Scottish country dance",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Scotland's national ballroom dance actually started as a trendy upper-class craze in 18th-century London?"
+  },
+  {
+    "wikipedia_page_id": 55568,
+    "published_date": "2026-12-09",
+    "article_title": "Second Bank of the United States",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that the largest monied corporation in the entire world during the 1800s was an American national bank that ultimately got completely destroyed by a presidential blood feud?"
+  },
+  {
+    "wikipedia_page_id": 30889,
+    "published_date": "2026-12-09",
+    "article_title": "Thomas Hare (political reformer)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a humble Victorian solicitor's clerk casually invented a voting system still used across the globe today?"
+  },
+  {
+    "wikipedia_page_id": 28309,
+    "published_date": "2026-12-09",
+    "article_title": "Sonic Youth",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a legendary rock band redefines the instrument by stuffing guitars with screwdrivers and drumsticks?"
+  },
+  {
     "wikipedia_page_id": 84183602,
     "published_date": "2026-12-08",
     "article_title": "Student List",
