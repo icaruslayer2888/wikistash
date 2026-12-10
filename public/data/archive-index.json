@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 84286610,
+    "published_date": "2026-12-10",
+    "article_title": "Presley Gerber",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine growing up with supermodel royalty, walking major international runways by sixteen, and yet facing intensely private battles with addiction and mental health in the public eye."
+  },
+  {
+    "wikipedia_page_id": 84163385,
+    "published_date": "2026-12-10",
+    "article_title": "You Can See Everything",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Disgraced Theranos founder Elizabeth Holmes invited documentary filmmakers into her home right before prison, kicking off one of the strangest psychological experiments in movie history."
+  },
+  {
+    "wikipedia_page_id": 84081321,
+    "published_date": "2026-12-10",
+    "article_title": "Wrestlepalooza (2026)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "For the first time in history, WWE is taking the classic Wrestlepalooza event completely outside of North America down to Perth, Australia."
+  },
+  {
+    "wikipedia_page_id": 82157792,
+    "published_date": "2026-12-10",
+    "article_title": "The Body (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "When a fake Satanic ritual goes wrong at an abandoned convent, a group of Catholic schoolgirls accidentally spark mass hysteria and global viral fame."
+  },
+  {
+    "wikipedia_page_id": 81783243,
+    "published_date": "2026-12-10",
+    "article_title": "Scene (2026 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a celebrated police detective solves major criminal cases while secretly losing 90% of his vision?"
+  },
+  {
+    "wikipedia_page_id": 81252503,
+    "published_date": "2026-12-10",
+    "article_title": "Ulrich Siegmund",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "At just 36 years old, Ulrich Siegmund became Germany's youngest state minister-president and the first from a far-right party since 1945."
+  },
+  {
+    "wikipedia_page_id": 79778862,
+    "published_date": "2026-12-10",
+    "article_title": "2025 Pahalgam attack",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a single brutal assault in a scenic Himalayan valley trigger a military standoff between two nuclear-armed neighbors?"
+  },
+  {
+    "wikipedia_page_id": 78095893,
+    "published_date": "2026-12-10",
+    "article_title": "Pride and Prejudice (2026 TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you trust a progressive, Netflix-style reinvention of Jane Austen's ultimate matchmaking classic starring Emma Corrin and Jack Lowden?"
+  },
+  {
+    "wikipedia_page_id": 77097294,
+    "published_date": "2026-12-10",
+    "article_title": "The Hunger Games: Sunrise on the Reaping",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before he was Katniss Everdeen's cynical, drunken mentor, a sixteen-year-old Haymitch Abernathy outsmarted the Capitol in the bloodiest Hunger Games in Panem history."
+  },
+  {
+    "wikipedia_page_id": 76879288,
+    "published_date": "2026-12-10",
+    "article_title": "Godzilla x Kong: Supernova",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know this blockbuster is the 40th Godzilla movie and features a crystalline meteor crash?"
+  },
+  {
+    "wikipedia_page_id": 74732982,
+    "published_date": "2026-12-10",
+    "article_title": "Ruby Franke",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "How did a mega-popular family vlogger with 2.5 million subscribers secretly descend into extreme child torture under the guise of parenting advice?"
+  },
+  {
+    "wikipedia_page_id": 72289240,
+    "published_date": "2026-12-10",
+    "article_title": "Anna's Archive",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a single shadow library search engine indexes over 300 million books and academic papers, handling more daily downloads than the entire New York Public Library?"
+  },
+  {
+    "wikipedia_page_id": 70042775,
+    "published_date": "2026-12-10",
+    "article_title": "Grand Theft Auto VI",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a single video game launch managed to pull in a mind-blowing 3.79 billion dollars on its very first day?"
+  },
+  {
+    "wikipedia_page_id": 66131620,
+    "published_date": "2026-12-10",
+    "article_title": "Avengers: Doomsday",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when Iron Man trades his high-tech armor for a villainous mask and becomes the ultimate existential threat to the multiverse?"
+  },
+  {
+    "wikipedia_page_id": 65826989,
+    "published_date": "2026-12-10",
+    "article_title": "Emma Corrin",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that the actor who stunned the world as Princess Diana in The Crown was originally brought in to the audition room just to read lines for other people?"
+  },
+  {
+    "wikipedia_page_id": 57072189,
+    "published_date": "2026-12-10",
+    "article_title": "Jontay Porter",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine reaching the pinnacle of professional sports, only to get permanently banned from the NBA for faking injuries to help bettors win on your individual stats."
+  },
+  {
+    "wikipedia_page_id": 54885332,
+    "published_date": "2026-12-10",
+    "article_title": "Alexandria Ocasio-Cortez",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know a bartender running an underdog campaign out of a paper grocery bag defeated a ten-term congressional heavyweight to rewrite modern political history?"
+  },
+  {
+    "wikipedia_page_id": 51485018,
+    "published_date": "2026-12-10",
+    "article_title": "Harry McKirdy",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know this English forward once offered to pay his own way just to secure a football loan and play the game?"
+  },
+  {
+    "wikipedia_page_id": 47491342,
+    "published_date": "2026-12-10",
+    "article_title": ".xyz",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Would you pay eighteen5 thousand dollars for three letters just to watch Google make your domain famous overnight?"
+  },
+  {
+    "wikipedia_page_id": 45032079,
+    "published_date": "2026-12-10",
+    "article_title": "Mason Rudolph (American football)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that an NFL quarterback spent years waiting in the shadows as a backup before suddenly seizing starting roles and setting franchise completion records?"
+  },
+  {
+    "wikipedia_page_id": 43573275,
+    "published_date": "2026-12-10",
+    "article_title": "Elizabeth Holmes",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a college dropout convince legendary politicians and powerful billionaires to hand over hundreds of millions for a blood-testing machine that completely failed to work?"
+  },
+  {
+    "wikipedia_page_id": 38708229,
+    "published_date": "2026-12-10",
+    "article_title": "Alternative for Germany",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Born out of frustration with eurozone bailouts, the Alternative for Germany party morphed from a mild Eurosceptic group into a major political force facing intense surveillance for right-wing extremism."
+  },
+  {
+    "wikipedia_page_id": 35550954,
+    "published_date": "2026-12-10",
+    "article_title": "Jack Lowden",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that acclaimed Scottish actor Jack Lowden actually got his start in show business by starring in a hilarious High School Musical spoof ad for Irn-Bru at age eighteen?"
+  },
+  {
+    "wikipedia_page_id": 28371067,
+    "published_date": "2026-12-10",
+    "article_title": "Nancy Grace Roman Space Telescope",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What happens when NASA gets handed a pair of unused spy telescope mirrors from a top-secret intelligence agency? You build a cosmic powerhouse designed to hunt dark energy and distant alien worlds."
+  },
+  {
+    "wikipedia_page_id": 27123535,
+    "published_date": "2026-12-10",
+    "article_title": "Lech Wałęsa",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An ordinary shipyard electrician climbed a fence, sparked a massive labor movement, and single-handedly helped dismantle communist rule in Poland."
+  },
+  {
+    "wikipedia_page_id": 16824385,
+    "published_date": "2026-12-10",
+    "article_title": "Tanganyika Territory",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before settling on the name Tanganyika, British officials seriously considered naming the East African territory 'Windsorland' after the royal family and 'Smutsland' after a general."
+  },
+  {
+    "wikipedia_page_id": 16458784,
+    "published_date": "2026-12-10",
+    "article_title": "Marlyne Barrett",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know the actress who played a dedicated nurse on Chicago Med actually earned a real nursing degree to please her parents before pursuing her true dream of acting?"
+  },
+  {
+    "wikipedia_page_id": 10119176,
+    "published_date": "2026-12-10",
+    "article_title": "Jun Maeda",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a legendary anime and visual novel writer, Jun Maeda wrote a massive 300-page adult game story in just one month simply because regular music jobs turned him down."
+  },
+  {
+    "wikipedia_page_id": 5983414,
+    "published_date": "2026-12-10",
+    "article_title": "Star domain",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Imagine standing in a winding room where a single lightbulb setup can illuminate every single corner without casting a shadow."
+  },
+  {
+    "wikipedia_page_id": 2372757,
+    "published_date": "2026-12-10",
+    "article_title": "Sicilian Baroque",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine an entire architectural style born from total catastrophe, featuring grinning stone monsters and dramatic staircases that look straight out of a fantasy movie."
+  },
+  {
+    "wikipedia_page_id": 2354070,
+    "published_date": "2026-12-10",
+    "article_title": "Park Geun-hye",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine waking up in the hospital after being slashed in the face by an attacker, and your very first words are about an upcoming local election."
+  },
+  {
+    "wikipedia_page_id": 2139900,
+    "published_date": "2026-12-10",
+    "article_title": "Primitive accumulation",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that according to Karl Marx, capitalism didn't start with peaceful thriftiness, but with bloody conquests, witch hunts, and stolen lands?"
+  },
+  {
+    "wikipedia_page_id": 1303869,
+    "published_date": "2026-12-10",
+    "article_title": "Leigh Francis",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that British comedy star Leigh Francis spent decades hiding behind rubber masks and outrageous personas before finally stepping into the spotlight as himself?"
+  },
+  {
+    "wikipedia_page_id": 1020882,
+    "published_date": "2026-12-10",
+    "article_title": "Amanda Seyfried",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Amanda Seyfried skipped attending college at Fordham University after landing her breakout role in Mean Girls?"
+  },
+  {
+    "wikipedia_page_id": 433393,
+    "published_date": "2026-12-10",
+    "article_title": "Kecksburg UFO incident",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did a secret spacecraft crash into a Pennsylvania forest in 1965, or was it just a blazing space rock?"
+  },
+  {
+    "wikipedia_page_id": 418925,
+    "published_date": "2026-12-10",
+    "article_title": "Rod Blagojevich",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine trying to sell the U.S. Senate seat left vacant by Barack Obama on tape, only to land in prison and later become a reality TV star's political ally."
+  },
+  {
+    "wikipedia_page_id": 400858,
+    "published_date": "2026-12-10",
+    "article_title": "William P. Rogers",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine being picked for one of the most powerful jobs on Earth specifically because you knew nothing about it!"
+  },
+  {
+    "wikipedia_page_id": 326708,
+    "published_date": "2026-12-10",
+    "article_title": "Chuck Schumer",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that long before he became one of the most powerful politicians in Washington, Chuck Schumer was actually a chemistry major who competed on a television quiz show?"
+  },
+  {
+    "wikipedia_page_id": 258909,
+    "published_date": "2026-12-10",
+    "article_title": "Member of the European Parliament",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that until 2009, an Italian politician working as an MEP made four times more money than their Spanish colleague doing the exact same job?"
+  },
+  {
+    "wikipedia_page_id": 224070,
+    "published_date": "2026-12-10",
+    "article_title": "Missionary position",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the term missionary position was actually accidentally coined by a famous sex researcher in 1948 rather than by actual historical missionaries?"
+  },
+  {
+    "wikipedia_page_id": 211518,
+    "published_date": "2026-12-10",
+    "article_title": "Warren Buffett",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he became a multi-billionaire, Warren Buffett was a teenage hustler who bought a pinball machine and a 40-acre farm with his savings."
+  },
+  {
+    "wikipedia_page_id": 174108,
+    "published_date": "2026-12-10",
+    "article_title": "Abc conjecture",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What if a simple equation as basic as a + b = c holds the master key to unlocking some of the deepest mysteries in modern mathematics?"
+  },
+  {
+    "wikipedia_page_id": 144848,
+    "published_date": "2026-12-10",
+    "article_title": "Sinéad O'Connor",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Sinéad O'Connor became a global music icon and passionate activist, yet her journey was defined by fierce defiance and profound personal struggles long before she ever stepped on a stage."
+  },
+  {
+    "wikipedia_page_id": 142528,
+    "published_date": "2026-12-10",
+    "article_title": "Jeff Bezos",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before building the world's largest online retailer from a garage, a young Jeff Bezos spent his high school mornings flipping burgers at McDonald's."
+  },
+  {
+    "wikipedia_page_id": 84317,
+    "published_date": "2026-12-10",
+    "article_title": "Ansel Adams",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that photography legend Ansel Adams originally set out to become a concert pianist before a trip to Yosemite completely changed his life?"
+  },
+  {
+    "wikipedia_page_id": 73252,
+    "published_date": "2026-12-10",
+    "article_title": "Frank Miller",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Frank Miller didn't just draw superheroes in tights, he tricked Marvel into letting him turn a failing comic into a gritty crime noir masterpiece."
+  },
+  {
+    "wikipedia_page_id": 38138,
+    "published_date": "2026-12-10",
+    "article_title": "Saxony-Anhalt",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that this German state was born out of a post-World War II Soviet military decree and even briefly vanished for nearly four decades?"
+  },
+  {
+    "wikipedia_page_id": 33583,
+    "published_date": "2026-12-10",
+    "article_title": "World Health Organization",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know the World Health Organization was born out of decades of diplomatic squabbling over terrifying outbreaks like cholera and plague?"
+  },
+  {
+    "wikipedia_page_id": 20057,
+    "published_date": "2026-12-10",
+    "article_title": "Mumia Abu-Jamal",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "How did a teenager named after an anti-colonial freedom fighter become one of the most famous and fiercely debated death-row inmates in the modern world?"
+  },
+  {
+    "wikipedia_page_id": 8081,
+    "published_date": "2026-12-10",
+    "article_title": "Douglas Engelbart",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before personal computers existed, this visionary invented the computer mouse and hypertext while everyone else still viewed computers as massive, glorified calculators."
+  },
+  {
     "wikipedia_page_id": 84973993,
     "published_date": "2026-12-09",
     "article_title": "Killing of Jacky Jie Cai Liang",
