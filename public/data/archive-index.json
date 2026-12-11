@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 83763682,
+    "published_date": "2026-12-11",
+    "article_title": "Levent Alpöge",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Can an AI model really crack century-old math mysteries that stumped human geniuses for generations?"
+  },
+  {
+    "wikipedia_page_id": 83753092,
+    "published_date": "2026-12-11",
+    "article_title": "Bigg Boss (Hindi TV series) season 20",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when you give television contestants a literal second chance at survival through a divine blessing theme called Tathas-two?"
+  },
+  {
+    "wikipedia_page_id": 82386818,
+    "published_date": "2026-12-11",
+    "article_title": "2026 Tumbler Ridge shooting",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Can an AI platform be held legally responsible for failing to report violent queries that foreshadow a real-world tragedy?"
+  },
+  {
+    "wikipedia_page_id": 80152719,
+    "published_date": "2026-12-11",
+    "article_title": "Edwardsville Amazon warehouse collapse",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "When a massive EF3 tornado flattened an Amazon warehouse in 2021, a building storm shelter went completely unused because workers simply didn't know where it was."
+  },
+  {
+    "wikipedia_page_id": 77753035,
+    "published_date": "2026-12-11",
+    "article_title": "Sonic the Hedgehog 4 (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What if the secret to building a billion-dollar video game movie series isn't following one game, but smashing together thirty years of time-traveling lore into a single film?"
+  },
+  {
+    "wikipedia_page_id": 77179237,
+    "published_date": "2026-12-11",
+    "article_title": "Spaceballs: The New One",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a casual movie night with Josh Gad's daughter accidentally sparked the creation of a Spaceballs sequel forty years later?"
+  },
+  {
+    "wikipedia_page_id": 76390578,
+    "published_date": "2026-12-11",
+    "article_title": "The Hunting Wives",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you trade your quiet life for an elite Texas social circle if it meant getting dragged into murder, secrets, and high-stakes drama?"
+  },
+  {
+    "wikipedia_page_id": 73705922,
+    "published_date": "2026-12-11",
+    "article_title": "Dune: Part Three",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Denis Villeneuve turned Paul Atreides from an epic hero into a ruthless, terrifying emperor trapped in a spiral of violence."
+  },
+  {
+    "wikipedia_page_id": 72417803,
+    "published_date": "2026-12-11",
+    "article_title": "ChatGPT",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know that ChatGPT reached 100 million monthly active users in just two months, sparking a global AI boom that changed how we work forever?"
+  },
+  {
+    "wikipedia_page_id": 70094344,
+    "published_date": "2026-12-11",
+    "article_title": "Steven Cheung",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a top White House communications director known for his take-no-prisoners media style, Steven Cheung spent time handling public affairs for the Ultimate Fighting Championship."
+  },
+  {
+    "wikipedia_page_id": 69689588,
+    "published_date": "2026-12-11",
+    "article_title": "Jack Clayton (cricketer)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine making your professional cricket debut in a completely thrown-together squad because a COVID outbreak sidelined twelve players, only to eventually score a fairytale century on your Test debut years later."
+  },
+  {
+    "wikipedia_page_id": 69060005,
+    "published_date": "2026-12-11",
+    "article_title": "Jake Dickert",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine returning to the football field just two weeks after having your appendix removed, only to lead your conference in receptions."
+  },
+  {
+    "wikipedia_page_id": 66041649,
+    "published_date": "2026-12-11",
+    "article_title": "Only Murders in the Building",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Who knew that an obsession with true crime podcasts could turn an oddball trio of apartment neighbors into real-life murder-solving sleuths?"
+  },
+  {
+    "wikipedia_page_id": 62622388,
+    "published_date": "2026-12-11",
+    "article_title": "National Life Group",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a company founded back in 1848 insured passengers on the Titanic and went on to pioneer the very concept of living benefits?"
+  },
+  {
+    "wikipedia_page_id": 44554748,
+    "published_date": "2026-12-11",
+    "article_title": "Andrew Tate",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Before becoming one of the most searched internet personalities on the planet, Andrew Tate was a four-time world champion kickboxer and a webcam business owner."
+  },
+  {
+    "wikipedia_page_id": 33343240,
+    "published_date": "2026-12-11",
+    "article_title": "Anthony Joshua",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine starting a brutal contact sport at 18 and becoming an Olympic champion just five years later."
+  },
+  {
+    "wikipedia_page_id": 32817065,
+    "published_date": "2026-12-11",
+    "article_title": "Otis Redding",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he became the legendary King of Soul, Otis Redding got his big break simply by driving another musician to a recording studio because his friend didn't have a driver's license."
+  },
+  {
+    "wikipedia_page_id": 25839737,
+    "published_date": "2026-12-11",
+    "article_title": "Christian Eriksen",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine playing at the highest level of European football, surviving a terrifying cardiac arrest on live television, and making an inspirational comeback to the sport you love."
+  },
+  {
+    "wikipedia_page_id": 23087494,
+    "published_date": "2026-12-11",
+    "article_title": "Lily Collins",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know Lily Collins made her television debut on the BBC at just two years old?"
+  },
+  {
+    "wikipedia_page_id": 18835362,
+    "published_date": "2026-12-11",
+    "article_title": "Edward VIII",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine giving up an entire global empire just to marry the person you love, throwing away the crown after a reign of less than a year."
+  },
+  {
+    "wikipedia_page_id": 18678530,
+    "published_date": "2026-12-11",
+    "article_title": "Billy Idol",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the punk rock icon Billy Idol got his legendary stage name because a teacher called him idle on a chemistry report card?"
+  },
+  {
+    "wikipedia_page_id": 14723736,
+    "published_date": "2026-12-11",
+    "article_title": "Tyson Fury",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Born three months premature weighing just one pound, Tyson Fury survived against all odds to become a multi-time heavyweight boxing world champion known as the Gypsy King."
+  },
+  {
+    "wikipedia_page_id": 12067906,
+    "published_date": "2026-12-11",
+    "article_title": "Mae Salong",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a lost army of Chinese civil war soldiers end up building a Swiss-style tea village in the mountains of Thailand?"
+  },
+  {
+    "wikipedia_page_id": 3434750,
+    "published_date": "2026-12-11",
+    "article_title": "United States",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the famous name 'United States of America' first appeared in a private military letter months before the Declaration of Independence was even adopted?"
+  },
+  {
+    "wikipedia_page_id": 2916808,
+    "published_date": "2026-12-11",
+    "article_title": "Calbraith Perry Rodgers",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "After getting just 90 minutes of flying lessons, Calbraith Perry Rodgers decided to pilot the very first airplane flight across the United States."
+  },
+  {
+    "wikipedia_page_id": 1512539,
+    "published_date": "2026-12-11",
+    "article_title": "Jesse Eisenberg",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Jesse Eisenberg used acting as an escape from severe childhood anxiety before becoming an Oscar-nominated movie star and award-winning playwright?"
+  },
+  {
+    "wikipedia_page_id": 1357216,
+    "published_date": "2026-12-11",
+    "article_title": "Edward Bernard Raczyński",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine living to 101 years old and serving as a nation's president well into your nineties while leading governments from the shadows of history."
+  },
+  {
+    "wikipedia_page_id": 1274780,
+    "published_date": "2026-12-11",
+    "article_title": "Emu War",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the Australian military once deployed machine guns against twenty thousand giant birds and actually lost?"
+  },
+  {
+    "wikipedia_page_id": 924662,
+    "published_date": "2026-12-11",
+    "article_title": "Tsakhiagiin Elbegdorj",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe a former nomadic herder led a peaceful revolution that completely dismantled seventy years of communist rule without firing a single shot?"
+  },
+  {
+    "wikipedia_page_id": 763936,
+    "published_date": "2026-12-11",
+    "article_title": "Ed O'Neill",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before playing the ultimate sitcom dad, Ed O'Neill was cut from an NFL team by trying to tackle legends alongside future Hall of Famers."
+  },
+  {
+    "wikipedia_page_id": 747028,
+    "published_date": "2026-12-11",
+    "article_title": "James Rothschild",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "What happens when two legendary dynastic empires like the Rothschilds and the Guinnesses merge their family trees?"
+  },
+  {
+    "wikipedia_page_id": 574533,
+    "published_date": "2026-12-11",
+    "article_title": ".xxx",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine trying to launch a dedicated internet domain for adult content and ending up in a decade-long political battle involving the US government and an independent review panel."
+  },
+  {
+    "wikipedia_page_id": 564947,
+    "published_date": "2026-12-11",
+    "article_title": "I, Robot (film)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What happens when a supercomputer decides the best way to protect humanity is to strip away our freedom?"
+  },
+  {
+    "wikipedia_page_id": 507859,
+    "published_date": "2026-12-11",
+    "article_title": "Louis Slotin",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Ever heard of scientists literally 'tickling the dragon's tail' by manually holding two halves of a nuclear bomb apart with a flathead screwdriver?"
+  },
+  {
+    "wikipedia_page_id": 502294,
+    "published_date": "2026-12-11",
+    "article_title": "Nicky Hilton",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "Did you know that Nicky Hilton married into not one, but two of the most famous billionaire dynasties in modern history?"
+  },
+  {
+    "wikipedia_page_id": 399397,
+    "published_date": "2026-12-11",
+    "article_title": "Rick Rubin",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a college punk rocker who got kicked out of CBGB become the legendary producer behind both hip-hop pioneers and Johnny Cash?"
+  },
+  {
+    "wikipedia_page_id": 393639,
+    "published_date": "2026-12-11",
+    "article_title": "Zayed bin Sultan Al Nahyan",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you turn down a thirty million pound bribe to let foreign companies drill in your homeland?"
+  },
+  {
+    "wikipedia_page_id": 339517,
+    "published_date": "2026-12-11",
+    "article_title": "Raúl Alfonsín",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine going to a military high school only to grow up and put the leaders of that exact military regime on trial for human rights abuses."
+  },
+  {
+    "wikipedia_page_id": 252274,
+    "published_date": "2026-12-11",
+    "article_title": "Sade (singer)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that before she became a legendary music icon, Sade Adu studied fashion design and worked briefly as a fashion model?"
+  },
+  {
+    "wikipedia_page_id": 249167,
+    "published_date": "2026-12-11",
+    "article_title": "Luther Vandross",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he sold 40 million records and won eight Grammys, the legendary soul singer Luther Vandross actually started his career singing jingles for television commercials and appearing on Sesame Street."
+  },
+  {
+    "wikipedia_page_id": 212860,
+    "published_date": "2026-12-11",
+    "article_title": "Macaulay Culkin",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he was even a teenager, Macaulay Culkin became one of the biggest movie stars on the planet, but his massive fame came with a devastating family cost."
+  },
+  {
+    "wikipedia_page_id": 169979,
+    "published_date": "2026-12-11",
+    "article_title": "George Strait",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he was crowned the King of Country Music, George Strait spent his days wrangling cattle on a Texas ranch and working as a U.S. Army finance clerk."
+  },
+  {
+    "wikipedia_page_id": 167346,
+    "published_date": "2026-12-11",
+    "article_title": "Alan Jackson",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know country music legend Alan Jackson got his big break simply by singing an impromptu song on a TV show audience?"
+  },
+  {
+    "wikipedia_page_id": 153557,
+    "published_date": "2026-12-11",
+    "article_title": "Phil Collins",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know Phil Collins dominated the 1980s charts so hard that he scored more US top-forty singles than any other artist of the decade?"
+  },
+  {
+    "wikipedia_page_id": 147301,
+    "published_date": "2026-12-11",
+    "article_title": "Nancy Pelosi",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before she shattered the ultimate political glass ceiling, Nancy Pelosi grew up in a household where her father and brother were both mayors and her mother taught her how to run campaign events."
+  },
+  {
+    "wikipedia_page_id": 45985,
+    "published_date": "2026-12-11",
+    "article_title": "George Michael",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that pop legend George Michael's massive music career was accidentally sparked by a childhood head injury at age eight?"
+  },
+  {
+    "wikipedia_page_id": 32927,
+    "published_date": "2026-12-11",
+    "article_title": "World War II",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the spark for the deadliest conflict in human history was fueled by unresolved tensions and bitterness left over from the First World War?"
+  },
+  {
+    "wikipedia_page_id": 20218,
+    "published_date": "2026-12-11",
+    "article_title": "Mel Brooks",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he became a legendary comedy icon, Mel Brooks survived clearing landmines in World War II and used humor as a literal shield against bullies."
+  },
+  {
+    "wikipedia_page_id": 8521,
+    "published_date": "2026-12-11",
+    "article_title": "Doom (1993 video game)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the 1993 shooter game Doom was so popular that more people installed it than Microsoft's brand new Windows 95 operating system?"
+  },
+  {
+    "wikipedia_page_id": 7845,
+    "published_date": "2026-12-11",
+    "article_title": "Charcot–Marie–Tooth disease",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know that one of the most common inherited neurological disorders is named after three doctors who discovered it back in 1886?"
+  },
+  {
     "wikipedia_page_id": 84286610,
     "published_date": "2026-12-10",
     "article_title": "Presley Gerber",
