@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 82973398,
+    "published_date": "2026-12-13",
+    "article_title": "2027 PDC World Darts Championship",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the winner of this massive darts showdown walks away with a cool £1,000,000?"
+  },
+  {
+    "wikipedia_page_id": 82450711,
+    "published_date": "2026-12-13",
+    "article_title": "Punch the Monkey",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "An abandoned baby snow monkey named Punch captured global hearts by clinging to an IKEA orangutan plushie, sparking an internet phenomenon and massive zoo crowds."
+  },
+  {
+    "wikipedia_page_id": 81382602,
+    "published_date": "2026-12-13",
+    "article_title": "The Game Awards 2025",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Can you believe a first-time indie game from France absolutely crushed history by winning nine awards, including Game of the Year?"
+  },
+  {
+    "wikipedia_page_id": 80339106,
+    "published_date": "2026-12-13",
+    "article_title": "Gelah Penn",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Can cheap plastic bags and fishing line really transform blank gallery walls into sprawling, sci-fi insect habitats?"
+  },
+  {
+    "wikipedia_page_id": 79239655,
+    "published_date": "2026-12-13",
+    "article_title": "Sarah Chihaya",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "What happens when a brilliant literary critic turns her sharpest weapon away from novels and onto her own complicated relationship with reading?"
+  },
+  {
+    "wikipedia_page_id": 76550831,
+    "published_date": "2026-12-13",
+    "article_title": "Manni L. Perez",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before making gaming history as the face and voice of GTA VI, Manni L. Perez was a professional belly dancer and martial artist."
+  },
+  {
+    "wikipedia_page_id": 75511982,
+    "published_date": "2026-12-13",
+    "article_title": "Big Walk",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Born out of COVID lockdown isolation, the creators of Untitled Goose Game spent six years crafting a virtual wilderness modeled entirely after an actual Australian national park."
+  },
+  {
+    "wikipedia_page_id": 74404656,
+    "published_date": "2026-12-13",
+    "article_title": "Pengiran Indera Mahkota",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Meet the brilliant 19th-century Bornean nobleman who founded Kuching, spoke Dutch and English, and became the ultimate mastermind trying to outwit the famous White Rajah James Brooke."
+  },
+  {
+    "wikipedia_page_id": 69097995,
+    "published_date": "2026-12-13",
+    "article_title": "Zaire Wade",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "What happens when you bypass college basketball to chase the pro dream, only for your life to take a shocking, dark turn off the court?"
+  },
+  {
+    "wikipedia_page_id": 68436044,
+    "published_date": "2026-12-13",
+    "article_title": "Olivia Dean",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that British music sensation Olivia Dean once sang her primary school competition song facing completely away from the audience out of pure stage fright?"
+  },
+  {
+    "wikipedia_page_id": 62662783,
+    "published_date": "2026-12-13",
+    "article_title": "The Game Award for Game of the Year",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the public only holds a ten percent sway over which game wins the ultimate industry crown?"
+  },
+  {
+    "wikipedia_page_id": 60983910,
+    "published_date": "2026-12-13",
+    "article_title": "2027 FIFA Women's World Cup",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Brazil is making history by hosting the very first Women's World Cup in South America."
+  },
+  {
+    "wikipedia_page_id": 58584574,
+    "published_date": "2026-12-13",
+    "article_title": "Hunter Schafer",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before she became a breakout star on Euphoria, Hunter Schafer made national headlines as a teenage plaintiff in a landmark civil rights lawsuit."
+  },
+  {
+    "wikipedia_page_id": 48912076,
+    "published_date": "2026-12-13",
+    "article_title": "Paris Dupree",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the iconic dance style voguing was practically born because a drag legend casually pulled a fashion magazine out of her bag at a nightclub?"
+  },
+  {
+    "wikipedia_page_id": 48711382,
+    "published_date": "2026-12-13",
+    "article_title": "Priscilla Chan",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before she became one of the world's most prominent philanthropists, Priscilla Chan was voted class genius and grew up translating for her refugee parents."
+  },
+  {
+    "wikipedia_page_id": 47760958,
+    "published_date": "2026-12-13",
+    "article_title": "Gregor and the Code of Claw",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before writing The Hunger Games, Suzanne Collins wrapped up an epic underground fantasy where an eight-year-old girl has to decode a rat language to save the world."
+  },
+  {
+    "wikipedia_page_id": 47107618,
+    "published_date": "2026-12-13",
+    "article_title": "South African Army Engineer School",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know there is a military academy in Southern Africa that acts as the absolute gold standard for teaching how to safely dismantle improvised explosive devices?"
+  },
+  {
+    "wikipedia_page_id": 46569714,
+    "published_date": "2026-12-13",
+    "article_title": "Citrio",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Would you use a feature-packed web browser if you knew it was quietly tracking your data and triggering antivirus alarms?"
+  },
+  {
+    "wikipedia_page_id": 44542278,
+    "published_date": "2026-12-13",
+    "article_title": "The Game Awards",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you risk a million dollars of your own cash to save an awards show from total television doom?"
+  },
+  {
+    "wikipedia_page_id": 37819289,
+    "published_date": "2026-12-13",
+    "article_title": "Kwangmyŏngsŏng-3 Unit 2",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know North Korea's historic first successful satellite launch made them the tenth space power, despite foreign experts warning the craft was tumbling out of control?"
+  },
+  {
+    "wikipedia_page_id": 36827332,
+    "published_date": "2026-12-13",
+    "article_title": "1979 Tumaco earthquake",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know a massive tsunami struck just three minutes after a giant earthquake, yet the death toll could have been much worse if not for a lucky stroke of low tide?"
+  },
+  {
+    "wikipedia_page_id": 33167689,
+    "published_date": "2026-12-13",
+    "article_title": "Republic of China (1912–1949)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the founder of China's first republic deliberately avoided the standard European word for republic because he wanted a country literally owned by all four hundred million citizens?"
+  },
+  {
+    "wikipedia_page_id": 31741172,
+    "published_date": "2026-12-13",
+    "article_title": "Futarigoto",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a single Japanese rock song took an agonizing amount of effort to finish, eventually becoming the band's first and only platinum-certified ringtone download?"
+  },
+  {
+    "wikipedia_page_id": 31739668,
+    "published_date": "2026-12-13",
+    "article_title": "Walt Disney's Riverfront Square",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the second ever Disney theme park was supposed to be built in St. Louis, but it was cancelled partly because a beer tycoon thought Walt was crazy?"
+  },
+  {
+    "wikipedia_page_id": 24085852,
+    "published_date": "2026-12-13",
+    "article_title": "BioShock (series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you kindly realize that one of gaming's greatest masterpieces was actually a deep dive into Ayn Rand, free will, and whether video game choices even matter?"
+  },
+  {
+    "wikipedia_page_id": 20822698,
+    "published_date": "2026-12-13",
+    "article_title": "Callophrys gryneus",
+    "category": "Nature & Space",
+    "read_time_minutes": 2,
+    "hook": "Did you know this tiny North American butterfly wears a disguise of bright neon green and hides exclusively in cedar trees?"
+  },
+  {
+    "wikipedia_page_id": 16021671,
+    "published_date": "2026-12-13",
+    "article_title": "Oleksandr Usyk",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a two-time undisputed heavyweight champion, Oleksandr Usyk survived a childhood horse kick to the head and life-threatening pneumonia that doctors warned could sideline him forever."
+  },
+  {
+    "wikipedia_page_id": 10573530,
+    "published_date": "2026-12-13",
+    "article_title": "Fiji Warriors",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Fiji's second-tier rugby team once dominated an international tournament by winning it nine times?"
+  },
+  {
+    "wikipedia_page_id": 10396793,
+    "published_date": "2026-12-13",
+    "article_title": "The Holocaust",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did an entire modern nation get manipulated into orchestrating the industrial-scale murder of six million people?"
+  },
+  {
+    "wikipedia_page_id": 9712410,
+    "published_date": "2026-12-13",
+    "article_title": "Nanzan",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine an island so fiercely divided that its tiny southern tip operated as a completely independent kingdom trading globally, all while fighting off vicious family betrayal."
+  },
+  {
+    "wikipedia_page_id": 7602230,
+    "published_date": "2026-12-13",
+    "article_title": "Thomas Charles Hope",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a Scottish chemist named Thomas Charles Hope gave us the exact reason why icebergs float and lakes don't freeze solid from the bottom up?"
+  },
+  {
+    "wikipedia_page_id": 4560728,
+    "published_date": "2026-12-13",
+    "article_title": "Sonic Automotive",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a single family can control over 80 percent of a Fortune 500 company's voting power while holding only 30 percent of its shares?"
+  },
+  {
+    "wikipedia_page_id": 3938808,
+    "published_date": "2026-12-13",
+    "article_title": "Oaks explosion",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "In 1866, Victorian coal miners worked in a pit so choked with explosive methane that supervisors chalked warnings on the walls, leading to England's worst mining disaster."
+  },
+  {
+    "wikipedia_page_id": 3620640,
+    "published_date": "2026-12-13",
+    "article_title": "Abraham Lincoln (Pullman car)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine paying scrap metal price for a luxury rolling mansion that still speeds down modern Amtrak tracks at 110 miles per hour."
+  },
+  {
+    "wikipedia_page_id": 2844938,
+    "published_date": "2026-12-13",
+    "article_title": "Mark Zuckerberg",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know Mark Zuckerberg built an early computer network called ZuckNet for his dad's dental office when he was just eleven years old?"
+  },
+  {
+    "wikipedia_page_id": 2149822,
+    "published_date": "2026-12-13",
+    "article_title": "Greek junta",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine waking up one morning to find tanks rolling through your streets and jazz music banned because a cabal of colonels decided they knew better than voters."
+  },
+  {
+    "wikipedia_page_id": 1990817,
+    "published_date": "2026-12-13",
+    "article_title": "Michael McDonald (musician)",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know Michael McDonald landed his legendary gig with Steely Dan simply because he could sing the high parts like a girl?"
+  },
+  {
+    "wikipedia_page_id": 1620652,
+    "published_date": "2026-12-13",
+    "article_title": "German Order (distinction)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine receiving a prestigious national medal only to realize it was practically a death sentence in disguise."
+  },
+  {
+    "wikipedia_page_id": 1519160,
+    "published_date": "2026-12-13",
+    "article_title": "BioShock",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a billionaire builds an underwater libertarian paradise that instantly collapses into a mutated dystopia?"
+  },
+  {
+    "wikipedia_page_id": 1182080,
+    "published_date": "2026-12-13",
+    "article_title": "Clapham Junction rail crash",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a single loose wire left behind during a weekend upgrade could trigger one of Britain's deadliest modern railway disasters?"
+  },
+  {
+    "wikipedia_page_id": 947243,
+    "published_date": "2026-12-13",
+    "article_title": "Hurricane Frances",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Imagine a hurricane so massive and complex it triggers over 100 tornadoes hundreds of miles away from its eye."
+  },
+  {
+    "wikipedia_page_id": 878666,
+    "published_date": "2026-12-13",
+    "article_title": "Dwyane Wade",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before becoming an NBA legend nicknamed 'Flash', Dwyane Wade was tricked by his sister into moving away from Chicago's rough streets to save his future."
+  },
+  {
+    "wikipedia_page_id": 813240,
+    "published_date": "2026-12-13",
+    "article_title": "Meredith Baxter",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before she was everyone's favorite TV mom on Family Ties, Meredith Baxter was navigating a Hollywood upbringing and hiding a tumultuous personal life behind the cameras."
+  },
+  {
+    "wikipedia_page_id": 771097,
+    "published_date": "2026-12-13",
+    "article_title": "Delhi Durbar",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "While millions starved during a devastating famine, the British Raj built a glittering tent city complete with electric lights and a light railway just to celebrate a royal coronation."
+  },
+  {
+    "wikipedia_page_id": 667919,
+    "published_date": "2026-12-13",
+    "article_title": "The Simpsons: Hit & Run",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that one of the greatest open-world driving games of all time was secretly a family-friendly spin on Grand Theft Auto?"
+  },
+  {
+    "wikipedia_page_id": 171148,
+    "published_date": "2026-12-13",
+    "article_title": "Jomo Kenyatta",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine going from herding goats in a rural village to studying at Moscow's Communist University and eventually leading your country to independence."
+  },
+  {
+    "wikipedia_page_id": 48071,
+    "published_date": "2026-12-13",
+    "article_title": "Goldie Hawn",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Hollywood icon Goldie Hawn started her career as a professional go-go dancer and ballet teacher before winning an Oscar at just 24 years old?"
+  },
+  {
+    "wikipedia_page_id": 42104,
+    "published_date": "2026-12-13",
+    "article_title": "Cameron Diaz",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that before becoming a Hollywood megastar and the highest-paid actress over 40, Cameron Diaz went to high school with Snoop Dogg and had zero prior acting experience when she landed her breakout role?"
+  },
+  {
+    "wikipedia_page_id": 31737,
+    "published_date": "2026-12-13",
+    "article_title": "Supreme Court of the United States",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know the U.S. Supreme Court didn't even have its own dedicated building for nearly 150 years?"
+  },
+  {
+    "wikipedia_page_id": 26061,
+    "published_date": "2026-12-13",
+    "article_title": "Royal Navy",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the Royal Navy is officially called the Senior Service because it is the oldest branch of the United Kingdom's armed forces?"
+  },
+  {
     "wikipedia_page_id": 84770326,
     "published_date": "2026-12-12",
     "article_title": "Bouma (film)",
