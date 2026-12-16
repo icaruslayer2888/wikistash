@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 84989788,
+    "published_date": "2026-12-16",
+    "article_title": "Amsterdam Fund for the Arts",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine having over 50 million euros a year to hand out to creative rebels, turning a single civil servant's desk into a massive cultural powerhouse!"
+  },
+  {
+    "wikipedia_page_id": 84689992,
+    "published_date": "2026-12-16",
+    "article_title": "Kôrêdugaw",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What if the wisest spiritual leaders in your community were also professional clowns famous for public gluttony and wearing garbage?"
+  },
+  {
+    "wikipedia_page_id": 81922039,
+    "published_date": "2026-12-16",
+    "article_title": "Max Giusti",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Ever wondered what happens when a versatile Italian comedian takes over almost every major television network in the country?"
+  },
+  {
+    "wikipedia_page_id": 81302119,
+    "published_date": "2026-12-16",
+    "article_title": "2026 G20 Miami summit",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Would you host a massive global economic summit at your own family golf resort while refusing to invite an entire G20 member nation?"
+  },
+  {
+    "wikipedia_page_id": 78560171,
+    "published_date": "2026-12-16",
+    "article_title": "Imperial Armoury",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before modern museums existed, European royals were already publishing glossy catalogs to show off their massive weapon collections."
+  },
+  {
+    "wikipedia_page_id": 76869333,
+    "published_date": "2026-12-16",
+    "article_title": "The Lord of the Rings: The Hunt for Gollum",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Andy Serkis didn't even need to practice Gollum's iconic voice for this new movie because he says the character is permanently baked into his personality."
+  },
+  {
+    "wikipedia_page_id": 70240478,
+    "published_date": "2026-12-16",
+    "article_title": "Theodore Gegoux",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine secretly abandoning your family for the West Coast just to paint portraits inside a spooky landmark known literally as the Haunted Castle."
+  },
+  {
+    "wikipedia_page_id": 65247872,
+    "published_date": "2026-12-16",
+    "article_title": "Nithya Raman",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did an urban planner who started her career cleaning up sanitation in India become a historic mayor of Los Angeles?"
+  },
+  {
+    "wikipedia_page_id": 63725023,
+    "published_date": "2026-12-16",
+    "article_title": "Urban rail transit in Canada",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know Canada has almost every wild type of urban train imaginable, from underground heavy subways to quiet rubber-tired metros borrowed from Paris?"
+  },
+  {
+    "wikipedia_page_id": 62564632,
+    "published_date": "2026-12-16",
+    "article_title": "Citizenship Amendment Act protests",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "When a new citizenship law sparked massive nationwide protests across India in 2019, millions took to the streets over fears of constitutional discrimination and demographic shifts."
+  },
+  {
+    "wikipedia_page_id": 61456601,
+    "published_date": "2026-12-16",
+    "article_title": "John Watts (1715–1789)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when one of the wealthiest men in colonial New York backs the losing side of a revolution?"
+  },
+  {
+    "wikipedia_page_id": 56682502,
+    "published_date": "2026-12-16",
+    "article_title": "Golden Hour (Kacey Musgraves album)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a country singer records songs above a horse stable, experiments with LSD, and blends acoustic guitars with disco beats?"
+  },
+  {
+    "wikipedia_page_id": 56463386,
+    "published_date": "2026-12-16",
+    "article_title": "The Gilded Age (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ever wonder what happens when ruthless new-money billionaires try to gate-crash the ultra-exclusive mansions of New York's oldest families?"
+  },
+  {
+    "wikipedia_page_id": 55622837,
+    "published_date": "2026-12-16",
+    "article_title": "Trumpchi GS4",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a single popular Chinese SUV has been secretly sold under different badges by joint ventures with global giants like Toyota, Honda, and Mitsubishi?"
+  },
+  {
+    "wikipedia_page_id": 52484630,
+    "published_date": "2026-12-16",
+    "article_title": "Josh Allen",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a kid farming cantaloupes in a tiny California town go from getting zero Division I college offers to becoming an NFL MVP?"
+  },
+  {
+    "wikipedia_page_id": 49302020,
+    "published_date": "2026-12-16",
+    "article_title": "XXX (film series)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the famous extreme sports spy in the xXx sequel was apparently killed off using a stunt double and recycled audio lines?"
+  },
+  {
+    "wikipedia_page_id": 46262761,
+    "published_date": "2026-12-16",
+    "article_title": "In Dubious Battle (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine having your daily pay slashed from three dollars to a single dollar, sparking a desperate strike that helped shape modern labor rights."
+  },
+  {
+    "wikipedia_page_id": 41382446,
+    "published_date": "2026-12-16",
+    "article_title": "South Sudanese Civil War",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine fighting decades for independence, only for a brand new nation to plunge into a devastating civil war just two years later over a political fallout."
+  },
+  {
+    "wikipedia_page_id": 34829452,
+    "published_date": "2026-12-16",
+    "article_title": "Daniel Norris",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "What would make an elite Major League pitcher with a multi-million dollar contract choose to live out of a vintage Volkswagen van behind a Walmart?"
+  },
+  {
+    "wikipedia_page_id": 27029082,
+    "published_date": "2026-12-16",
+    "article_title": "Brian Eaton",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Shot down three times in just ten days—including landing in the middle of an active tank battle—pilot Brian Eaton survived it all to become one of Australia's most distinguished air commanders."
+  },
+  {
+    "wikipedia_page_id": 26260043,
+    "published_date": "2026-12-16",
+    "article_title": "Hailee Steinfeld",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine getting nominated for an Oscar at just 13 years old for your very first major movie role, before you could even legally drive."
+  },
+  {
+    "wikipedia_page_id": 21580637,
+    "published_date": "2026-12-16",
+    "article_title": "Alex McCarthy",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know goalkeeper Alex McCarthy achieved the rare feat of playing in all top six levels of English football by the age of 22?"
+  },
+  {
+    "wikipedia_page_id": 19596649,
+    "published_date": "2026-12-16",
+    "article_title": "Adolf Eichmann",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a mediocre salesman and high school dropout become one of the most chilling masterminds of the Holocaust?"
+  },
+  {
+    "wikipedia_page_id": 19192934,
+    "published_date": "2026-12-16",
+    "article_title": "Great Northern, Piccadilly and Brompton Railway",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ever wondered how a massive London transit line survived on foreign cash and a wild merger frenzy over a century ago?"
+  },
+  {
+    "wikipedia_page_id": 16639408,
+    "published_date": "2026-12-16",
+    "article_title": "Gaung baung",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know this traditional Burmese head wrap once instantly signaled a person's social rank without needing a single badge or medal?"
+  },
+  {
+    "wikipedia_page_id": 16582619,
+    "published_date": "2026-12-16",
+    "article_title": "Kosher restaurant",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that eating Chinese food on Christmas Day is a massive, beloved tradition within Jewish communities largely because Chinese restaurants are famously open?"
+  },
+  {
+    "wikipedia_page_id": 14515836,
+    "published_date": "2026-12-16",
+    "article_title": "Word of Honor (novel)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when a successful executive is suddenly recalled to active military duty decades after a dark Vietnam War secret comes to light?"
+  },
+  {
+    "wikipedia_page_id": 10208102,
+    "published_date": "2026-12-16",
+    "article_title": "George Raveling",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you turn down three million dollars for a piece of paper handed to you by Martin Luther King Jr.?"
+  },
+  {
+    "wikipedia_page_id": 9000551,
+    "published_date": "2026-12-16",
+    "article_title": "Frog Island, Leicester",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know this bustling industrial hub in England wasn't even an island until human engineers carved it out in 1794?"
+  },
+  {
+    "wikipedia_page_id": 5929330,
+    "published_date": "2026-12-16",
+    "article_title": "There's One in Every Crowd",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Eric Clapton wanted to call his third album 'World's Greatest Guitar Player', but his record label stepped in and forced a major change."
+  },
+  {
+    "wikipedia_page_id": 4848272,
+    "published_date": "2026-12-16",
+    "article_title": "Donald Trump",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Donald Trump was already a millionaire by the time he was just eight years old?"
+  },
+  {
+    "wikipedia_page_id": 3753398,
+    "published_date": "2026-12-16",
+    "article_title": "José María Cano",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you turn your most brutal divorce lawyer letters into massive, high-art gallery paintings to fight back?"
+  },
+  {
+    "wikipedia_page_id": 3099871,
+    "published_date": "2026-12-16",
+    "article_title": "Intelsat 708",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know a single catastrophic rocket launch in 1996 completely redrew US-China tech trade laws and changed the space industry forever?"
+  },
+  {
+    "wikipedia_page_id": 2636690,
+    "published_date": "2026-12-16",
+    "article_title": "Ella Stewart Udall",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "At just sixteen years old, Ella Stewart tapped out Morse code as Arizona Territory's very first telegraph operator before managing hotels and ice cream parlors."
+  },
+  {
+    "wikipedia_page_id": 2206608,
+    "published_date": "2026-12-16",
+    "article_title": "G20",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a small group of countries controlling over 80 percent of the global economy was literally scribbled onto a list over a phone call by two treasury deputies?"
+  },
+  {
+    "wikipedia_page_id": 2084367,
+    "published_date": "2026-12-16",
+    "article_title": "Epic film",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a movie doesn't need a massive budget to be a true epic, because true scale comes from big ideas rather than expensive catering bills?"
+  },
+  {
+    "wikipedia_page_id": 1853618,
+    "published_date": "2026-12-16",
+    "article_title": "Fascine",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did an ancient Roman bundle of sticks evolve into a high-tech plastic pipe launcher that lets 70-ton tanks cross rivers in under sixty seconds?"
+  },
+  {
+    "wikipedia_page_id": 1851109,
+    "published_date": "2026-12-16",
+    "article_title": "Howaldtswerke-Deutsche Werft",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a legendary German shipyard once took out full-page ads in American newspapers offering to build submarines for the US Navy?"
+  },
+  {
+    "wikipedia_page_id": 1131886,
+    "published_date": "2026-12-16",
+    "article_title": "Venera 7",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Imagine building a machine tough enough to survive an industrial oven, only for it to crash-land and still manage to send back history-making data."
+  },
+  {
+    "wikipedia_page_id": 1015516,
+    "published_date": "2026-12-16",
+    "article_title": "Yashpal",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine trading a safe career as a clerk to bomb a British viceroy's train and dodging assassination plots from your own revolutionary comrades."
+  },
+  {
+    "wikipedia_page_id": 856561,
+    "published_date": "2026-12-16",
+    "article_title": "Broadcast (band)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the lead singer of the cult electronic band Broadcast once recorded her vocals with her head stuck inside a cardboard box?"
+  },
+  {
+    "wikipedia_page_id": 443240,
+    "published_date": "2026-12-16",
+    "article_title": "Ozric Tentacles",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe one of the UK's most successful indie bands got their bizarre name from a joke about alien breakfast cereals?"
+  },
+  {
+    "wikipedia_page_id": 415156,
+    "published_date": "2026-12-16",
+    "article_title": "XXX (2002 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when you pluck an anti-establishment extreme sports rebel out of trouble and force him to save the world as an NSA spy?"
+  },
+  {
+    "wikipedia_page_id": 345384,
+    "published_date": "2026-12-16",
+    "article_title": "Supreme Commander for the Allied Powers",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "General Douglas MacArthur ruled postwar Japan with such absolute authority that many locals viewed him as the triumphant rebirth of the ancient shogunate."
+  },
+  {
+    "wikipedia_page_id": 176739,
+    "published_date": "2026-12-16",
+    "article_title": "War of the First Coalition",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a bankrupt, chaotic revolutionary France manage to fight off nearly all the major monarchies of Europe at once?"
+  },
+  {
+    "wikipedia_page_id": 165189,
+    "published_date": "2026-12-16",
+    "article_title": "Eric Allman",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Almost every email on the early internet was routed through software created by Eric Allman, who loved the irony that even anti-LGBT hate mail couldn't avoid being processed by his code."
+  },
+  {
+    "wikipedia_page_id": 134757,
+    "published_date": "2026-12-16",
+    "article_title": "Chamberlain, South Dakota",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that this quiet South Dakota town sits right along the Missouri River and features a towering 50-foot sculpture honoring Native American culture?"
+  },
+  {
+    "wikipedia_page_id": 90064,
+    "published_date": "2026-12-16",
+    "article_title": "XXXX (beer)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ever wonder why one of Australia's most famous beers is simply named after a row of four X's?"
+  },
+  {
+    "wikipedia_page_id": 26961,
+    "published_date": "2026-12-16",
+    "article_title": "Shia Islam",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a single sermon delivered in the desert over 1,400 years ago sparked a theological division that shapes the modern Middle East today?"
+  },
+  {
+    "wikipedia_page_id": 15308,
+    "published_date": "2026-12-16",
+    "article_title": "Ian McKellen",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Sir Ian McKellen became a global action and fantasy icon only after turning sixty, long after already conquering classical British theatre?"
+  },
+  {
     "wikipedia_page_id": 84667656,
     "published_date": "2026-12-15",
     "article_title": "NXT TLC: Tables, Ladders & Chairs (2026)",
