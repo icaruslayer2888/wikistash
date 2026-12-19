@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 83633016,
+    "published_date": "2026-12-19",
+    "article_title": "Impeachment trial of Sara Duterte",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Sara Duterte made history by becoming the first vice president of the Philippines to be impeached twice and ultimately convicted by the Senate."
+  },
+  {
+    "wikipedia_page_id": 83590877,
+    "published_date": "2026-12-19",
+    "article_title": "Amy Pope",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Amy Pope went from growing up in a modest religious household to becoming the very first woman to lead the United Nations migration agency?"
+  },
+  {
+    "wikipedia_page_id": 82558478,
+    "published_date": "2026-12-19",
+    "article_title": "Survivor 51",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine playing a grueling social strategy game for weeks and executing a flawless run where zero people vote against you and every single juror votes for you to win."
+  },
+  {
+    "wikipedia_page_id": 81594904,
+    "published_date": "2026-12-19",
+    "article_title": "Epstein Files Transparency Act",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine a rare bipartisan landslide forcing the release of millions of classified government files, only to trigger immediate chaos, redactions, and political fallout."
+  },
+  {
+    "wikipedia_page_id": 78641013,
+    "published_date": "2026-12-19",
+    "article_title": "Maher al-Sharaa",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a top-rated obstetrician in Russia suddenly became one of the most powerful politicians in Syria?"
+  },
+  {
+    "wikipedia_page_id": 73504338,
+    "published_date": "2026-12-19",
+    "article_title": "Harvest now, decrypt later",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Spies are stealing and hoarding your encrypted data right now, waiting for future computers to unlock your deepest secrets."
+  },
+  {
+    "wikipedia_page_id": 71270202,
+    "published_date": "2026-12-19",
+    "article_title": "Asa Tribe",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine going from playing cricket on a tiny island with no Test history to smashing centuries for England in a matter of a few years."
+  },
+  {
+    "wikipedia_page_id": 69530970,
+    "published_date": "2026-12-19",
+    "article_title": "The Jew's Christmas",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe a silent film from 1913 made movie history by featuring a rabbi and a Christmas tree in the same plot?"
+  },
+  {
+    "wikipedia_page_id": 67357261,
+    "published_date": "2026-12-19",
+    "article_title": "Uvaria dulcis",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Would you ever snack on a wild rainforest fruit poetically named 'buffalo udders'?"
+  },
+  {
+    "wikipedia_page_id": 65593860,
+    "published_date": "2026-12-19",
+    "article_title": "Z-Library",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine a digital vault containing over 80 million academic papers and books, entirely free yet hunted by the FBI."
+  },
+  {
+    "wikipedia_page_id": 61962456,
+    "published_date": "2026-12-19",
+    "article_title": "Manchester Super Giants",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know this cricket team had to completely reinvent its identity and ownership structure before finally capturing its first championship glory?"
+  },
+  {
+    "wikipedia_page_id": 61363282,
+    "published_date": "2026-12-19",
+    "article_title": "Mohamed Simakan",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Who leaves Europe at the peak of their career to conquer a brand new football frontier in Saudi Arabia?"
+  },
+  {
+    "wikipedia_page_id": 58865384,
+    "published_date": "2026-12-19",
+    "article_title": "Lewis Pullman",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before he was a blockbuster star and Marvel superhero, Lewis Pullman spent his college days driving tractors and planning a backup career on a road crew."
+  },
+  {
+    "wikipedia_page_id": 57840563,
+    "published_date": "2026-12-19",
+    "article_title": "Minor Rock Edicts",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before he built his famous polished pillars, Emperor Ashoka was carving deeply personal confessions directly into Indian bedrock."
+  },
+  {
+    "wikipedia_page_id": 53747592,
+    "published_date": "2026-12-19",
+    "article_title": "XXX (Kendrick Lamar song)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know Kendrick Lamar teamed up with legendary rock band U2 to create a hard-hitting hip-hop track about American politics and violence?"
+  },
+  {
+    "wikipedia_page_id": 48077200,
+    "published_date": "2026-12-19",
+    "article_title": "Library Genesis",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a shadow library containing tens of millions of free research papers and books was heavily fueled by secret Soviet-era book-sharing tactics?"
+  },
+  {
+    "wikipedia_page_id": 45469690,
+    "published_date": "2026-12-19",
+    "article_title": "Secret Wars (2015 comic book)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when Marvel completely destroys its entire multiverse and smashes all its alternate realities into a single bizarre patchwork planet called Battleworld?"
+  },
+  {
+    "wikipedia_page_id": 43769953,
+    "published_date": "2026-12-19",
+    "article_title": "Solitary confinement in the United States",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that solitary confinement was originally invented by religious groups in the 1700s as a humane alternative to public floggings?"
+  },
+  {
+    "wikipedia_page_id": 43305397,
+    "published_date": "2026-12-19",
+    "article_title": "1963 Moscow protest",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine marching through Red Square with anti-discrimination banners in the middle of the Soviet Union—a shocking sight that hadn't happened in nearly forty years."
+  },
+  {
+    "wikipedia_page_id": 42504861,
+    "published_date": "2026-12-19",
+    "article_title": "Sara Duterte",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "How did the youngest vice president in Philippine history go from a landslide electoral victory to a historic Senate conviction and permanent ban from public office?"
+  },
+  {
+    "wikipedia_page_id": 33033512,
+    "published_date": "2026-12-19",
+    "article_title": "Howard Lutnick",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How does a Wall Street CEO who lost two-thirds of his workforce in the 9/11 attacks go on to rebuild his empire and become the U.S. Secretary of Commerce?"
+  },
+  {
+    "wikipedia_page_id": 32483659,
+    "published_date": "2026-12-19",
+    "article_title": "Vanessa Kirby",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that before Vanessa Kirby became a blockbuster action star and Oscar nominee, she was actually rejected by her top choice drama school?"
+  },
+  {
+    "wikipedia_page_id": 26258272,
+    "published_date": "2026-12-19",
+    "article_title": "Halo Aerospace Stadium",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Morecambe F.C.'s home ground has gone through four different corporate names in just over a decade?"
+  },
+  {
+    "wikipedia_page_id": 15611366,
+    "published_date": "2026-12-19",
+    "article_title": "Asher Wade",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine trading a career as a Christian minister for Orthodox Judaism, only to discover your Ph.D. advisor was a former Nazi tank commander."
+  },
+  {
+    "wikipedia_page_id": 10042198,
+    "published_date": "2026-12-19",
+    "article_title": "Mehrstetten",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that in a small German municipality, people once inherited linen bags that doubled as family history books with names crossed out and rewritten over generations?"
+  },
+  {
+    "wikipedia_page_id": 7489137,
+    "published_date": "2026-12-19",
+    "article_title": "Lucilla Andrews",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know a bestselling romance novelist once found herself at the center of an accidental plagiarism controversy involving a Booker Prize-winning masterpiece?"
+  },
+  {
+    "wikipedia_page_id": 6574223,
+    "published_date": "2026-12-19",
+    "article_title": "Sawah Besar",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that one of Jakarta's busiest modern urban districts was built right on top of a massive 19th-century Chinese cemetery and drained marshlands?"
+  },
+  {
+    "wikipedia_page_id": 6268880,
+    "published_date": "2026-12-19",
+    "article_title": "On Her Majesty's Secret Service (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe the sixth James Bond movie starred a completely untrained car salesman who decided to quit the franchise before his debut even hit theaters?"
+  },
+  {
+    "wikipedia_page_id": 6253522,
+    "published_date": "2026-12-19",
+    "article_title": "Jeffrey Epstein",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Starting his professional life as a high school math teacher with forged credentials, Jeffrey Epstein ultimately built a multi-million-dollar finance empire while concealing decades of horrific crimes."
+  },
+  {
+    "wikipedia_page_id": 3471389,
+    "published_date": "2026-12-19",
+    "article_title": "Worldwide Exchange",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine trying to coordinate a live TV broadcast across three continents simultaneously before the era of modern video streaming tools."
+  },
+  {
+    "wikipedia_page_id": 3044708,
+    "published_date": "2026-12-19",
+    "article_title": "Mohammad Mofatteh",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine bridging the gap between traditional religious seminaries and modern secular universities, only to become a pivotal target in a shifting political landscape."
+  },
+  {
+    "wikipedia_page_id": 2616463,
+    "published_date": "2026-12-19",
+    "article_title": "Sam Breadon",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a broke car mechanic turn a struggling baseball doormat into an absolute dynasty without spending a fortune?"
+  },
+  {
+    "wikipedia_page_id": 2582061,
+    "published_date": "2026-12-19",
+    "article_title": "A. M. Naik",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine starting your career as a junior engineer who struggled with English, only to rise and become the first employee-turned-chairman of a massive corporate giant."
+  },
+  {
+    "wikipedia_page_id": 2032324,
+    "published_date": "2026-12-19",
+    "article_title": "Jason Momoa",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before ruling Atlantis and Westeros, Jason Momoa went to high school with Superman actor Brandon Routh in small-town Iowa."
+  },
+  {
+    "wikipedia_page_id": 1880620,
+    "published_date": "2026-12-19",
+    "article_title": "Oakland Unified School District",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a major US school district once operated entirely out of a rented room behind a dance hall?"
+  },
+  {
+    "wikipedia_page_id": 1335100,
+    "published_date": "2026-12-19",
+    "article_title": "Tommy Tuberville",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know a legendary college football coach once blocked hundreds of military promotions for ten straight months before pivoting to state politics?"
+  },
+  {
+    "wikipedia_page_id": 1221476,
+    "published_date": "2026-12-19",
+    "article_title": "Chris Hemsworth",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Chris Hemsworth almost lost the role of Thor because Marvel producers were terrified his reality TV dancing past would ruin his tough-guy image?"
+  },
+  {
+    "wikipedia_page_id": 1127759,
+    "published_date": "2026-12-19",
+    "article_title": "Nancy Mace",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Imagine breaking a decades-old military college tradition while your own dad serves as the head of cadets!"
+  },
+  {
+    "wikipedia_page_id": 948780,
+    "published_date": "2026-12-19",
+    "article_title": "SCORE (satellite)",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Imagine launching a massive rocket into space while telling most of the engineers working on it that it was just a routine test."
+  },
+  {
+    "wikipedia_page_id": 905553,
+    "published_date": "2026-12-19",
+    "article_title": "Amtrak Cascades",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that no single Amtrak Cascades train actually travels the entire 460-mile length from Canada to Oregon in one go?"
+  },
+  {
+    "wikipedia_page_id": 760001,
+    "published_date": "2026-12-19",
+    "article_title": "Chicago Stadium",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe the legendary Chicago Stadium once used a primitive air-conditioning system that regularly filled the arena with thick fog during hockey and basketball games?"
+  },
+  {
+    "wikipedia_page_id": 541450,
+    "published_date": "2026-12-19",
+    "article_title": "For Your Eyes Only (short story collection)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before Ian Fleming ever penned a single James Bond short story, he forced 007 to live exclusively as a full-length novel hero."
+  },
+  {
+    "wikipedia_page_id": 414818,
+    "published_date": "2026-12-19",
+    "article_title": "Andy Burnham",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Known widely as the King of the North before stepping into the UK premiership, Andy Burnham once earned the school nickname Seven Eights because he could never remember basic multiplication tables."
+  },
+  {
+    "wikipedia_page_id": 275305,
+    "published_date": "2026-12-19",
+    "article_title": "Pamela Smart",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a 22-year-old school media coordinator manipulate a teenager into murdering her husband in one of America's first televised trials?"
+  },
+  {
+    "wikipedia_page_id": 178663,
+    "published_date": "2026-12-19",
+    "article_title": "Barrymore family",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Long before Hollywood had the Kardashians or the Coppolas, the Barrymore dynasty completely ruled American stage and screen for over a century."
+  },
+  {
+    "wikipedia_page_id": 162010,
+    "published_date": "2026-12-19",
+    "article_title": "Epimetheus (moon)",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Imagine two celestial bodies playing an endless, breathtaking game of orbital leapfrog every four years without ever crashing into each other."
+  },
+  {
+    "wikipedia_page_id": 126396,
+    "published_date": "2026-12-19",
+    "article_title": "Angola, New York",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a quiet New York village got its name because local Quakers were supporting missionary work in Africa?"
+  },
+  {
+    "wikipedia_page_id": 98053,
+    "published_date": "2026-12-19",
+    "article_title": "Barend Biesheuvel",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Barend Biesheuvel led the very last Dutch cabinet where the Prime Minister did not actually belong to the largest party in the ruling coalition?"
+  },
+  {
+    "wikipedia_page_id": 13658,
+    "published_date": "2026-12-19",
+    "article_title": "House of Lords",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the House of Lords is one of the only legislative bodies in the entire world to hand out permanent seats to religious clerics alongside Vatican City and Iran?"
+  },
+  {
+    "wikipedia_page_id": 842,
+    "published_date": "2026-12-19",
+    "article_title": "Aegean Sea",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the word archipelago actually started as the exclusive medieval name for just one body of water, the Aegean Sea?"
+  },
+  {
     "wikipedia_page_id": 83748181,
     "published_date": "2026-12-18",
     "article_title": "XXXXX (album)",
