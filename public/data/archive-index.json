@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 84871580,
+    "published_date": "2026-12-20",
+    "article_title": "Il Mondo Illustrato",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Imagine launching a revolutionary magazine that was so politically dangerous, rival kingdoms slapped outright bans on it just for showing pictures!"
+  },
+  {
+    "wikipedia_page_id": 82336173,
+    "published_date": "2026-12-20",
+    "article_title": "O.M: Operation Mole",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "An undercover agent infiltrates a brutal timber mafia only to discover that the syndicate's mastermind is a gentle family man forced into crime."
+  },
+  {
+    "wikipedia_page_id": 78560779,
+    "published_date": "2026-12-20",
+    "article_title": "Luigi Mangione",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "An Ivy League valedictorian and software engineer became the center of a national firestorm after a high-profile corporate shooting in Manhattan."
+  },
+  {
+    "wikipedia_page_id": 78525568,
+    "published_date": "2026-12-20",
+    "article_title": "Killing of Brian Thompson",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "When a healthcare CEO was gunned down in Manhattan, the spent shell casings bore chillingly specific messages about industry practices."
+  },
+  {
+    "wikipedia_page_id": 70098816,
+    "published_date": "2026-12-20",
+    "article_title": "Ray Gunn",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Director Brad Bird spent decades bringing Ray Gunn to life after mishearing a 1950s sci-fi song as the Peter Gunn detective theme."
+  },
+  {
+    "wikipedia_page_id": 67919066,
+    "published_date": "2026-12-20",
+    "article_title": "Multispectral Unit for Land Assessment",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know the Philippines is launching a massive space project that can snap pictures of 100,000 square kilometers of land every single day?"
+  },
+  {
+    "wikipedia_page_id": 67520793,
+    "published_date": "2026-12-20",
+    "article_title": "Georg Peters",
+    "category": "Biography",
+    "read_time_minutes": 2,
+    "hook": "Did you know that a single doctor from a simple farming background completely changed how we understand sneaky bacteria clinging to medical implants?"
+  },
+  {
+    "wikipedia_page_id": 62235125,
+    "published_date": "2026-12-20",
+    "article_title": "Muhammad Wakkas",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine memorizing an entire holy book in just three months and topping every single exam board you ever entered."
+  },
+  {
+    "wikipedia_page_id": 62106104,
+    "published_date": "2026-12-20",
+    "article_title": "Brock Purdy",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine going from being chosen dead last in the entire NFL draft to leading your team to a Super Bowl and breaking all-time passer rating records."
+  },
+  {
+    "wikipedia_page_id": 59938063,
+    "published_date": "2026-12-20",
+    "article_title": "Locally linear graph",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What if every single connection you had belonged to one exclusive trio, turning the whole network into a web of triangles?"
+  },
+  {
+    "wikipedia_page_id": 58159899,
+    "published_date": "2026-12-20",
+    "article_title": "Date Masamune (Sengoku Basara)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Capcom gave a historic Japanese warlord an electric guitar theme and the ability to wield six swords at once?"
+  },
+  {
+    "wikipedia_page_id": 56355070,
+    "published_date": "2026-12-20",
+    "article_title": "The Gifted season 2",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "What happens when an underground superhero rebellion is forced to hide in plain sight instead of holding a secret base?"
+  },
+  {
+    "wikipedia_page_id": 56225259,
+    "published_date": "2026-12-20",
+    "article_title": "Canada at the 2018 Summer Youth Olympics",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know Canada's youth delegation to Buenos Aires featured 72 athletes competing in everything from breaking dance to rugby sevens?"
+  },
+  {
+    "wikipedia_page_id": 54469863,
+    "published_date": "2026-12-20",
+    "article_title": "Jonathan Majors",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that Heath Ledger's iconic Joker performance in The Dark Knight is the exact reason Jonathan Majors became an actor?"
+  },
+  {
+    "wikipedia_page_id": 52636322,
+    "published_date": "2026-12-20",
+    "article_title": "Andrei Karlov",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a routine speech at an art gallery in Ankara lead to the tragic assassination of a veteran Russian diplomat amid extreme geopolitical tensions?"
+  },
+  {
+    "wikipedia_page_id": 50939123,
+    "published_date": "2026-12-20",
+    "article_title": "Rosie Stephenson-Goodknight",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a business executive became a legendary internet knight and wrote over four thousand encyclopedia articles just because her son showed her how the site worked?"
+  },
+  {
+    "wikipedia_page_id": 47803475,
+    "published_date": "2026-12-20",
+    "article_title": "Stephen J. Lukasik",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "What if the scientist tasked with catching underground nuclear bomb tests also helped give us the internet, Wi-Fi, and stealth bombers?"
+  },
+  {
+    "wikipedia_page_id": 46890884,
+    "published_date": "2026-12-20",
+    "article_title": "Department of International Development, King's College London",
+    "category": "Society & Economics",
+    "read_time_minutes": 3,
+    "hook": "Did you know that the newest development department in the UK jumped straight into the global top thirty by focusing exclusively on middle-income economic powerhouses?"
+  },
+  {
+    "wikipedia_page_id": 46494361,
+    "published_date": "2026-12-20",
+    "article_title": "Timothée Chalamet",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Timothée Chalamet almost didn't get into his famous performing arts high school until a drama teacher intervened because of an audition score that broke all records?"
+  },
+  {
+    "wikipedia_page_id": 30543170,
+    "published_date": "2026-12-20",
+    "article_title": "Lygus pratensis",
+    "category": "Nature & Space",
+    "read_time_minutes": 2,
+    "hook": "Meet the meadow plant bug whose females and males sport totally different fashion trends, ranging from vibrant red to bright green."
+  },
+  {
+    "wikipedia_page_id": 29527928,
+    "published_date": "2026-12-20",
+    "article_title": "Eliza Jane McKissack",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a 19th-century music teacher named Eliza Jane McKissack laid the foundational roots for what is today one of the biggest and most famous college music programs in the world?"
+  },
+  {
+    "wikipedia_page_id": 24191364,
+    "published_date": "2026-12-20",
+    "article_title": "Lucille Ball",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Before she became television royalty, Lucille Ball was told by her drama teachers that she would never succeed in show business."
+  },
+  {
+    "wikipedia_page_id": 19622349,
+    "published_date": "2026-12-20",
+    "article_title": "Martinique macaw",
+    "category": "Nature & Space",
+    "read_time_minutes": 3,
+    "hook": "Imagine an entire bird species conjured into existence by scientists purely from a single 1630s book description and zero physical bones."
+  },
+  {
+    "wikipedia_page_id": 14893172,
+    "published_date": "2026-12-20",
+    "article_title": "Dallas Frazier",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe the legendary country songwriter behind Elvis and the Oak Ridge Boys was already touring professionally at just 12 years old?"
+  },
+  {
+    "wikipedia_page_id": 14449818,
+    "published_date": "2026-12-20",
+    "article_title": "Gibraltar Botanic Gardens",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a statue guarding these historic gardens was carved straight from the wooden bowsprit of a captured Spanish warship at the Battle of Trafalgar?"
+  },
+  {
+    "wikipedia_page_id": 5606393,
+    "published_date": "2026-12-20",
+    "article_title": "Diane Tell",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Imagine winning six major music awards before turning twenty-five and then owning your entire master catalog as an independent artist."
+  },
+  {
+    "wikipedia_page_id": 5236761,
+    "published_date": "2026-12-20",
+    "article_title": "Miracle Mile Shops",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Ever heard of a shopping mall so brutally unpopular in its early days that critics cruelly nicknamed it Deserted Passage?"
+  },
+  {
+    "wikipedia_page_id": 5188072,
+    "published_date": "2026-12-20",
+    "article_title": "Yarrow M-class destroyer",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a boutique shipbuilder manage to build destroyers that were faster than the standard Royal Navy models while using less power?"
+  },
+  {
+    "wikipedia_page_id": 5065635,
+    "published_date": "2026-12-20",
+    "article_title": "Franz Reichelt",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you test a homemade flying suit by jumping off the Eiffel Tower after all your dummy tests failed?"
+  },
+  {
+    "wikipedia_page_id": 3824329,
+    "published_date": "2026-12-20",
+    "article_title": "Roberto Martínez",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "How did a Spanish midfielder pioneer a British football revolution and coach global superstars across three different national teams?"
+  },
+  {
+    "wikipedia_page_id": 1984732,
+    "published_date": "2026-12-20",
+    "article_title": "St George's Church, Leeds",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that a historic 19th-century church spire was once blown completely down by the wind, only to be rebuilt over forty years later?"
+  },
+  {
+    "wikipedia_page_id": 1529301,
+    "published_date": "2026-12-20",
+    "article_title": "Waterford (Dáil constituency)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a parliamentary seat in Ireland once stayed deliberately vacant for nearly a year because the ruling government repeatedly voted down holding a by-election?"
+  },
+  {
+    "wikipedia_page_id": 1356949,
+    "published_date": "2026-12-20",
+    "article_title": "Tertulia",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a simple weekly hangout in colonial living rooms secretly sparked a massive political revolution in Argentina?"
+  },
+  {
+    "wikipedia_page_id": 1154033,
+    "published_date": "2026-12-20",
+    "article_title": "SilkAir Flight 185",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "When SilkAir Flight 185 plunged into an Indonesian river at supersonic speed in 1997, it triggered one of aviation history's most fiercely disputed crash investigations."
+  },
+  {
+    "wikipedia_page_id": 1059086,
+    "published_date": "2026-12-20",
+    "article_title": "Black Star Line",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you invest your hard-earned money in a global shipping line when the ships themselves were rusted junkers leaking in the middle of the ocean?"
+  },
+  {
+    "wikipedia_page_id": 1011441,
+    "published_date": "2026-12-20",
+    "article_title": "John Bodkin Adams",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "How did a wealthy British doctor manage to have over 130 patients leave him money or items in their wills before police started investigating his suspicious patient death rate?"
+  },
+  {
+    "wikipedia_page_id": 740211,
+    "published_date": "2026-12-20",
+    "article_title": "To Heart",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a 1997 Japanese visual novel about high school romance famously featured an experimental maid robot who desperately needed to plug into a laptop to recharge her batteries?"
+  },
+  {
+    "wikipedia_page_id": 676082,
+    "published_date": "2026-12-20",
+    "article_title": "Jessica Biel",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Long before fighting for her Emmy nominations, Jessica Biel started out as a musical theater kid belting tunes in Minnesota at age nine."
+  },
+  {
+    "wikipedia_page_id": 489752,
+    "published_date": "2026-12-20",
+    "article_title": "Geneviève Bujold",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you get expelled from a strict convent school just for reading a book? Geneviève Bujold did, and it launched an iconic acting career spanning decades."
+  },
+  {
+    "wikipedia_page_id": 376083,
+    "published_date": "2026-12-20",
+    "article_title": "Nullification crisis",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know a single American state once threatened to completely ignore federal laws and even prepared for military combat against its own president?"
+  },
+  {
+    "wikipedia_page_id": 221857,
+    "published_date": "2026-12-20",
+    "article_title": "Sino-British Joint Declaration",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that a single 99-year property lease signed back in 1898 ultimately decided the fate of millions of people in modern Hong Kong?"
+  },
+  {
+    "wikipedia_page_id": 204731,
+    "published_date": "2026-12-20",
+    "article_title": "Nick Cannon",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Did you know that before hosting massive TV shows and building a massive family, Nick Cannon grew up in a gang-ridden housing project and left that life behind after a tragic loss?"
+  },
+  {
+    "wikipedia_page_id": 91466,
+    "published_date": "2026-12-20",
+    "article_title": "Roberts County, Texas",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that an entire American county with over 800 residents has only one incorporated town and remains strictly dry to this day?"
+  },
+  {
+    "wikipedia_page_id": 73670,
+    "published_date": "2026-12-20",
+    "article_title": "A Christmas Carol",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know Charles Dickens wrote the entire legendary holiday classic A Christmas Carol in just a few weeks to escape his own money troubles?"
+  },
+  {
+    "wikipedia_page_id": 59756,
+    "published_date": "2026-12-20",
+    "article_title": "South Vietnam",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that South Vietnam once gained formal diplomatic recognition from 95 countries worldwide, yet its leadership change in 1955 was triggered by a deeply rigged referendum?"
+  },
+  {
+    "wikipedia_page_id": 52371,
+    "published_date": "2026-12-20",
+    "article_title": "Titanic (1997 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know that James Cameron shot real footage of the actual Titanic shipwreck on the ocean floor before filming even began?"
+  },
+  {
+    "wikipedia_page_id": 30795,
+    "published_date": "2026-12-20",
+    "article_title": "Thomas Paine",
+    "category": "Biography",
+    "read_time_minutes": 3,
+    "hook": "Would you believe that one of America's most essential Founding Fathers was arrested for treason in France and ended up with only six mourners at his funeral?"
+  },
+  {
+    "wikipedia_page_id": 16383,
+    "published_date": "2026-12-20",
+    "article_title": "FIFA World Cup Trophy",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Did you know the original World Cup trophy was once stolen and found hidden under a garden hedge by a dog named Pickles?"
+  },
+  {
+    "wikipedia_page_id": 10363,
+    "published_date": "2026-12-20",
+    "article_title": "European Space Agency",
+    "category": "Science & Tech",
+    "read_time_minutes": 3,
+    "hook": "Did you know that Europe's powerhouse space agency was born because individual countries realized they were too small to compete with superpowers on their own?"
+  },
+  {
+    "wikipedia_page_id": 8774,
+    "published_date": "2026-12-20",
+    "article_title": "Desi Arnaz",
+    "category": "History & Culture",
+    "read_time_minutes": 3,
+    "hook": "Before becoming a television pioneer, Desi Arnaz fled a revolution in Cuba, lived in a rat-infested garage, and popularized the conga line in America."
+  },
+  {
     "wikipedia_page_id": 83633016,
     "published_date": "2026-12-19",
     "article_title": "Impeachment trial of Sara Duterte",
