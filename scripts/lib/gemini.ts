@@ -208,6 +208,7 @@ ${contentSnippet}
           { role: 'user', parts: [{ text: `${systemInstruction}\n\n${prompt}` }] },
         ],
         config: {
+          abortSignal: AbortSignal.timeout(60000),
           responseMimeType: 'application/json',
           responseSchema: articleDigestSchema,
         },
