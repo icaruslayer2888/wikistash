@@ -1,5 +1,6 @@
 import { fetchQualityWikipediaArticles } from './lib/wikipedia';
 import { batchSummarizeArticles } from './lib/gemini';
+import { normalizeDigests, validateDigests } from './lib/validate';
 import {
   getExistingPageIdsFromD1,
   insertArticlesToD1,
@@ -62,7 +63,7 @@ async function main() {
   }
 
   console.log('[3/4] Summarizing articles into Deepstash-style micro-learning cards...');
-  const digests = await batchSummarizeArticles(candidates, publishDate, geminiKey);
+  const digests = validateDigests(normalizeDigests(await batchSummarizeArticles(candidates, publishDate, geminiKey)), { strict: process.env.VALIDATE_STRICT === '1' });
   console.log(`Successfully generated ${digests.length} ArticleDigest records.`);
 
   if (dryRun) {
