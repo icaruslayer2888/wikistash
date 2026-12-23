@@ -1,15 +1,20 @@
 import { ArticleDigest, IdeaCard } from './types';
+import { SITE_URL, storyPath } from './site';
 
-export function getStoryShareUrl(pageId: number, fallbackUrl: string): string {
-  if (typeof window === 'undefined') return fallbackUrl;
-  return `${window.location.origin}/?story=${pageId}`;
+/** Canonical shareable URL: the static story page (not /?story=<id>). */
+export function getStoryShareUrl(article: ArticleDigest): string {
+  const origin =
+    typeof window !== 'undefined' && window.location?.origin
+      ? window.location.origin
+      : SITE_URL;
+  return `${origin}${storyPath(article)}`;
 }
 
 export async function shareOrCopyCard(
   article: ArticleDigest,
   card: IdeaCard
 ): Promise<'shared' | 'copied' | 'failed'> {
-  const storyUrl = getStoryShareUrl(article.wikipedia_page_id, article.wikipedia_url);
+  const storyUrl = getStoryShareUrl(article);
   const text = `💡 "${card.title}" — ${article.article_title}\n${card.insight}\n\n🔑 ${card.key_takeaway}\n\n${storyUrl}`;
 
   if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
