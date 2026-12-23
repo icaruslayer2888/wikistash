@@ -59,6 +59,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
       - name: 🧠 Run Wikipedia Ingestion & Gemini Summarization
+        timeout-minutes: 60
         run: |
           EXTRA_FLAGS=""
           if [ "${{ inputs.dry_run }}" = "true" ]; then
