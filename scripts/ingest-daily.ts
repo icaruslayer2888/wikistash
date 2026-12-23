@@ -63,7 +63,9 @@ async function main() {
   }
 
   console.log('[3/4] Summarizing articles into Deepstash-style micro-learning cards...');
-  const digests = validateDigests(normalizeDigests(await batchSummarizeArticles(candidates, publishDate, geminiKey)), { strict: process.env.VALIDATE_STRICT === '1' });
+  const digests = normalizeDigests(await batchSummarizeArticles(candidates, publishDate, geminiKey));
+  const validation = validateDigests(digests, { strict: process.env.VALIDATE_STRICT === '1' });
+  console.log(validation.summary);
   console.log(`Successfully generated ${digests.length} ArticleDigest records.`);
 
   if (dryRun) {
