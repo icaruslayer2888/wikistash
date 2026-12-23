@@ -12,7 +12,7 @@ import { StashDrawer } from '@/components/StashDrawer';
 import { ArchiveView } from '@/components/ArchiveView';
 import { StatsModal } from '@/components/StatsModal';
 
-export default function HomePage() {
+export function HomeClient() {
   const [articles, setArticles] = useState<ArticleDigest[]>([]);
   const [loading, setLoading] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');
