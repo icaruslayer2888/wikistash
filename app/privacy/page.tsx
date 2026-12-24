@@ -42,9 +42,18 @@ export default function PrivacyPage() {
           load from Wikimedia servers, and links to Wikipedia take you to Wikipedia&apos;s site,
           each under their own policies.
         </p>
+        <h2 className="pt-2 text-xl font-extrabold text-white">Analytics</h2>
+        <p>
+          WikiStash uses GoatCounter, a privacy-friendly analytics service,
+          to count page views and understand how the site is used in
+          aggregate (for example, pages visited, referrers, browser and
+          device type, and country). GoatCounter does not use cookies and
+          does not track you across websites. WikiStash does not use
+          advertising cookies.
+        </p>
         <h2 className="pt-2 text-xl font-extrabold text-white">Changes</h2>
         <p>
-          If WikiStash ever adds accounts, analytics or advertising, this page will be updated
+          If WikiStash ever adds accounts or advertising, this page will be updated
           before those features launch.
         </p>
         <p className="flex flex-wrap gap-4 pt-2">

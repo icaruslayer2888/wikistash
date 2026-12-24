@@ -56,6 +56,7 @@ export default function RootLayout({
     <html lang="en" className="dark">
       <body className="min-h-screen bg-[#090910] text-slate-100 antialiased selection:bg-violet-500/30 selection:text-violet-200">
         {children}
+        <script data-goatcounter="https://wikistash.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
       </body>
     </html>
   );
