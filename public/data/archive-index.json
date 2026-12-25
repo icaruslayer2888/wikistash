@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 83943146,
+    "published_date": "2026-12-25",
+    "article_title": "Takurō Matsunaga",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you ever expect a softball coach's casual suggestion to lead a player to historic rugby championships and the national team?"
+  },
+  {
+    "wikipedia_page_id": 80290935,
+    "published_date": "2026-12-25",
+    "article_title": "Gordon Anderson (sculptor)",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you believe an award-winning actor and fashion designer spent his later years crafting fine art sculptures and replica antique guillotines?"
+  },
+  {
+    "wikipedia_page_id": 80231658,
+    "published_date": "2026-12-25",
+    "article_title": "The Further Mis-Adventures of Cliff Booth",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when Quentin Tarantino writes a story about an aging 1970s Hollywood stuntman turned underground fixer and hands the camera to David Fincher?"
+  },
+  {
+    "wikipedia_page_id": 79097701,
+    "published_date": "2026-12-25",
+    "article_title": "Kose-dera",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you expect an ancient Japanese Buddhist temple to be sliced right in half by a modern railway track?"
+  },
+  {
+    "wikipedia_page_id": 73547065,
+    "published_date": "2026-12-25",
+    "article_title": "Juror No. 2",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What would you do if you were picked for a murder trial, only to realize you might be the person who actually committed the crime?"
+  },
+  {
+    "wikipedia_page_id": 68686621,
+    "published_date": "2026-12-25",
+    "article_title": "Shelley Lynn Thornton",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine growing up as an ordinary teenager, only to have a tabloid journalist casually inform you that you are the central baby of the most famous Supreme Court case in American history."
+  },
+  {
+    "wikipedia_page_id": 65489277,
+    "published_date": "2026-12-25",
+    "article_title": "Cry Macho (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Before Clint Eastwood finally starred in Cry Macho, Hollywood tried to make the movie for nearly 50 years with actors like Arnold Schwarzenegger and Roy Scheider."
+  },
+  {
+    "wikipedia_page_id": 57590852,
+    "published_date": "2026-12-25",
+    "article_title": "The Mule (2018 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine a broke, 90-year-old World War II veteran casually becoming the most successful drug courier for a ruthless Mexican cartel without ever raising a single eyebrow."
+  },
+  {
+    "wikipedia_page_id": 57088633,
+    "published_date": "2026-12-25",
+    "article_title": "Wendy Berger",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Did you know that going from a state prosecutor to a federal district judge requires navigating both state governors and presidential appointments?"
+  },
+  {
+    "wikipedia_page_id": 53955196,
+    "published_date": "2026-12-25",
+    "article_title": "Stillwater Reservoir",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a peaceful recreational lake in the Adirondacks holds the bone-chilling record for the coldest temperature ever recorded in the entire state of New York?"
+  },
+  {
+    "wikipedia_page_id": 42413560,
+    "published_date": "2026-12-25",
+    "article_title": "Anthea Sylbert",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that the legendary costume designer behind Chinatown didn't care about making clothes look pretty, but rather wanted them to scream character?"
+  },
+  {
+    "wikipedia_page_id": 41442025,
+    "published_date": "2026-12-25",
+    "article_title": "Nativity (Christus)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a 15th-century masterpiece uses gray stone statues of Adam and Eve to secretly tell the entire story of human sin and redemption?"
+  },
+  {
+    "wikipedia_page_id": 39462431,
+    "published_date": "2026-12-25",
+    "article_title": "American Sniper",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that the deadliest marksman in U.S. military history almost wasn't played by Bradley Cooper because the studio demanded star power?"
+  },
+  {
+    "wikipedia_page_id": 33007174,
+    "published_date": "2026-12-25",
+    "article_title": "Elizabeth Debicki",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Elizabeth Debicki almost became a professional ballerina, until she grew taller than all her teachers by age 12?"
+  },
+  {
+    "wikipedia_page_id": 30386173,
+    "published_date": "2026-12-25",
+    "article_title": "Political life of Clint Eastwood",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that Hollywood's ultimate tough-guy cowboy once debated an empty chair on live national television and called his own war movie an anti-war statement?"
+  },
+  {
+    "wikipedia_page_id": 30385971,
+    "published_date": "2026-12-25",
+    "article_title": "Personal life of Clint Eastwood",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Clint Eastwood's romantic history is so famously complicated that even his own biographers cannot agree on the exact number of children he fathered."
+  },
+  {
+    "wikipedia_page_id": 21260255,
+    "published_date": "2026-12-25",
+    "article_title": "Scott Eastwood",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Scott Eastwood originally refused to use his famous father's last name to dodge nepotism, even getting rejected from his dad's own auditions?"
+  },
+  {
+    "wikipedia_page_id": 19329783,
+    "published_date": "2026-12-25",
+    "article_title": "Winnie-the-Pooh",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know the world's most famous fictional teddy bear was actually named after a real Canadian black bear and a random swan named Pooh?"
+  },
+  {
+    "wikipedia_page_id": 17873743,
+    "published_date": "2026-12-25",
+    "article_title": "Lord's Resistance Army",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "How did a bizarre rebellion blending Christianity, African mysticism, and bullet-repelling oil evolve into one of Africa's most notorious insurgencies?"
+  },
+  {
+    "wikipedia_page_id": 17016725,
+    "published_date": "2026-12-25",
+    "article_title": "Gran Torino",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Clint Eastwood's iconic hit movie Gran Torino featured a predominantly Hmong American cast, marking a major milestone for mainstream Hollywood?"
+  },
+  {
+    "wikipedia_page_id": 7887130,
+    "published_date": "2026-12-25",
+    "article_title": "NORAD Tracks Santa",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know the top-secret military command built to intercept nuclear missiles spends every Christmas tracking a guy in a flying sleigh because of a PR accident?"
+  },
+  {
+    "wikipedia_page_id": 7826589,
+    "published_date": "2026-12-25",
+    "article_title": "Jihadism",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that modern jihadism has been heavily repackaged through pop culture, social media, and rap videos to attract recruits in a phenomenon dubbed jihad cool?"
+  },
+  {
+    "wikipedia_page_id": 5714176,
+    "published_date": "2026-12-25",
+    "article_title": "Scott Fisher (basketball)",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine moving across the Pacific and accidentally becoming a basketball legend who marries Clint Eastwood's ex-wife."
+  },
+  {
+    "wikipedia_page_id": 5533243,
+    "published_date": "2026-12-25",
+    "article_title": "The Bridges of Madison County (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Who would have guessed that the ultimate romantic tearjerker of the 1990s would be directed by and star legendary western tough guy Clint Eastwood?"
+  },
+  {
+    "wikipedia_page_id": 3334982,
+    "published_date": "2026-12-25",
+    "article_title": "Rawhide (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Before he became a legendary spaghetti western director and icon, Clint Eastwood cut his teeth driving cattle across perilous television plains as the impetuous Rowdy Yates."
+  },
+  {
+    "wikipedia_page_id": 2780872,
+    "published_date": "2026-12-25",
+    "article_title": "Kyle Eastwood",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Growing up with a legendary movie star for a dad meant Kyle Eastwood got to hang out backstage with jazz royalty like Dizzy Gillespie before he was even old enough to drive."
+  },
+  {
+    "wikipedia_page_id": 2469348,
+    "published_date": "2026-12-25",
+    "article_title": "Clint Eastwood filmography",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know Clint Eastwood once starred alongside an orangutan in a movie that became his highest-grossing film of that era?"
+  },
+  {
+    "wikipedia_page_id": 2337274,
+    "published_date": "2026-12-25",
+    "article_title": "Dina Eastwood",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know a routine celebrity interview landed news anchor Dina Ruiz a marriage to Hollywood legend Clint Eastwood after they instantly clicked over chemistry?"
+  },
+  {
+    "wikipedia_page_id": 1417664,
+    "published_date": "2026-12-25",
+    "article_title": "USS S-19",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine surviving a brutal grounding on a foggy Cape Cod beach only to be peacefully scuttled years later because of a global naval treaty."
+  },
+  {
+    "wikipedia_page_id": 1338305,
+    "published_date": "2026-12-25",
+    "article_title": "Privacy policy",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Have you ever wondered why those endless legal terms you never read actually exist and carry the force of federal law?"
+  },
+  {
+    "wikipedia_page_id": 1287385,
+    "published_date": "2026-12-25",
+    "article_title": "Million Dollar Baby",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Clint Eastwood's critically acclaimed boxing drama almost didn't happen because Hollywood studios initially refused to finance it."
+  },
+  {
+    "wikipedia_page_id": 1131098,
+    "published_date": "2026-12-25",
+    "article_title": "Alison Eastwood",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Growing up with a legendary Hollywood icon as a father is wild, but Alison Eastwood carved out her own unique path across modeling, directing, and fierce animal rescue advocacy."
+  },
+  {
+    "wikipedia_page_id": 922085,
+    "published_date": "2026-12-25",
+    "article_title": "Frances Fisher",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before she even turned 15, actress Frances Fisher had already lived in six different countries and raised her younger brother."
+  },
+  {
+    "wikipedia_page_id": 921972,
+    "published_date": "2026-12-25",
+    "article_title": "Sondra Locke",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Sondra Locke scored an Academy Award nomination right out of the gate, yet she spent her entire life hiding her real age and eccentric personal life."
+  },
+  {
+    "wikipedia_page_id": 838560,
+    "published_date": "2026-12-25",
+    "article_title": "The Life and Loves of a She-Devil",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a rejected housewife takes her husband's insult literally and transforms herself into his glamorous rival through sheer malice and plastic surgery?"
+  },
+  {
+    "wikipedia_page_id": 774969,
+    "published_date": "2026-12-25",
+    "article_title": "Kelly Holmes",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before she became an Olympic champion, Kelly Holmes served as a British Army truck driver and judo champion."
+  },
+  {
+    "wikipedia_page_id": 460052,
+    "published_date": "2026-12-25",
+    "article_title": "Mystic River (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Clint Eastwood convinced his hesitant screenwriter to sign on for Mystic River simply by showing up uninvited at his house for a cookie?"
+  },
+  {
+    "wikipedia_page_id": 301798,
+    "published_date": "2026-12-25",
+    "article_title": "Dirty Harry",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Clint Eastwood was actually way down the casting list for Dirty Harry, as legendary stars like Frank Sinatra and John Wayne turned down the iconic role first!"
+  },
+  {
+    "wikipedia_page_id": 232269,
+    "published_date": "2026-12-25",
+    "article_title": "Kingdom of Yugoslavia",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine building an entire country out of the wreckage of World War I, only to have your king assassinated on live international tour."
+  },
+  {
+    "wikipedia_page_id": 133574,
+    "published_date": "2026-12-25",
+    "article_title": "Unforgiven",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Clint Eastwood's masterpiece Unforgiven completely shattered romantic myths about the Wild West by proving that cold-blooded violence is messy, painful, and deeply unglamorous."
+  },
+  {
+    "wikipedia_page_id": 107769,
+    "published_date": "2026-12-25",
+    "article_title": "Carmel-by-the-Sea, California",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that this dreamy California coastal town was largely populated by refugees from the catastrophic 1906 San Francisco earthquake?"
+  },
+  {
+    "wikipedia_page_id": 80197,
+    "published_date": "2026-12-25",
+    "article_title": "Soviet–Afghan War",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a superpower went into Afghanistan expecting a quick one-year fix, only to watch it drain their resources and help shatter the entire Soviet Union?"
+  },
+  {
+    "wikipedia_page_id": 68286,
+    "published_date": "2026-12-25",
+    "article_title": "Viet Cong",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "The famous guerrillas known to the world as the Viet Cong never actually called themselves by that name—it was a derogatory label invented by their political enemies."
+  },
+  {
+    "wikipedia_page_id": 62046,
+    "published_date": "2026-12-25",
+    "article_title": "North Island",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know New Zealand's North Island is spiritually and mythologically shaped like a giant fish pulled straight from the ocean by a demigod?"
+  },
+  {
+    "wikipedia_page_id": 43373,
+    "published_date": "2026-12-25",
+    "article_title": "Clint Eastwood",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know Clint Eastwood survived a plane crash in the ocean during the Korean War and had to swim two miles to safety?"
+  },
+  {
+    "wikipedia_page_id": 32044,
+    "published_date": "2026-12-25",
+    "article_title": "Libertarian Party (United States)",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "What if a political party wanted to legalize all drugs, eliminate income taxes, and abolish central banking all at the exact same time?"
+  },
+  {
+    "wikipedia_page_id": 31756,
+    "published_date": "2026-12-25",
+    "article_title": "United States Congress",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Wyoming and California have drastically different populations, yet both wield the exact same number of votes in the U.S. Senate?"
+  },
+  {
+    "wikipedia_page_id": 31557,
+    "published_date": "2026-12-25",
+    "article_title": "The Good, the Bad and the Ugly",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know this legendary Western masterpiece was filmed on a tight budget in Spain, yet grossed a massive thirty-eight million dollars worldwide?"
+  },
+  {
+    "wikipedia_page_id": 20394,
+    "published_date": "2026-12-25",
+    "article_title": "Tatmadaw",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the word Tatmadaw literally translates to royal armed forces, even though Myanmar hasn't had a monarchy for over a century?"
+  },
+  {
+    "wikipedia_page_id": 13443,
+    "published_date": "2026-12-25",
+    "article_title": "HTTP",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Every single time you load a webpage, an invisible digital handshake happens behind the scenes to fetch your content."
+  },
+  {
     "wikipedia_page_id": 84342176,
     "published_date": "2026-12-24",
     "article_title": "Starship flight 16",
