@@ -180,7 +180,7 @@ export function ArticleCard({ article, onStashChange, onIdeaRead }: ArticleCardP
 
   return (
     <article
-      className={`group relative rounded-3xl bg-[#121322]/95 border border-white/10 ${theme.cardBorder} transition-all duration-300 shadow-xl overflow-hidden flex flex-col`}
+      className={`group relative rounded-3xl bg-[#121322]/95 border border-white/10 ${theme.cardBorder} apple-hover shadow-xl overflow-hidden flex flex-col`}
     >
       {/* Top Category Accent Line */}
       <div className={`h-1.5 w-full bg-gradient-to-r ${theme.gradient}`} />
