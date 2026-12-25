@@ -364,7 +364,7 @@ ${item.card.insight}
               return (
                 <div
                   key={item.id}
-                  className="p-4 rounded-2xl bg-[#121322] border border-white/10 hover:border-white/20 transition-all flex flex-col justify-between"
+                  className="p-4 rounded-2xl bg-[#121322] border border-white/10 hover:border-white/20 apple-hover flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2 mb-2">
