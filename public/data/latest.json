@@ -46,6 +46,46 @@
     }
   },
   {
+    "wikipedia_page_id": 81083924,
+    "published_date": "2026-12-25",
+    "article_title": "Sampurna (TV series)",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Sampurna_(TV_series)",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/f/fd/Sampurna_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Can a wedding license ever truly erase the fundamental requirement for personal consent?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Unmasking Marital Trauma",
+        "insight": "The Bengali web series Sampurna boldly tackles the hushed reality of marital rape within traditional households. When newlywed Nandini faces abuse and blame from her own in-laws who prioritize social reputation, her sister-in-law Sampurna steps up to fight the injustice.",
+        "key_takeaway": "Takeaway: True protection of human dignity requires dismantling toxic family complicity and demanding accountability."
+      },
+      {
+        "card_number": 2,
+        "title": "Facing Past Demons",
+        "insight": "Season two takes a darker turn as Sampurna seeks help from her influential maternal uncle, a renowned lawyer, only to trigger her own repressed childhood trauma of molestation. She realizes she must battle not just for Nandini, but also reclaim her own long-buried voice.",
+        "key_takeaway": "Mental Model: Confronting historical abuse is often the heavy price of total liberation."
+      },
+      {
+        "card_number": 3,
+        "title": "Breaking Regional Barriers",
+        "insight": "Sampurna shattered records by becoming the most viewed show on the Hoichoi platform in a single month and made history as the first Bengali web series to be officially remade in Hindi as Chiraiya. Its fearless storytelling proved that regional narratives of social justice have universal resonance.",
+        "key_takeaway": "Takeaway: Boldly addressing taboo social issues creates powerful cultural ripples across linguistic borders."
+      }
+    ],
+    "quiz": {
+      "question": "What core social issue is central to the plot of the web series Sampurna?",
+      "options": [
+        "Financial corruption in corporate firms",
+        "Marital rape and lack of consent within marriage",
+        "The struggle for property inheritance rights"
+      ],
+      "correct_index": 1,
+      "explanation": "Sampurna centers heavily on bringing awareness to marital rape and the social denial surrounding consent in marriages."
+    }
+  },
+  {
     "wikipedia_page_id": 80290935,
     "published_date": "2026-12-25",
     "article_title": "Gordon Anderson (sculptor)",
@@ -126,6 +166,86 @@
     }
   },
   {
+    "wikipedia_page_id": 79334591,
+    "published_date": "2026-12-25",
+    "article_title": "Dita Pepe",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Dita_Pepe",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Dita_Pepe.jpg/330px-Dita_Pepe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a photographer physically steps into the lives of strangers, dressing in their clothes and posing as their wives, partners, or twins?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Becoming Someone Else",
+        "insight": "Czech photographer Dita Pepe became famous for her radical self-portraits where she embeds herself into the lives of total strangers. She matches their outfits, steps into their real environments, and blends in so seamlessly that she looks like their actual family member or twin sister.",
+        "key_takeaway": "Mental Model: Empathy through immersion allows us to understand vastly different human experiences from the inside out."
+      },
+      {
+        "card_number": 2,
+        "title": "The Socratic Mirror",
+        "insight": "Pepe's work reflects the classic Socratic desire to truly know oneself through the lives of others. By shape-shifting across different ages, characters, and social statuses, she explores how much of our identity is shaped by our relationships and environments.",
+        "key_takeaway": "Takeaway: Our personal identities are largely mirrors reflecting the communities and environments we surround ourselves with."
+      },
+      {
+        "card_number": 3,
+        "title": "Art as Therapy",
+        "insight": "Long before her extensive book publications exploring complex topics like maternal and polyamoric love, Pepe viewed photography as a healing tool. Her academic journey began with a thesis on photography as a form of therapy, using the camera to process life changes and personal growth.",
+        "key_takeaway": "Takeaway: Creative mediums can be powerful instruments for personal healing and psychological self-discovery."
+      }
+    ],
+    "quiz": {
+      "question": "What is the primary concept behind Dita Pepe's most famous photography cycle 'Self-portraits'?",
+      "options": [
+        "Photographing abandoned industrial sites across Europe",
+        "Photographing herself posing as a twin or partner to various strangers in their own environments",
+        "Taking candid street photography of tourists in Prague"
+      ],
+      "correct_index": 1,
+      "explanation": "Dita Pepe is renowned for embedding herself into the lives of diverse women and families, dressing in their clothes and posing as their doubles or partners to explore human relationships and identity."
+    }
+  },
+  {
+    "wikipedia_page_id": 79106490,
+    "published_date": "2026-12-25",
+    "article_title": "Tenrei Ōta",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tenrei_%C5%8Cta",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ota_Tenrei.JPG/330px-Ota_Tenrei.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before modern birth control went global, a radical Japanese doctor survived wartime arrests and secretly invented one of the world's first plastic intrauterine devices.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Pioneering the Modern IUD",
+        "insight": "In the 1930s, Japanese gynaecologist Tenrei Ōta set out to refine contraception by engineering a central disc held inside a flexible ring. After World War II, he experimented with synthetic polymers, becoming a pioneer in creating plastic intrauterine devices. His design dramatically improved retention and laid the foundation for modern global family planning tools.",
+        "key_takeaway": "Takeaway: Groundbreaking innovation often requires redesigning existing tools from scratch when mainstream methods fail."
+      },
+      {
+        "card_number": 2,
+        "title": "Defying Wartime Crackdowns",
+        "insight": "During World War II, Japan's military regime banned birth control to rapidly boost population for the war effort. Targeted for his socialist ties and reproductive rights advocacy, Ōta was arrested twice by secret police. He changed his name and went into hiding to survive and continue his life mission.",
+        "key_takeaway": "Takeaway: Real conviction means standing up for human autonomy even when state power tries to silence you."
+      },
+      {
+        "card_number": 3,
+        "title": "Decades to Official Approval",
+        "insight": "Despite decades of resistance from Japan's conservative medical establishment, Ōta's ring gained international acclaim in the 1960s. Global health experts dubbed him the father of the IUD long before Japanese authorities finally authorized his device in 1974. His journey highlights how bureaucratic gatekeeping can delay life-changing medical tech.",
+        "key_takeaway": "Mental Model: Bureaucratic inertia often lags behind global scientific consensus by decades."
+      }
+    ],
+    "quiz": {
+      "question": "Why did Dr. Tenrei Ōta change his name from Takeo during World War II?",
+      "options": [
+        "To patent his invention under a foreign pseudonym",
+        "To evade repeated arrests during a government crackdown on birth control",
+        "To publish political articles without losing his medical license"
+      ],
+      "correct_index": 1,
+      "explanation": "Japan's wartime government banned birth control and targeted reproductive health advocates, forcing Ōta to change his name after being arrested twice."
+    }
+  },
+  {
     "wikipedia_page_id": 79097701,
     "published_date": "2026-12-25",
     "article_title": "Kose-dera",
@@ -172,6 +292,86 @@
     }
   },
   {
+    "wikipedia_page_id": 76025517,
+    "published_date": "2026-12-25",
+    "article_title": "Geno (Super Mario RPG)",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Geno_(Super_Mario_RPG)",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/f/fe/Geno_SMRPG_2023_Render.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that one of Nintendo's most requested fighters is actually a celestial star warrior possessing a wooden doll?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "A Cosmic Being Possessing Wood",
+        "insight": "Geno is not actually a living toy, but a powerful celestial warrior from Star Road who inhabited a discarded doll named Geno to save the world. His true form is a cosmic entity whose name sounds like unreadable symbols.",
+        "key_takeaway": "Mental Model: Sometimes outer function matters more than inner origin when taking action."
+      },
+      {
+        "card_number": 2,
+        "title": "The Ultimate Glass Cannon",
+        "insight": "In battle, Geno trades heavy defense for devastating firepower by swapping his hands for finger cannons and laser blasters. His iconic moves like Geno Whirl and Geno Flash can obliterate enemies in seconds.",
+        "key_takeaway": "Takeaway: High specialization and heavy offense can compensate for a lack of defensive armor."
+      },
+      {
+        "card_number": 3,
+        "title": "A Legendary Cult Following",
+        "insight": "Despite appearing in very few games due to complex copyright issues, Geno became a massive fan favorite with endless petitions for Super Smash Bros. He remains an enduring symbol of 90s RPG nostalgia.",
+        "key_takeaway": "Takeaway: Quality and mystery often create a much stronger legacy than sheer quantity of appearances."
+      }
+    ],
+    "quiz": {
+      "question": "What is Geno's true form before he possesses the wooden doll?",
+      "options": [
+        "A human wizard from the Mushroom Kingdom",
+        "A cosmic being from Star Road",
+        "A rogue mechanical robot built by Smithy"
+      ],
+      "correct_index": 1,
+      "explanation": "Geno is actually a celestial star warrior from Star Road who descends to the physical world to fix the shattered star pieces."
+    }
+  },
+  {
+    "wikipedia_page_id": 73984267,
+    "published_date": "2026-12-25",
+    "article_title": "Leah Senior",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Leah_Senior",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Leah_Senior_by_Izzie_Austin.jpg/330px-Leah_Senior_by_Izzie_Austin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you pull all your music off the world's biggest streaming platform just to stand up for your values?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "From Classical Roots to Folk",
+        "insight": "Growing up in rural Victoria, Leah Senior mastered classical piano and guitar before translating those skills into timeless acoustic folk. Her 2015 debut album immediately drew comparisons to the introspective sounds of the nineteen sixties and seventies.",
+        "key_takeaway": "Takeaway: Mastery of traditional fundamentals allows you to reinvent classic genres for modern audiences."
+      },
+      {
+        "card_number": 2,
+        "title": "The King Gizzard Connection",
+        "insight": "Beyond her solo work, Leah became the iconic spoken-word narrator for several legendary albums by fellow Australian rockers King Gizzard and the Lizard Wizard. She even joined them on massive stages like Red Rocks to perform her dramatic parts live.",
+        "key_takeaway": "Mental Model: Cross-pollinating with artists from different genres creates unforgettable creative collisions."
+      },
+      {
+        "card_number": 3,
+        "title": "Making A Bold Stand",
+        "insight": "In twenty twenty-five, Leah made global headlines by completely pulling her music catalog off Spotify. She took a fierce ethical stand against low artist payouts and the platform CEO's ties to military AI technology.",
+        "key_takeaway": "Takeaway: True artistic integrity means putting your moral convictions far above streaming convenience and quick cash."
+      }
+    ],
+    "quiz": {
+      "question": "Why did Leah Senior remove her music from Spotify in July 2025?",
+      "options": [
+        "To exclusively release music on vinyl records",
+        "Citing low artist payouts and the CEO's ties to AI weapons development",
+        "Because she retired from the music industry entirely"
+      ],
+      "correct_index": 1,
+      "explanation": "Leah pulled her catalog to protest poor streaming royalties and the CEO's involvement with a military AI weapons development company."
+    }
+  },
+  {
     "wikipedia_page_id": 73547065,
     "published_date": "2026-12-25",
     "article_title": "Juror No. 2",
@@ -209,6 +409,46 @@
       ],
       "correct_index": 1,
       "explanation": "Because of his history with alcohol and past DUI convictions, Justin knew that coming forward would likely lead to a quick conviction without anyone believing his account."
+    }
+  },
+  {
+    "wikipedia_page_id": 70233505,
+    "published_date": "2026-12-25",
+    "article_title": "2,2',3,3',4,4'-Hexachlorobiphenyl",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/2%2C2'%2C3%2C3'%2C4%2C4'-Hexachlorobiphenyl",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Structure_of_PCB128.svg/330px-Structure_of_PCB128.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Even though production was banned in 1979, industrial chemicals like hexachlorobiphenyl still quietly accumulate in fatty tissues and pass through mother's milk to the next generation.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Industrial Miracle Gone Wrong",
+        "insight": "This chemical compound belongs to a family of polychlorinated biphenyls once widely praised for their stability, fire resistance, and use in electrical transformers. Because they resist breaking down, they became global environmental pollutants that persist for decades.",
+        "key_takeaway": "Takeaway: Extreme chemical stability often translates to permanent environmental persistence."
+      },
+      {
+        "card_number": 2,
+        "title": "The Fat Trap",
+        "insight": "Once inside an animal or human body, these compounds do not flush out easily. Roughly ninety percent of the chemical ends up stored securely within adipose or fatty tissue, creating a long-term reservoir inside the body.",
+        "key_takeaway": "Mental Model: Lipophilic toxins bioaccumulate because fat tissue acts as a biological sponge."
+      },
+      {
+        "card_number": 3,
+        "title": "Passing It On",
+        "insight": "Studies on multiple animal species show that these lipid soluble compounds can cross barriers and concentrate heavily in breast milk. Nursing offspring often receive a larger chemical dose through lactation than they would have through the placenta.",
+        "key_takeaway": "Takeaway: Parental transfer via lactation represents a hidden vector for generational toxic exposure."
+      }
+    ],
+    "quiz": {
+      "question": "Where does the vast majority of hexachlorobiphenyl accumulate once it enters an animal body?",
+      "options": [
+        "Adipose tissue",
+        "Bone marrow",
+        "Red blood cells"
+      ],
+      "correct_index": 0,
+      "explanation": "Around 90% of these lipid-soluble compounds accumulate in the fatty or adipose tissue of the body."
     }
   },
   {
@@ -298,6 +538,92 @@
     }
   },
   {
+    "wikipedia_page_id": 58105422,
+    "published_date": "2026-12-25",
+    "article_title": "Kinley Dowling",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Kinley_Dowling",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/KINLEY1_at_Echo_Lake_studio.jpg/330px-KINLEY1_at_Echo_Lake_studio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know a Canadian indie musician's music video ended up being officially taught in high school health classes to explain consent?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "From Orchestra To Indie Rock",
+        "insight": "Kinley Dowling jumped straight from studying music at university into touring with the acclaimed rock band Hey Rosetta. She spent an incredible decade playing violin with them across the globe until the band took an indefinite break in 2017.",
+        "key_takeaway": "Mental Model: Say yes to immediate opportunities because graduation is often the official starting gun for real world experience."
+      },
+      {
+        "card_number": 2,
+        "title": "Music With A Crucial Message",
+        "insight": "Her breakout solo single Microphone tackled the heavy topic of sexual assault with incredible grace and courage. The powerful track resonated so deeply that it was actually integrated into Grade 9 Health classes to teach students about boundaries.",
+        "key_takeaway": "Takeaway: Art has the unique power to educate and spark vital cultural conversations where traditional textbooks often fall short."
+      },
+      {
+        "card_number": 3,
+        "title": "A Prolific Collaborator",
+        "insight": "Beyond her own stellar solo albums and band work, Kinley has quietly lent her musical talents to over fifty different records. She is the ultimate musical chameleon, constantly teaming up with fellow artists to create award-winning duos.",
+        "key_takeaway": "Mental Model: Collaborative cross-pollination is often the secret engine driving sustained creative growth."
+      }
+    ],
+    "quiz": {
+      "question": "What happened to Kinley Dowling's powerful single Microphone?",
+      "options": [
+        "It was banned from mainstream radio play",
+        "It was incorporated into Grade 9 Health classes to teach consent",
+        "It won an award for the best instrumental track of the year"
+      ],
+      "correct_index": 1,
+      "explanation": "Microphone received widespread attention for its coverage of sexual assault and was used in schools to help students understand consent."
+    }
+  },
+  {
+    "wikipedia_page_id": 57682967,
+    "published_date": "2026-12-25",
+    "article_title": "Brad Sanfilippo",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Brad_Sanfilippo",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Brad_Sanfilippo_HC_SJSU_01.jpg/330px-Brad_Sanfilippo_HC_SJSU_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before becoming a championship-winning college baseball coach, Brad Sanfilippo spent years teaching eighth-grade English and grinding through high school and volunteer coaching roles.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "From Middle School to College",
+        "insight": "Brad Sanfilippo did not take a traditional fast-track into elite college coaching. He spent seven years teaching eighth-grade English while simultaneously coaching high school baseball before finally breaking into the college ranks as a volunteer assistant.",
+        "key_takeaway": "Takeaway: Long-term career success often requires mastering the fundamentals in entry-level and unconventional roles first."
+      },
+      {
+        "card_number": 2,
+        "title": "Stepping Up as Interim",
+        "insight": "In January 2018, Sanfilippo was thrown into the fire when he was named interim head coach at San Jose State after the previous coach left abruptly. He navigated a rocky first year and earned the permanent job through sheer perseverance.",
+        "key_takeaway": "Mental Model: Step up and perform when unexpected crises hit, because temporary leadership roles are your ultimate audition."
+      },
+      {
+        "card_number": 3,
+        "title": "Rebuilding Through Adversity",
+        "insight": "Shortly after taking the permanent job, Sanfilippo faced severe NCAA probation penalties from the previous coaching regime, followed quickly by pandemic-shortened seasons and tough roster injuries. Instead of folding, he steadily rebuilt the team culture.",
+        "key_takeaway": "Takeaway: Systemic setbacks require patience and foundational rebuilding rather than overnight miracles."
+      },
+      {
+        "card_number": 4,
+        "title": "Historic Championship Turnaround",
+        "insight": "All the hard work paid off in 2023 when Sanfilippo led San Jose State to its first conference title and NCAA tournament appearance in over two decades, earning him Conference Co-Coach of the Year honors.",
+        "key_takeaway": "Mental Model: Persistence compounds quietly until it suddenly breaks through into massive visible success."
+      }
+    ],
+    "quiz": {
+      "question": "What subject did Brad Sanfilippo teach for seven years while early in his coaching career?",
+      "options": [
+        "High school history",
+        "Eighth-grade English",
+        "College mathematics"
+      ],
+      "correct_index": 1,
+      "explanation": "Before moving up to major college coaching positions, Sanfilippo taught eighth-grade English at Willow Glen Middle School in San Jose."
+    }
+  },
+  {
     "wikipedia_page_id": 57590852,
     "published_date": "2026-12-25",
     "article_title": "The Mule (2018 film)",
@@ -378,6 +704,46 @@
     }
   },
   {
+    "wikipedia_page_id": 56566486,
+    "published_date": "2026-12-25",
+    "article_title": "Giuseppe Galasso",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Giuseppe_Galasso",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Giuseppe_Galasso_deputato.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before saving Italy's coastlines with landmark environmental laws, Giuseppe Galasso was a poor Naples teenager working as a porter and kitchen boy just to keep his family fed.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "From Kitchen Boy to Academic Leader",
+        "insight": "Born to a glass craftsman in Naples, Galasso lost his mother at age twelve and hustled through odd jobs to support his family. Despite the extreme hardship, he studied relentlessly as a private student, eventually becoming a premier historian, university dean, and president of the Venice Biennale.",
+        "key_takeaway": "Mental Model: Grit and curiosity can turn severe adversity into an unstoppable intellectual drive."
+      },
+      {
+        "card_number": 2,
+        "title": "Saving Italy's Landscapes by Law",
+        "insight": "As a member of parliament in the 1980s, Galasso authored Italy's legendary 1985 landscape protection law, known as the Galasso Law. He locked in strict federal rules preventing developers from ruining coastlines, forests, and mountain regions across the country.",
+        "key_takeaway": "Takeaway: Lasting environmental protection requires bold, legally binding policy framework."
+      },
+      {
+        "card_number": 3,
+        "title": "Guarding the Truth of History",
+        "insight": "Galasso remained an energetic public commentator for top newspapers like Corriere della Sera until his final years. He routinely pushed back against political attempts to rewrite or oversimplify historic events like the Italian unification for modern agendas.",
+        "key_takeaway": "Takeaway: Never rewrite historical nuance just to fit trendy modern narratives."
+      }
+    ],
+    "quiz": {
+      "question": "What major legislative achievement is historian Giuseppe Galasso best remembered for in Italian politics?",
+      "options": [
+        "Creating national tax breaks for independent newspapers",
+        "Passing landmark legal protections for Italy's natural landscapes and coastlines",
+        "Standardizing university high school entrance exams across Naples"
+      ],
+      "correct_index": 1,
+      "explanation": "The 1985 Galasso Law (Law n. 431) established crucial legal restrictions to protect Italy's delicate environmental assets, including rivers, coasts, and mountains."
+    }
+  },
+  {
     "wikipedia_page_id": 53955196,
     "published_date": "2026-12-25",
     "article_title": "Stillwater Reservoir",
@@ -418,6 +784,166 @@
     }
   },
   {
+    "wikipedia_page_id": 53657341,
+    "published_date": "2026-12-25",
+    "article_title": "Videoart at Midnight",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Videoart_at_Midnight",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Videoart_at_Midnight.jpg/330px-Videoart_at_Midnight.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when you take over a massive Berlin cinema strictly at midnight to screen radical contemporary video art?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Midnight Cinema Takeover",
+        "insight": "Every month on a Friday at midnight, a grand cinema hall in Berlin transforms into a hub for cutting-edge video art. Founded by private initiative in 2008, this non-profit project gives contemporary moving-image creators a massive theatrical platform.",
+        "key_takeaway": "Takeaway: Unusual venues can completely shift how audiences experience modern art."
+      },
+      {
+        "card_number": 2,
+        "title": "One Artist, One Night",
+        "insight": "Each monthly screening focuses entirely on a single artist who is always present in person. This creates a rare, intimate dialogue between the creator, their new work, and Berlin's vibrant international art community.",
+        "key_takeaway": "Mental Model: Deep focus beats superficial variety when building genuine appreciation."
+      },
+      {
+        "card_number": 3,
+        "title": "Premieres and Live Acts",
+        "insight": "Screenings frequently feature world premieres of brand-new video pieces. To elevate the energy, events are often paired with live performances, concerts, lectures, and candid artist talks.",
+        "key_takeaway": "Takeaway: Combine distinct mediums to turn a passive viewing into an unforgettable event."
+      }
+    ],
+    "quiz": {
+      "question": "Where does Videoart at Midnight take place every month?",
+      "options": [
+        "The Kino Babylon in Berlin",
+        "The Hirshhorn Museum in Washington DC",
+        "An open-air park in Mitte"
+      ],
+      "correct_index": 0,
+      "explanation": "International artists are invited to showcase their work in the big cinema hall of the Kino Babylon in Berlin's Mitte neighborhood."
+    }
+  },
+  {
+    "wikipedia_page_id": 50967887,
+    "published_date": "2026-12-25",
+    "article_title": "Homeward Bound Battery and Dam",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Homeward_Bound_Battery_and_Dam",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Homeward_Bound_Battery_and_Dam%2C_battery_site_from_SE_%281994%29.jpg/330px-Homeward_Bound_Battery_and_Dam%2C_battery_site_from_SE_%281994%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine building a massive stone dam in the Australian outback only to realize the water shortage was so severe the stamping mill couldn't even run in its first year.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Built on Gold and Stone",
+        "insight": "Established in 1888 by Mr Schumacher in Queensland, the Homeward Bound site featured a state-of-the-art stamping mill and a remarkably crafted stone dam. Despite initial corporate failures, tenacious local miners kept returning to scratch out impressive gold yields from the rugged terrain.",
+        "key_takeaway": "Takeaway: Persistence often outlives corporate capital when pursuing high-value resources."
+      },
+      {
+        "card_number": 2,
+        "title": "Mastering the Art of Cyaniding",
+        "insight": "Water was a constant struggle on the Croydon Goldfield until the massive dam was built. Once a permanent water supply was secured, the site evolved to use advanced cyaniding techniques to extract hidden gold bullion from old tailings.",
+        "key_takeaway": "Mental Model: Innovation thrives when forced to squeeze extra value from discarded waste."
+      },
+      {
+        "card_number": 3,
+        "title": "A Relic of the Outpost",
+        "insight": "While the bustling camp eventually faded into history, leaving behind stone fireplaces and broken engine mounts, the magnificent 5-meter-high stone dam wall survived. Today, it stands as the largest and earliest mining dam recorded in North Queensland.",
+        "key_takeaway": "Takeaway: Robust engineering outlasts the very human settlements it was built to support."
+      }
+    ],
+    "quiz": {
+      "question": "What major resource challenge plagued the Croydon Goldfield during the operation of the Homeward Bound Battery?",
+      "options": [
+        "A severe lack of water",
+        "An excess of flooding",
+        "A total absence of gold ore"
+      ],
+      "correct_index": 0,
+      "explanation": "Water was a perennial problem throughout the Croydon Goldfield, leading to the construction of a large dam with a stone-pitched wall in 1888."
+    }
+  },
+  {
+    "wikipedia_page_id": 49747391,
+    "published_date": "2026-12-25",
+    "article_title": "Letter from Camp Borden",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Letter_from_Camp_Borden",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a5/Letter_from_Camp_Borden.png/330px-Letter_from_Camp_Borden.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Before he was a legendary TV cowboy, Lorne Greene was terrifying Canadian moviegoers as wartime cinema's ultimate Voice of Doom.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "A City of Recruits",
+        "insight": "During World War II, Camp Borden operated as a massive self-sustaining city housing over 14,000 personnel. It featured everything from barracks and movie theaters to department stores, serving as Canada's premier wartime training hub.",
+        "key_takeaway": "Takeaway: Massive logistical hubs require complete micro-cities to function efficiently under pressure."
+      },
+      {
+        "card_number": 2,
+        "title": "From Civilians to Soldiers",
+        "insight": "The documentary followed three ordinary men a technical grad, a garage mechanic, and a miner stepping into intense sixteen-week training regimens. They mastered rifle combat, map reading, and heavy armored vehicles before heading to the frontlines.",
+        "key_takeaway": "Mental Model: Rapid skill acquisition relies on immersive, high-stakes practical routines."
+      },
+      {
+        "card_number": 3,
+        "title": "The Voice of Canada",
+        "insight": "Famous stage actor Lorne Greene narrated the film with his legendary deep baritone voice. His sonorous delivery earned him nicknames like The Voice of Canada and, when reading grim stats, The Voice of Doom.",
+        "key_takeaway": "Takeaway: Delivery and tone can elevate standard communication into unforgettable cultural landmarks."
+      }
+    ],
+    "quiz": {
+      "question": "What was the iconic nickname given to narrator Lorne Greene due to his deep, sonorous recitation style?",
+      "options": [
+        "The Voice of Canada",
+        "The Sound of Freedom",
+        "The Golden Broadcast"
+      ],
+      "correct_index": 0,
+      "explanation": "Lorne Greene earned the nickname 'The Voice of Canada' for his resonant narration on CBC and wartime propaganda documentaries."
+    }
+  },
+  {
+    "wikipedia_page_id": 42534244,
+    "published_date": "2026-12-25",
+    "article_title": "Billy's Bucket List",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Billy's_Bucket_List",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/08/Adventure_Time_Billy%27s_Bucket_List_Title_Card.png/330px-Adventure_Time_Billy%27s_Bucket_List_Title_Card.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a cartoon hero inherits a dead giant's final wishes and accidentally discovers his biological dad is alive in a cosmic prison?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Honoring a Fallen Legend",
+        "insight": "After the legendary hero Billy passes away, Finn stumbles upon his secret bucket list hidden in a cavern. Teaming up with Billy's ex-girlfriend Canyon, Finn decides to complete every unfinished item as a heartfelt tribute to the fallen warrior.",
+        "key_takeaway": "Takeaway: Turning grief into action helps us find closure and honor those who came before us."
+      },
+      {
+        "card_number": 2,
+        "title": "Conquering Deep Ocean Fears",
+        "insight": "The final item on the list requires Finn to simply float on his back in the ocean, terrifying him because of his deep-seated phobia. When his hallucinated fear monster attacks, Finn instinctively destroys it with his sword, conquering his biggest fear once and for all.",
+        "key_takeaway": "Mental Model: Facing your deepest fears directly is often the only way to make them finally disappear."
+      },
+      {
+        "card_number": 3,
+        "title": "A Massive Plot Twist",
+        "insight": "Just as Billy's spirit appears to thank Finn in the sky, he drops a massive bombshell that completely alters the series narrative. He reveals that Finn's human father is actually still alive and trapped in a mysterious dimension called the Citadel.",
+        "key_takeaway": "Takeaway: Resolving one personal challenge often unlocks the door to an entirely new, unexpected journey."
+      }
+    ],
+    "quiz": {
+      "question": "What was the final hidden item on Billy's bucket list that terrified Finn?",
+      "options": [
+        "Defeat Rap Bear in a freestyle battle",
+        "Lie on my back in the ocean and just float",
+        "Ride a motorcycle across the desert with Canyon"
+      ],
+      "correct_index": 1,
+      "explanation": "Finn was deeply afraid of the ocean, making the final task of floating on his back a terrifying psychological hurdle he had to overcome."
+    }
+  },
+  {
     "wikipedia_page_id": 42413560,
     "published_date": "2026-12-25",
     "article_title": "Anthea Sylbert",
@@ -455,6 +981,46 @@
       ],
       "correct_index": 1,
       "explanation": "Sylbert broke with traditional Hollywood history by designing clothes not for beauty or chic, but to strictly amplify character."
+    }
+  },
+  {
+    "wikipedia_page_id": 41747191,
+    "published_date": "2026-12-25",
+    "article_title": "Tytthus",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Tytthus",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tytthus-parviceps-USDA.jpg/330px-Tytthus-parviceps-USDA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Meet Tytthus, a tiny bug whose identity crisis took over a century and multiple scientific detective stories to solve.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Tiny Bugs, Massive Pest Control",
+        "insight": "These carnivorous plant bugs specialize in hunting down and eating the eggs of destructive planthoppers. Because of this appetite, they have been successfully deployed across the globe to protect vital agricultural crops like sugarcane.",
+        "key_takeaway": "Takeaway: Nature often provides the most effective solutions to agricultural problems."
+      },
+      {
+        "card_number": 2,
+        "title": "A Century-Old Naming Blunder",
+        "insight": "In 1860, a scientist named a newly discovered bug using a name that was already taken decades earlier. This hidden error went unnoticed for over a hundred years until researchers finally untangled the taxonomic mess in 1988.",
+        "key_takeaway": "Mental Model: Even established scientific records can harbor errors that take generations to correct."
+      },
+      {
+        "card_number": 3,
+        "title": "Constantly Shifting Family Trees",
+        "insight": "Scientists have argued for decades over where Tytthus belongs on the insect family tree, bouncing it between different tribes and even sinking it into synonymy. Modern DNA and physical analysis eventually helped researchers settle the debate and place them in the Semiini tribe.",
+        "key_takeaway": "Takeaway: Classification in biology is an ongoing puzzle driven by new technology."
+      }
+    ],
+    "quiz": {
+      "question": "What is the primary diet of insects in the genus Tytthus?",
+      "options": [
+        "Sugarcane leaves",
+        "Eggs of planthoppers",
+        "Nectar from tropical flowers"
+      ],
+      "correct_index": 1,
+      "explanation": "Tytthus bugs are carnivorous and feed mainly on the eggs of various planthoppers, making them valuable for biological pest control."
     }
   },
   {
@@ -538,6 +1104,86 @@
     }
   },
   {
+    "wikipedia_page_id": 38171515,
+    "published_date": "2026-12-25",
+    "article_title": "Native (album)",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Native_(album)",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/9/96/OneRepublic_-_Native.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that every member of the band OneRepublic is secretly represented by a completely different wild animal on their album artwork?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Spirit Animals In Pop",
+        "insight": "When creating their third studio album Native, the band realized how uniquely different their personalities were. To capture this dynamic, they assigned each member a specific animal counterpart for the album design. Lead singer Ryan Tedder became a fox, while the rest of the band filled out roles like a mountain lion, an owl, a gazelle, and a bison.",
+        "key_takeaway": "Takeaway: Celebrating individual differences makes a creative team much stronger."
+      },
+      {
+        "card_number": 2,
+        "title": "The Hit That Almost Wasn't",
+        "insight": "OneRepublic's massive global smash Counting Stars was not even the original lead single. The band took their time crafting the record, refusing to rush the process because they wanted it to be their best work ever. That patience paid off when the track became their highest-charting hit since Apologize.",
+        "key_takeaway": "Mental Model: Quality over speed always wins in the long run."
+      },
+      {
+        "card_number": 3,
+        "title": "A Monumental World Tour",
+        "insight": "To support the album, OneRepublic embarked on a massive global journey spanning over 185 shows across multiple continents. From North America and Europe to Asia and Australia, the band pushed their limits on the road. This extensive touring turned Native into a defining commercial era for the group.",
+        "key_takeaway": "Takeaway: Direct audience connection scales your impact globally."
+      }
+    ],
+    "quiz": {
+      "question": "Which animal represents lead singer Ryan Tedder on the Native album artwork?",
+      "options": [
+        "Mountain lion",
+        "Fox",
+        "Bison"
+      ],
+      "correct_index": 1,
+      "explanation": "Ryan Tedder was creatively represented by a fox in the animal-themed artwork for the album Native."
+    }
+  },
+  {
+    "wikipedia_page_id": 37300364,
+    "published_date": "2026-12-25",
+    "article_title": "Marvel vs. Capcom Origins",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom_Origins",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/f/f3/Marvel_vs._Capcom_Origins_Promo_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a beloved fighting game compilation completely vanished from digital storefronts in 2014 simply because a licensing deal expired?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Pure Arcade Preservation",
+        "insight": "Released in 2012 by Iron Galaxy Studios, Marvel vs. Capcom Origins brought together two classic arcade fighters without altering their original code. Developers used authentic arcade ROMs to ensure the gameplay, character quirks, and competitive balance remained entirely untouched.",
+        "key_takeaway": "Takeaway: True preservation means respecting the original flaws and quirks of classic art rather than modernizing them out of existence."
+      },
+      {
+        "card_number": 2,
+        "title": "Lag-Free Retro Battles",
+        "insight": "Playing retro games online is usually ruined by frustrating input lag, but Origins solved this using GGPO netcode. This advanced networking technology minimized delays and added modern features like eight-player lobbies, spectator modes, and replay saving.",
+        "key_takeaway": "Mental Model: Technical infrastructure matters just as much as the content itself when bridging the gap between old and new platforms."
+      },
+      {
+        "card_number": 3,
+        "title": "The Disappearing Digital Act",
+        "insight": "Despite being praised for its features and HD visual filters, the game had a short lifespan in the digital age. When Capcom's licensing contract with Marvel Comics expired in late 2014, the game was permanently delisted from digital stores.",
+        "key_takeaway": "Takeaway: Digital media is uniquely fragile, and games tied to corporate licensing agreements can vanish overnight."
+      }
+    ],
+    "quiz": {
+      "question": "What advanced networking technology did Marvel vs. Capcom Origins use to minimize online input lag?",
+      "options": [
+        "GGPO",
+        "NetPlay Pro",
+        "CapcomSync"
+      ],
+      "correct_index": 0,
+      "explanation": "Origins utilized GGPO, a specialized networking library designed to reduce input lag and deliver smooth online matches for fighting games."
+    }
+  },
+  {
     "wikipedia_page_id": 33007174,
     "published_date": "2026-12-25",
     "article_title": "Elizabeth Debicki",
@@ -575,6 +1221,86 @@
       ],
       "correct_index": 1,
       "explanation": "Elizabeth was born to ballet-dancing parents and trained as a dancer until her height led her to pursue theater instead."
+    }
+  },
+  {
+    "wikipedia_page_id": 31824706,
+    "published_date": "2026-12-25",
+    "article_title": "Non-Prophet Week",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Non-Prophet_Week",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/3/3c/Non-Prophet_Week.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Who says you need a holy book to do good? Meet the irreligious student groups who created Non-Prophet Week to prove that secular humanists know how to throw a massive charity drive.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Charity Without Dogma",
+        "insight": "Launched in 2011 across the UK and Ireland, Non-Prophet Week was designed by humanist and atheist student groups to focus purely on good deeds. Instead of preaching, participants rolled up their sleeves to volunteer, donate blood, and raise funds for major causes like Amnesty International and WaterAid.",
+        "key_takeaway": "Takeaway: Shared values of kindness and community action matter far more than theological labels."
+      },
+      {
+        "card_number": 2,
+        "title": "From Idea To Impact",
+        "insight": "What started as a spontaneous student initiative quickly exploded into a cross-city movement, raising thousands of pounds in just a few days. Even while backpacking in East Africa, the original coordinator kept the momentum going, proving that passion transcends geographical borders.",
+        "key_takeaway": "Mental Model: Momentum beats perfection; launching small can rapidly compound into a massive movement."
+      },
+      {
+        "card_number": 3,
+        "title": "Praising The Secular Service",
+        "insight": "The movement gained so much cultural traction that it was formally recognized in the UK House of Lords as a prime example of public service by non-religious citizens. It shattered the misconception that charity is exclusively tied to religious institutions.",
+        "key_takeaway": "Takeaway: Actions speak louder than beliefs when building a respected public reputation."
+      }
+    ],
+    "quiz": {
+      "question": "What is the primary focus of Non-Prophet Week?",
+      "options": [
+        "Debating religious texts on university campuses",
+        "Raising money and volunteering for various charitable causes",
+        "Building new secular community centers across Ireland"
+      ],
+      "correct_index": 1,
+      "explanation": "Non-Prophet Week is an annual charity event where irreligious student societies in the UK and Ireland raise funds and volunteer for organizations like Amnesty International and Children in Need."
+    }
+  },
+  {
+    "wikipedia_page_id": 30859354,
+    "published_date": "2026-12-25",
+    "article_title": "Yigo, Guam",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Yigo%2C_Guam",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cliff_%2817932862992%29.jpg/330px-Cliff_%2817932862992%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the northernmost village of Guam was once a fiercely contested battlefield and a concentration camp before transforming into a massive U.S. Air Force hub?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Mysterious Origins and Ancient Roots",
+        "insight": "The name Yigo might come from the Spanish word for yoke, or it could honor a lost historical figure named Asyigo. Long before Europeans arrived, the area bustled with thriving indigenous Chamoru villages nestled around Mount Santa Rosa.",
+        "key_takeaway": "Takeaway: Names often hold centuries of lost cultural secrets."
+      },
+      {
+        "card_number": 2,
+        "title": "From Cocoa to Conflict",
+        "insight": "Wealthy landowners eventually turned Yigo into an agricultural paradise famous for cocoa beans, coffee, and cattle. However, its strategic freshwater springs also made it the site of brutal historical clashes during the Spanish-Chamoru Wars.",
+        "key_takeaway": "Mental Model: Geography dictates destiny, as vital resources always attract conflict."
+      },
+      {
+        "card_number": 3,
+        "title": "World War II and Rebirth",
+        "insight": "During World War II, Yigo endured Japanese occupation, a concentration camp, and the final fierce battles of the 1944 Battle of Guam. After the war, the village exploded in population as Andersen Air Force Base transformed the local economy.",
+        "key_takeaway": "Takeaway: Resilience enables communities to rebuild stronger from total destruction."
+      }
+    ],
+    "quiz": {
+      "question": "What major military installation is currently located in Yigo, Guam?",
+      "options": [
+        "Andersen Air Force Base",
+        "Naval Base Guam",
+        "Fort Lee Military Post"
+      ],
+      "correct_index": 0,
+      "explanation": "Yigo is famously home to Andersen Air Force Base, which heavily shaped the modern economy and population of the village."
     }
   },
   {
@@ -664,6 +1390,206 @@
     }
   },
   {
+    "wikipedia_page_id": 28890185,
+    "published_date": "2026-12-25",
+    "article_title": "Pilgrim Hospital",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Pilgrim_Hospital",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pilgrim_Hospital%2C_Boston_-_geograph.org.uk_-_786005.jpg/330px-Pilgrim_Hospital%2C_Boston_-_geograph.org.uk_-_786005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Pilgrim Hospital illuminates how hospital in lincolnshire, england reshaped our understanding of society & economics.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Origins of Pilgrim Hospital",
+        "insight": "Pilgrim Hospital is a hospital in the east of Lincolnshire on the A16, north of the town of Boston near the mini-roundabout with the A52. It is situated virtually on the Greenwich Meridian and adjacent to Boston High School. The fenland area of Lincolnshire is...",
+        "key_takeaway": "Takeaway: Hospital in Lincolnshire, England reveals underlying foundational patterns in Society & Economics."
+      },
+      {
+        "card_number": 2,
+        "title": "Core Dynamics & Developments",
+        "insight": "covered by this hospital, being the county's second largest hospital after Lincoln County Hospital. It is managed by United Lincolnshire Hospitals NHS Trust. History Early history The hospital has its origins in temporary premises which opened as the Boston Cottage Hospital in 1872. A purpose-built facility designed by William Henry...",
+        "key_takeaway": "Mental Model: First-principles examination clarifies how complex historical and scientific systems evolve."
+      },
+      {
+        "card_number": 3,
+        "title": "Lasting Impact & Legacy",
+        "insight": "Wheeler was built in Bath Gardens between 1874 and 1875. Additions included an outpatients' department completed in 1926, a nurses' home in 1934 and a maternity wing in 1936. The facility joined the National Health Service in 1948. The first hospital in Boston, Boston Cottage...",
+        "key_takeaway": "Takeaway: Historical precedents directly inform contemporary decisions and cultural developments."
+      }
+    ],
+    "quiz": {
+      "question": "What primary subject is central to Pilgrim Hospital?",
+      "options": [
+        "Hospital in Lincolnshire, England",
+        "Unrelated peripheral documentation",
+        "Modern speculative fiction only"
+      ],
+      "correct_index": 0,
+      "explanation": "Pilgrim Hospital is primarily known as: Hospital in Lincolnshire, England."
+    }
+  },
+  {
+    "wikipedia_page_id": 27105845,
+    "published_date": "2026-12-25",
+    "article_title": "Hande'ye Neler Oluyor?",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Hande'ye_Neler_Oluyor%3F",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/b/b8/Handeye_Neler_Oluyor_album.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "After diving deep into electronic music, Turkish pop icon Hande Yener shocked fans by having a single songwriter pen an entire award-winning album in just four months.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "A Bold Return To Pop",
+        "insight": "After releasing three electronic albums and dealing with label disputes, Hande Yener officially returned to her pop roots in 2010. She collaborated entirely with songwriter Sinan Akçıl, stepping away from writing her own lyrics to embrace a fresh male perspective.",
+        "key_takeaway": "Mental Model: Step outside your creative echo chamber by letting a completely different mind drive your next big project."
+      },
+      {
+        "card_number": 2,
+        "title": "Cinematic Double Music Videos",
+        "insight": "Instead of playing by the traditional rules, Yener released her very first music video as a seamless mashup of two different tracks, Sopa and Yasak Aşk. This innovative promotion kicked off a massive campaign that eventually pushed the album to sell 80,000 copies.",
+        "key_takeaway": "Takeaway: Break standard formats and combine distinct ideas to instantly capture audience curiosity."
+      },
+      {
+        "card_number": 3,
+        "title": "Mixed Reviews Big Rewards",
+        "insight": "Music critics were heavily divided on the album, with some praising its fresh blend of club beats and ballads while others called it a safe repetition. Despite the critical debate, the public fell in love, earning the record a Best Album of the Year award.",
+        "key_takeaway": "Mental Model: Polarizing opinions often mean you are making something bold enough to stand out."
+      }
+    ],
+    "quiz": {
+      "question": "Who wrote and composed all the songs on Hande Yener's album Hande'ye Neler Oluyor?",
+      "options": [
+        "Hande Yener",
+        "Sinan Akçıl",
+        "Kemal Doğulu"
+      ],
+      "correct_index": 1,
+      "explanation": "Sinan Akçıl wrote and composed every single song on the album over the course of four months."
+    }
+  },
+  {
+    "wikipedia_page_id": 26614973,
+    "published_date": "2026-12-25",
+    "article_title": "Motorola Backflip",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Motorola_Backflip",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Motorola_Backflip_open.jpg/330px-Motorola_Backflip_open.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Would you buy a smartphone with its physical keyboard exposed on the outside of the case?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "The Wild Reverse Flip",
+        "insight": "Released in 2010, the Motorola Backflip featured a design where its full QWERTY keyboard lived on the back of the phone. When closed, the keys were completely exposed on the exterior, and opening the device forced the screen to flip completely around.",
+        "key_takeaway": "Takeaway: Form factors in early smartphone history prioritized radical experimentation over ergonomic safety."
+      },
+      {
+        "card_number": 2,
+        "title": "A Touchpad On The Back",
+        "insight": "Aside from the strange keyboard flip, the Backflip included a unique Backtrack navigation pad located directly behind the screen. While innovative, users quickly found that larger hands triggered the rear touchpad entirely by accident.",
+        "key_takeaway": "Mental Model: Always test novel interface locations for real-world accidental inputs."
+      },
+      {
+        "card_number": 3,
+        "title": "Forced Social Integration",
+        "insight": "The phone ran on early Android and forced users into Motorola's Motoblur software, which glued social media feeds straight onto the home screen. To make matters worse, carriers restricted users from installing unapproved apps without jumping through hoops.",
+        "key_takeaway": "Takeaway: Locked ecosystems always drive passionate communities to find creative workarounds."
+      }
+    ],
+    "quiz": {
+      "question": "What was unique about the Motorola Backflip's keyboard design?",
+      "options": [
+        "It projected a virtual laser keyboard onto flat surfaces",
+        "It wrapped around the back of the phone when closed",
+        "It slid out vertically like a traditional calculator"
+      ],
+      "correct_index": 1,
+      "explanation": "When closed, the Backflip had its physical QWERTY keypad exposed directly on the exterior reverse side of the device."
+    }
+  },
+  {
+    "wikipedia_page_id": 26077539,
+    "published_date": "2026-12-25",
+    "article_title": "Marcegaglia",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Marcegaglia",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gazoldo_tetti.tif/lossless-page1-330px-Gazoldo_tetti.tif.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Marcegaglia illuminates how italian corporation reshaped our understanding of biography.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Origins of Marcegaglia",
+        "insight": "Marcegaglia (Italian pronunciation: [martʃeˈɡaʎʎa]) is an Italian corporation founded in 1959 by Steno Marcegaglia, operating in the European and worldwide steel market. History Origins and Growth, in Italy and in the World The story of the Marcegaglia Group began in 1959 in Italy, when Steno...",
+        "key_takeaway": "Takeaway: Italian corporation reveals underlying foundational patterns in Biography."
+      },
+      {
+        "card_number": 2,
+        "title": "Core Dynamics & Developments",
+        "insight": "Marcegaglia, not quite thirty, together with a partner, through Marcegaglia-Caraffini of Gazoldo degli Ippoliti (Mantua), took over an artisan company producing irrigation pipes and metal guides for rolling shutters. Four years later, in Contino di Volta Mantovana, a company named IPAS was established to manufacture round and flat drawn products...",
+        "key_takeaway": "Mental Model: First-principles examination clarifies how complex historical and scientific systems evolve."
+      },
+      {
+        "card_number": 3,
+        "title": "Lasting Impact & Legacy",
+        "insight": "with some ten employees. Meanwhile, in the Gazoldo degli Ippoliti factory, where around 30 employees were already working on the production of open profiles, the first tubes from cold-rolled strip were beginning to be manufactured. From 1963 onwards the production activities of these small companies...",
+        "key_takeaway": "Takeaway: Historical precedents directly inform contemporary decisions and cultural developments."
+      }
+    ],
+    "quiz": {
+      "question": "What primary subject is central to Marcegaglia?",
+      "options": [
+        "Italian corporation",
+        "Unrelated peripheral documentation",
+        "Modern speculative fiction only"
+      ],
+      "correct_index": 0,
+      "explanation": "Marcegaglia is primarily known as: Italian corporation."
+    }
+  },
+  {
+    "wikipedia_page_id": 24715479,
+    "published_date": "2026-12-25",
+    "article_title": "Fifield Bavant",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Fifield_Bavant",
+    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/St_Martin%27s_Church%2C_Fifield_Bavant%2C_UK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that a tiny English village with a population of just 20 people was once carefully measured by the size of land needed to feed a household?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Named After Ancient Land",
+        "insight": "The name Fifield Bavant originally started out in the Domesday Book as Fifehide. This likely referred to five hides, which was an old Anglo-Saxon unit of land meant to support a single household and assess taxes. Over the centuries, new lords like the Scudamores and Bavant families added their own names to the village title.",
+        "key_takeaway": "Takeaway: Historical place names are often hidden archives of ancient tax and property systems."
+      },
+      {
+        "card_number": 2,
+        "title": "A Tiny Thriving Population",
+        "insight": "Back in the eleventh century, the Domesday survey counted slaves, villagers, a working forge, and meadowlands generating specific economic values. Today, this quiet settlement in Wiltshire has shrunk to a minuscule population of around twenty residents, keeping a remarkably low profile.",
+        "key_takeaway": "Takeaway: Rural communities can experience massive population contractions over centuries while retaining deep historical roots."
+      },
+      {
+        "card_number": 3,
+        "title": "Lost Parish Status",
+        "insight": "Fifield Bavant operated as an independent civil parish for eight whole centuries. However, bureaucratic changes in the late nineteenth century dissolved its separate status, annexing its remaining lands into the neighboring parish of Ebbesbourne Wake.",
+        "key_takeaway": "Takeaway: Administrative boundaries are constantly shifting, even for ancient territories that feel permanent."
+      }
+    ],
+    "quiz": {
+      "question": "What does the historical name 'Fifehide' likely refer to?",
+      "options": [
+        "Five hides of land meant to support a household",
+        "Five families who founded the settlement",
+        "A medieval tax paid in animal hides"
+      ],
+      "correct_index": 0,
+      "explanation": "A hide was an Anglo-Saxon unit of land typically ranging from 40 to 160 acres, representing the area needed to support a household."
+    }
+  },
+  {
     "wikipedia_page_id": 21260255,
     "published_date": "2026-12-25",
     "article_title": "Scott Eastwood",
@@ -741,6 +1667,86 @@
       ],
       "correct_index": 1,
       "explanation": "Christopher Robin named his toy bear Winnie after a real Canadian black bear named Winnie that he frequently visited at the London Zoo."
+    }
+  },
+  {
+    "wikipedia_page_id": 19169720,
+    "published_date": "2026-12-25",
+    "article_title": "Pratápolis",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Prat%C3%A1polis",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/MinasGerais_Municip_Pratapolis.svg/330px-MinasGerais_Municip_Pratapolis.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Psychology & Philosophy",
+    "read_time_minutes": 1,
+    "hook": "Pratápolis illuminates how municipality in minas gerais, brazil reshaped our understanding of psychology & philosophy.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Origins of Pratápolis",
+        "insight": "Pratápolis is a Brazilian municipality located in the southwest of the state of Minas Gerais. Its population as of 2020 was 8,566 people living in a total area of 214 km2 (83 sq mi). The city belongs to the meso-region of Sul e Sudoeste de...",
+        "key_takeaway": "Takeaway: Municipality in Minas Gerais, Brazil reveals underlying foundational patterns in Psychology & Philosophy."
+      },
+      {
+        "card_number": 2,
+        "title": "Core Dynamics & Developments",
+        "insight": "Minas and to the micro-region of Passos. It became a municipality in 1943. Geography The city center of Pratápolis is located at an elevation of 735 meters in the southwest of the state, a short distance west of regional center, Passos. For the most part the terrain is hilly with...",
+        "key_takeaway": "Mental Model: First-principles examination clarifies how complex historical and scientific systems evolve."
+      },
+      {
+        "card_number": 3,
+        "title": "Lasting Impact & Legacy",
+        "insight": "the maximum elevation reaching 1,012 meters. Neighboring municipalities are: Cássia (N, Itaú de Minas and Fortaleza de Minas (E), São Sebastião do Paraíso (S and SW), and Capetinga (W). Temperatures Average annual: 21.3 °C Average annual maximum: 26 °C Average annual minimum: 15 °C Distances...",
+        "key_takeaway": "Takeaway: Historical precedents directly inform contemporary decisions and cultural developments."
+      }
+    ],
+    "quiz": {
+      "question": "What primary subject is central to Pratápolis?",
+      "options": [
+        "Municipality in Minas Gerais, Brazil",
+        "Unrelated peripheral documentation",
+        "Modern speculative fiction only"
+      ],
+      "correct_index": 0,
+      "explanation": "Pratápolis is primarily known as: Municipality in Minas Gerais, Brazil."
+    }
+  },
+  {
+    "wikipedia_page_id": 18221719,
+    "published_date": "2026-12-25",
+    "article_title": "Miroslav Macháček",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Miroslav_Mach%C3%A1%C4%8Dek",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/63/Miroslav_Mach%C3%A1%C4%8Dek.jpg/330px-Miroslav_Mach%C3%A1%C4%8Dek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "What happens when a brilliant theater director uses Shakespeare to mock an entire communist regime right under their noses?",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "From Hammerman to Stage Star",
+        "insight": "Miroslav Macháček grew up hanging around his father's theater job in Nymburk, but his early life took wild detours including high school expulsion and working as a factory hammerman. After surviving extreme poverty where he slept inside the Rudolfinum college building, he finally launched a legendary acting and directing career.",
+        "key_takeaway": "Takeaway: Passion can survive any detour, no matter how industrial or exhausting the starting point."
+      },
+      {
+        "card_number": 2,
+        "title": "Subverting the State Through Art",
+        "insight": "Macháček constantly poked the bear by staging classic plays like Shakespeare's Henry V in ways that audiences instantly read as hilarious mockeries of the communist authorities. His artistic defiance cost him dearly, leading to television bans, movie blacklists, and relentless secret police harassment.",
+        "key_takeaway": "Mental Model: Trojan Horse Art, where hidden subversive messages bypass heavy-handed censorship."
+      },
+      {
+        "card_number": 3,
+        "title": "Punished with Forced Psychiatry",
+        "insight": "After delivering a sharply critical speech at the National Theater in 1975, the government forced Macháček into a psychiatric asylum for 117 days as political punishment. Instead of breaking him, he survived the ordeal and returned to direct some of the most celebrated theatrical masterpieces in post-war Czechoslovakia.",
+        "key_takeaway": "Takeaway: True resilience means bouncing back from institutional suppression even stronger than before."
+      }
+    ],
+    "quiz": {
+      "question": "What extreme political punishment did Miroslav Macháček face after criticizing the government in 1975?",
+      "options": [
+        "He was exiled permanently from Czechoslovakia.",
+        "He was forced into a psychiatric asylum for 117 days.",
+        "He was sentenced to ten years of hard labor in a factory."
+      ],
+      "correct_index": 1,
+      "explanation": "Following a critical speech at the National Theater, authorities forced Macháček into the Bohnice psychiatric asylum where he spent nearly four months."
     }
   },
   {
@@ -824,1239 +1830,209 @@
     }
   },
   {
-    "wikipedia_page_id": 7887130,
+    "wikipedia_page_id": 15477132,
     "published_date": "2026-12-25",
-    "article_title": "NORAD Tracks Santa",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/NORAD_Tracks_Santa",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/NORAD_Tracks_Santa_Logo.png/330px-NORAD_Tracks_Santa_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know the top-secret military command built to intercept nuclear missiles spends every Christmas tracking a guy in a flying sleigh because of a PR accident?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Cold War PR Miracle",
-        "insight": "In December 1955, military radar operators at the air defense command received a call from a child asking for Santa Claus. Seeing a fun public relations opportunity, the director had his staff pretend to track Santa's flight path. What started as a whimsical whim spiraled into a world-famous annual tradition.",
-        "key_takeaway": "Mental Model: Serendipity occurs when you turn an accidental disruption into a delightful story."
-      },
-      {
-        "card_number": 2,
-        "title": "Mythology Meets Modern Radar",
-        "insight": "Over the decades, the story of how the program began became exaggerated into a myth involving misprinted department store ads. Regardless of the exact origin, the military fully embraced the storytelling, creating elaborate updates about intercepting Santa over Canada. They even claimed fighter jets escorted his sleigh after an emergency landing on Hudson Bay.",
-        "key_takeaway": "Takeaway: Playful storytelling can transform rigid institutions into beloved global icons."
-      },
-      {
-        "card_number": 3,
-        "title": "Scaling Up with Tech",
-        "insight": "Today, over a thousand volunteers answer more than 70,000 phone calls and thousands of emails from kids across 200 countries on Christmas Eve. The operation relies on web analytics and cloud servers to host millions of tracking visits every year. Even during government shutdowns and pandemics, the military keeps the tracker running smoothly.",
-        "key_takeaway": "Takeaway: Robust operational scaling allows simple traditions to grow into global cultural events."
-      }
-    ],
-    "quiz": {
-      "question": "How did the military Santa tracking tradition officially get started back in 1955?",
-      "options": [
-        "A unexpected call from a child inspired a playful military press release",
-        "The President issued a mandatory Christmas Eve defense directive",
-        "Santa called the Pentagon directly to request a fighter jet escort"
-      ],
-      "correct_index": 0,
-      "explanation": "In December 1955, a child called the air defense center asking for Santa, prompting officers to turn the moment into a playful press release about tracking his flight path."
-    }
-  },
-  {
-    "wikipedia_page_id": 7826589,
-    "published_date": "2026-12-25",
-    "article_title": "Jihadism",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Jihadism",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shahada_green.svg/330px-Shahada_green.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know that modern jihadism has been heavily repackaged through pop culture, social media, and rap videos to attract recruits in a phenomenon dubbed jihad cool?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Defining Modern Jihadism",
-        "insight": "Jihadism is a modern ideological movement focused on using armed conflict and militant tactics to establish states based on Islamic principles. While traditional Islamic concepts of jihad often emphasize inner spiritual struggle, jihadism specifically highlights armed political struggle against established international orders.",
-        "key_takeaway": "Takeaway: Jihadism represents a specific, highly militarized political ideology distinct from the broader traditional spiritual concepts of jihad."
-      },
-      {
-        "card_number": 2,
-        "title": "Roots and Evolution",
-        "insight": "The ideology evolved from 20th-century revivalist movements, drawing heavily on thinkers like Sayyid Qutb and events like the Soviet-Afghan War. Over the decades, its presence in global civil wars surged dramatically, transforming it into a major force in international security discussions.",
-        "key_takeaway": "Mental Model: Historical catalysts and changing geopolitical landscapes can radically accelerate fringe political ideologies."
-      },
-      {
-        "card_number": 3,
-        "title": "Jihad Cool Phenomenon",
-        "insight": "Recruiters have increasingly utilized consumer culture, social media, and rap videos to make extremist networks look trendy and appealing to vulnerable youth in developed nations. This digital rebranding strategy attempts to make extremist participation look more like modern media culture than traditional religious devotion.",
-        "key_takeaway": "Takeaway: Modern recruitment relies heavily on digital subcultures and aesthetic appeal rather than purely ideological arguments."
-      }
-    ],
-    "quiz": {
-      "question": "What does the term jihad cool refer to in the context of modern militant recruitment?",
-      "options": [
-        "The academic study of Islamic history in Western universities",
-        "The rebranding of militant movements through social media, rap videos, and consumer culture to attract youth",
-        "A peaceful interfaith dialogue program sponsored by global leaders"
-      ],
-      "correct_index": 1,
-      "explanation": "Jihad cool describes how modern extremist networks use pop culture, social media, and media aesthetics to make militant lifestyles appealing to younger recruits in developed nations."
-    }
-  },
-  {
-    "wikipedia_page_id": 5714176,
-    "published_date": "2026-12-25",
-    "article_title": "Scott Fisher (basketball)",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Scott_Fisher_(basketball)",
-    "thumbnail_url": null,
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Imagine moving across the Pacific and accidentally becoming a basketball legend who marries Clint Eastwood's ex-wife.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "From California to Australian Legend",
-        "insight": "Born in San Jose and starring at UC Santa Barbara, Scott Fisher took his talents down under in 1987. He completely dominated the National Basketball League, winning multiple MVPs and championships with two different powerhouse franchises.",
-        "key_takeaway": "Takeaway: Sometimes a change of scenery unlocks your ultimate potential and lets you build a legendary legacy."
-      },
-      {
-        "card_number": 2,
-        "title": "An Olympic Boomer",
-        "insight": "Fisher embraced his adopted home so thoroughly that he ended up representing the Australian national basketball team. He suited up for the green and gold at the 1996 Atlanta Olympics, helping secure a brilliant fourth-place finish.",
-        "key_takeaway": "Mental Model: Total cultural integration creates extraordinary new opportunities in unexpected places."
-      },
-      {
-        "card_number": 3,
-        "title": "A Surprising Hollywood Twist",
-        "insight": "Beyond his massive success on the hardwood and the sidelines as a coach, Fisher's personal life made waves. In 2016, he tied the knot with Dina Eastwood, the former wife of Hollywood icon Clint Eastwood.",
-        "key_takeaway": "Takeaway: Life writes the wildest scripts, proving that a sports career can lead to totally unpredictable circles."
-      }
-    ],
-    "quiz": {
-      "question": "Which Australian NBL team did Scott Fisher win multiple championships with after leaving the North Melbourne Giants?",
-      "options": [
-        "Sydney Kings",
-        "Perth Wildcats",
-        "Melbourne Tigers"
-      ],
-      "correct_index": 1,
-      "explanation": "Scott Fisher joined the Perth Wildcats in 1993 and went on to win two NBL championships with them in 1995 and 2000."
-    }
-  },
-  {
-    "wikipedia_page_id": 5533243,
-    "published_date": "2026-12-25",
-    "article_title": "The Bridges of Madison County (film)",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_(film)",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/5/5a/The_Bridges_Of_Madison_County.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Who would have guessed that the ultimate romantic tearjerker of the 1990s would be directed by and star legendary western tough guy Clint Eastwood?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "An Unlikely Match on Set",
-        "insight": "Clint Eastwood directed and starred alongside Meryl Streep in this 1995 adaptation of the bestselling novel. Steven Spielberg initially considered directing the project himself before passing the reigns to Eastwood, who wanted complete creative control.",
-        "key_takeaway": "Takeaway: Stepping out of familiar genres often leads to unexpected career masterpieces."
-      },
-      {
-        "card_number": 2,
-        "title": "A Four-Day Romance",
-        "insight": "The story follows an Italian war bride living a quiet, routine life on an Iowa farm who meets a National Geographic photographer. While her family is away for four days, they embark on an intense, life-altering love affair.",
-        "key_takeaway": "Mental Model: Temporary moments can carry enough emotional weight to sustain a lifetime of memories."
-      },
-      {
-        "card_number": 3,
-        "title": "Saving the PG-13 Rating",
-        "insight": "The movie nearly received an R rating entirely because of one sarcastic line of dialogue about linoleum. Eastwood successfully appealed the MPAA rating board, ensuring a wider audience could experience the emotional drama.",
-        "key_takeaway": "Takeaway: Small details can create massive hurdles, but thoughtful persistence can overturn them."
-      }
-    ],
-    "quiz": {
-      "question": "Which acclaimed actor did Clint Eastwood adamantly advocate for to play the lead role of Francesca Johnson?",
-      "options": [
-        "Catherine Deneuve",
-        "Meryl Streep",
-        "Isabella Rossellini"
-      ],
-      "correct_index": 1,
-      "explanation": "Despite initial hesitations from others, Clint Eastwood championed Meryl Streep for the role from the very beginning, earning her an Academy Award nomination."
-    }
-  },
-  {
-    "wikipedia_page_id": 3334982,
-    "published_date": "2026-12-25",
-    "article_title": "Rawhide (TV series)",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Rawhide_(TV_series)",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e4/Rawhide-show.jpg/330px-Rawhide-show.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Before he became a legendary spaghetti western director and icon, Clint Eastwood cut his teeth driving cattle across perilous television plains as the impetuous Rowdy Yates.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Roots in Real History",
-        "insight": "The gritty hit western Rawhide was not just pure Hollywood fiction. Producer Charles Marquis Warren based the show heavily on actual historical journals from 1866 trail bosses, giving audiences a remarkably authentic glimpse into grueling cattle drives.",
-        "key_takeaway": "Takeaway: Grounding fiction in real historical documents adds timeless authenticity."
-      },
-      {
-        "card_number": 2,
-        "title": "The Accidental Superstardom",
-        "insight": "While modern DVD covers prominently feature Clint Eastwood front and center, he was originally just the fiery co-star to Eric Fleming's trail boss, Gil Favor. Eastwood spent seven seasons building his craft before eventually taking over the lead role.",
-        "key_takeaway": "Mental Model: Earn your stripes in supporting roles before stepping into the spotlight."
-      },
-      {
-        "card_number": 3,
-        "title": "Tackling Tough Realities",
-        "insight": "Unlike many sanitized westerns of its era, Rawhide fearlessly dove into heavy subjects like drug addiction, systemic racism, and the messy fallout of the Civil War. These gripping narrative risks helped the show maintain high tension across 217 episodes.",
-        "key_takeaway": "Takeaway: High stakes require exploring genuine, uncomfortable human conflicts."
-      },
-      {
-        "card_number": 4,
-        "title": "An Unforgettable Theme Song",
-        "insight": "Sung by Frankie Laine with an orchestra conducted by a young John Williams, the iconic Rawhide theme song transcended the show itself. It became a global pop culture staple, later showing up in cult classic films like The Blues Brothers and Shrek 2.",
-        "key_takeaway": "Takeaway: Great audio branding outlives the original media platform by decades."
-      }
-    ],
-    "quiz": {
-      "question": "Which future legendary film icon starred alongside Eric Fleming as the ramrod Rowdy Yates in Rawhide?",
-      "options": [
-        "John Wayne",
-        "Clint Eastwood",
-        "Robert Culp"
-      ],
-      "correct_index": 1,
-      "explanation": "Clint Eastwood played the young and impetuous Rowdy Yates for seven seasons before taking over as trail boss in the final season."
-    }
-  },
-  {
-    "wikipedia_page_id": 2780872,
-    "published_date": "2026-12-25",
-    "article_title": "Kyle Eastwood",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Kyle_Eastwood",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Kyle_Eastwood_%28cropped%29.jpg/330px-Kyle_Eastwood_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Growing up with a legendary movie star for a dad meant Kyle Eastwood got to hang out backstage with jazz royalty like Dizzy Gillespie before he was even old enough to drive.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Born Into Jazz Royalty",
-        "insight": "Kyle grew up in a household where jazz records played constantly and both parents shared a deep love for the genre. Thanks to his famous father Clint Eastwood, backstage passes to the Monterey Jazz Festival meant hanging out with legends like Sarah Vaughan and Miles Davis.",
-        "key_takeaway": "Takeaway: Early immersion in your passions shapes your future mastery."
-      },
-      {
-        "card_number": 2,
-        "title": "Swapping Film For Bass",
-        "insight": "Before diving headfirst into music, Kyle actually studied film at the University of Southern California for two years. He eventually traded the camera for the bass guitar, learning R and B and Motown tunes entirely by ear.",
-        "key_takeaway": "Mental Model: Pivot paths fearlessly when you find your true calling."
-      },
-      {
-        "card_number": 3,
-        "title": "Scoring Hollywood Blockbusters",
-        "insight": "Kyle successfully bridged his two worlds by composing music for nine of his father's films, including Mystic River and Million Dollar Baby. He even earned critical recognition, including a Chicago Film Critics Association nomination for Letters from Iwo Jima.",
-        "key_takeaway": "Takeaway: Combine distinct skill sets to create a unique career niche."
-      }
-    ],
-    "quiz": {
-      "question": "How many of Clint Eastwood's films did Kyle Eastwood contribute music to?",
-      "options": [
-        "Five films",
-        "Nine films",
-        "Twelve films"
-      ],
-      "correct_index": 1,
-      "explanation": "Kyle Eastwood contributed music to nine of his father Clint Eastwood's films, including Mystic River and Million Dollar Baby."
-    }
-  },
-  {
-    "wikipedia_page_id": 2469348,
-    "published_date": "2026-12-25",
-    "article_title": "Clint Eastwood filmography",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know Clint Eastwood once starred alongside an orangutan in a movie that became his highest-grossing film of that era?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "From TV Cowboy to Iconic Icon",
-        "insight": "Clint Eastwood started his massive 72-year career with small, uncredited film roles and TV shows like Rawhide. His ultimate breakthrough came when Sergio Leone cast him as the Man with No Name in the legendary Dollars Trilogy.",
-        "key_takeaway": "Takeaway: Persistence through small roles can eventually lead to iconic breakthrough opportunities."
-      },
-      {
-        "card_number": 2,
-        "title": "Directing and Award-Winning Masterpieces",
-        "insight": "Eastwood proved he was more than just an action star by stepping behind the camera to direct critically acclaimed films. He won Best Director and Best Picture Oscars for both Unforgiven and Million Dollar Baby.",
-        "key_takeaway": "Mental Model: Diversifying your skill set opens doors to entirely new levels of mastery."
-      },
-      {
-        "card_number": 3,
-        "title": "The Orangutan Blockbuster",
-        "insight": "In 1978, Eastwood took a surprising comedic turn starring opposite an orangutan in Every Which Way but Loose. Despite facing negative reviews, the wild gamble became a massive financial success.",
-        "key_takeaway": "Takeaway: Stepping outside your comfort zone can sometimes yield unexpected commercial triumphs."
-      }
-    ],
-    "quiz": {
-      "question": "Which film earned Clint Eastwood his first Academy Awards for Best Director and Best Picture?",
-      "options": [
-        "Million Dollar Baby",
-        "Unforgiven",
-        "Mystic River"
-      ],
-      "correct_index": 1,
-      "explanation": "Clint Eastwood won his first Academy Awards for Best Director and Best Picture for the 1992 western film Unforgiven."
-    }
-  },
-  {
-    "wikipedia_page_id": 2337274,
-    "published_date": "2026-12-25",
-    "article_title": "Dina Eastwood",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Dina_Eastwood",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/DinaEastwood_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Did you know a routine celebrity interview landed news anchor Dina Ruiz a marriage to Hollywood legend Clint Eastwood after they instantly clicked over chemistry?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "From Anchor to Reality Star",
-        "insight": "Dina Ruiz built a solid career as a television reporter and news anchor in California. Later, she expanded her media footprint by co-hosting Candid Camera and even starring in her own reality show, Mrs. Eastwood and Company.",
-        "key_takeaway": "Takeaway: Diversifying your media skills opens doors to completely unexpected industries."
-      },
-      {
-        "card_number": 2,
-        "title": "A Fateful Interview",
-        "insight": "In 1993, Dina interviewed Clint Eastwood for a local news segment. The chemistry was so palpable that coworkers immediately predicted marriage, leading to their wedding three years later.",
-        "key_takeaway": "Mental Model: Sometimes a professional milestone turns into a life-altering personal turning point."
-      },
-      {
-        "card_number": 3,
-        "title": "Creative Reinvention",
-        "insight": "Beyond broadcast news, Dina has worked as a yoga instructor, magazine contributor, and non-fiction editor after earning a master's degree in creative writing. She constantly evolves her professional identity rather than staying in one box.",
-        "key_takeaway": "Takeaway: Lifelong learning and embracing new creative outlets keeps your career vibrant."
-      }
-    ],
-    "quiz": {
-      "question": "How did Dina Ruiz first meet Clint Eastwood?",
-      "options": [
-        "At a Hollywood film premiere",
-        "When she interviewed him for a news station",
-        "Through a mutual friend at a charity event"
-      ],
-      "correct_index": 1,
-      "explanation": "Dina met Clint in 1993 when she interviewed him for KSBW-TV, which ultimately sparked their relationship."
-    }
-  },
-  {
-    "wikipedia_page_id": 1417664,
-    "published_date": "2026-12-25",
-    "article_title": "USS S-19",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/USS_S-19",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/USS_S-19_%28SS-124%29.jpg/330px-USS_S-19_%28SS-124%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Imagine surviving a brutal grounding on a foggy Cape Cod beach only to be peacefully scuttled years later because of a global naval treaty.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Built For Underwater War",
-        "insight": "Commissioned in the early 1920s, the USS S-19 was a high-tech Holland-type submarine packing dual diesel engines for the surface and electric motors for silent stalking. She could dive up to 200 feet and carried a dozen deadly 21-inch torpedoes in her belly.",
-        "key_takeaway": "Takeaway: Early submarine engineering balanced raw surface speed with silent, electric underwater endurance."
-      },
-      {
-        "card_number": 2,
-        "title": "Trapped By Cape Cod Fog",
-        "insight": "In January 1925, heavy seas and blinding fog pushed the submarine far off course, causing her to violently run aground near Cape Cod. Coast Guard heroes battled freezing waters for days before successfully rescuing the entire stranded crew.",
-        "key_takeaway": "Mental Model: Nature always holds the ultimate trump card over human navigation and machinery."
-      },
-      {
-        "card_number": 3,
-        "title": "Sunk By Treaty, Not Combat",
-        "insight": "After serving tours in both the Atlantic and Pearl Harbor, the aging warship met a peaceful end in 1938. She was intentionally scuttled at sea not by enemy fire, but to comply with the strict weapon limits of the Second London Naval Treaty.",
-        "key_takeaway": "Takeaway: International diplomacy and arms control treaties can decommission powerful warships just as effectively as active combat."
-      }
-    ],
-    "quiz": {
-      "question": "Why was the USS S-19 ultimately scuttled in 1938?",
-      "options": [
-        "She was heavily damaged during a battle in the Pacific.",
-        "To comply with the terms of the Second London Naval Treaty.",
-        "She sank accidentally during routine training exercises off Hawaii."
-      ],
-      "correct_index": 1,
-      "explanation": "The S-19 was decommissioned and scuttled to adhere to international arms limitations set by the Second London Naval Treaty."
-    }
-  },
-  {
-    "wikipedia_page_id": 1338305,
-    "published_date": "2026-12-25",
-    "article_title": "Privacy policy",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Privacy_policy",
-    "thumbnail_url": null,
+    "article_title": "John Bel Edwards",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/John_Bel_Edwards",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/John_Bel_Edwards_2021_Tomb_of_the_Unknown_Soldier.jpg/330px-John_Bel_Edwards_2021_Tomb_of_the_Unknown_Soldier.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "category": "Society & Economics",
     "read_time_minutes": 1,
-    "hook": "Have you ever wondered why those endless legal terms you never read actually exist and carry the force of federal law?",
+    "hook": "How did a West Point paratrooper and conservative Democrat become the last surviving statewide elected Democrat in deep-red Louisiana?",
     "idea_cards": [
       {
         "card_number": 1,
-        "title": "The Origin Of Privacy Laws",
-        "insight": "Back in the late 1960s and 1970s, the rise of computer technology made it terrifyingly easy for governments and corporations to link personal records. Countries like Sweden and the United States panicked and started drafting the very first data protection acts.",
-        "key_takeaway": "Takeaway: New technology always outpaces existing laws until a privacy panic forces regulation."
+        "title": "From West Point To Law",
+        "insight": "Before entering politics, John Bel Edwards spent eight years serving as an active-duty U.S. Army infantry officer and airborne ranger. After an honorable discharge as a captain, he earned his law degree from LSU and practiced civil law in his hometown.",
+        "key_takeaway": "Takeaway: Real-world leadership often begins outside the traditional political track."
       },
       {
         "card_number": 2,
-        "title": "Broken Legal Promises",
-        "insight": "In the United States, there is no single universal privacy law covering every industry. Instead, government agencies like the FTC enforce privacy policies by treating them as official legally binding promises made to consumers.",
-        "key_takeaway": "Mental Model: A company breaking its own privacy policy is legally treated as deceptive advertising."
+        "title": "Defying The Political Odds",
+        "insight": "In a state that votes overwhelmingly Republican, Edwards pulled off a massive upset to win the governorship in 2015 and successfully secured a second term in 2019. He remains the only Democrat to win statewide office in Louisiana in recent years.",
+        "key_takeaway": "Mental Model: Hyper-local appeal and moderate positioning can override national partisan trends."
       },
       {
         "card_number": 3,
-        "title": "Targeted Sector Regulations",
-        "insight": "Instead of one catch-all federal rule, the US regulates privacy based on specific industries. Children under 13, healthcare patients, and financial banking clients all get unique, specialized legal protection under separate acts.",
-        "key_takeaway": "Takeaway: Specialized industries require tailored regulatory frameworks rather than broad blanket rules."
+        "title": "A Unique Ideological Mix",
+        "insight": "Edwards defies simple political labels by blending traditional conservative views on guns and abortion with progressive support for Medicaid expansion and LGBTQ workplace protections.",
+        "key_takeaway": "Takeaway: Complex problems often require a hybrid philosophy rather than strict party lines."
       }
     ],
     "quiz": {
-      "question": "How does the U.S. Federal Trade Commission primarily enforce company privacy policies?",
+      "question": "What military branch and rank did John Bel Edwards serve in before starting his legal and political career?",
       "options": [
-        "By treating them as promises made to consumers under unfair practice laws",
-        "By writing a single universal federal privacy rulebook every year",
-        "By letting the United Nations handle digital data disputes"
+        "U.S. Navy as a Lieutenant",
+        "U.S. Army as a Captain",
+        "U.S. Marine Corps as a Major"
       ],
-      "correct_index": 0,
-      "explanation": "Because the US lacks a single comprehensive federal privacy law, the FTC enforces privacy policies by viewing violations as deceptive marketing practices."
+      "correct_index": 1,
+      "explanation": "John Bel Edwards graduated from West Point and served as an infantry officer in the U.S. Army for eight years, leaving service with the rank of Captain."
     }
   },
   {
-    "wikipedia_page_id": 1287385,
+    "wikipedia_page_id": 12935180,
     "published_date": "2026-12-25",
-    "article_title": "Million Dollar Baby",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Million_Dollar_Baby",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/d/d3/Million_Dollar_Baby_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "article_title": "Miguel Vítor",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Miguel_V%C3%ADtor",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%D7%9E%D7%99%D7%92%D7%9C_%D7%95%D7%99%D7%98%D7%95%D7%A8_%D7%91%D7%9E%D7%93%D7%99_%D7%94%D7%A4%D7%95%D7%A2%D7%9C_%D7%91%D7%90%D7%A8_%D7%A9%D7%91%D7%A2_2025.jpg/330px-%D7%9E%D7%99%D7%92%D7%9C_%D7%95%D7%99%D7%98%D7%95%D7%A8_%D7%91%D7%9E%D7%93%D7%99_%D7%94%D7%A4%D7%95%D7%A2%D7%9C_%D7%91%D7%90%D7%A8_%D7%A9%D7%91%D7%A2_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine moving to a foreign country for football, becoming a massive club legend, and eventually swapping your national team jersey to play international matches for your new home.",
+    "idea_cards": [
+      {
+        "card_number": 1,
+        "title": "Benfica Youth to Global Journeyman",
+        "insight": "Miguel Vítor started his career in the famous Benfica youth academy in Portugal. After early loans and a stint in England with Leicester City, his career truly took off when he crossed continents to play in Greece and eventually Israel.",
+        "key_takeaway": "Takeaway: Embracing unexpected career moves in new environments can unlock a legendary second act."
+      },
+      {
+        "card_number": 2,
+        "title": "Conquering Israeli Football",
+        "insight": "After joining Hapoel Be'er Sheva in 2016, Vítor instantly dominated the Israeli Premier League, winning the Player of the Season award in his debut year. He eventually made over 300 appearances, captained the team, and collected numerous domestic trophies.",
+        "key_takeaway": "Mental Model: Immediate impact stems from preparation meeting opportunity in a fresh system."
+      },
+      {
+        "card_number": 3,
+        "title": "Switching National Allegiance",
+        "insight": "Born in Portugal and a former Portuguese youth international, Vítor fell so deeply in love with his adopted home that he gained Israeli citizenship in 2022. He promptly made his senior international debut for the Israel national team.",
+        "key_takeaway": "Takeaway: Identity and belonging can stretch far beyond where you happen to be born."
+      }
+    ],
+    "quiz": {
+      "question": "Which club did Miguel Vítor captain and make over 300 appearances for?",
+      "options": [
+        "Benfica",
+        "Leicester City",
+        "Hapoel Be'er Sheva"
+      ],
+      "correct_index": 2,
+      "explanation": "Miguel Vítor joined Hapoel Be'er Sheva in 2016, where he became club captain, won multiple titles, and surpassed 300 competitive appearances."
+    }
+  },
+  {
+    "wikipedia_page_id": 10571557,
+    "published_date": "2026-12-25",
+    "article_title": "FC Andorra",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/FC_Andorra",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/FC_Andorra_logo.svg/330px-FC_Andorra_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "category": "History & Culture",
     "read_time_minutes": 1,
-    "hook": "Clint Eastwood's critically acclaimed boxing drama almost didn't happen because Hollywood studios initially refused to finance it.",
+    "hook": "Imagine a professional football club representing an entire sovereign country, yet playing its domestic league matches in a completely different nation.",
     "idea_cards": [
       {
         "card_number": 1,
-        "title": "An Unlikely Boxing Journey",
-        "insight": "Maggie Fitzgerald is a determined waitress from the Ozarks who convinces a reluctant, gruff trainer named Frankie Dunn to teach her. Despite his initial refusal to train women, Frankie eventually relents as Maggie proves her unmatched drive and passion inside the gym.",
-        "key_takeaway": "Takeaway: Relentless persistence can break down even the most stubborn resistance."
+        "title": "Playing In Foreign Leagues",
+        "insight": "Even though FC Andorra is based right inside the microstate of Andorra, the club voluntarily joined the Catalan Football Federation back in 1948. This unique cross-border arrangement means they compete within the official Spanish football league system instead of their own country's league.",
+        "key_takeaway": "Takeaway: Crossing traditional borders can unlock entirely new levels of competitive opportunity."
       },
       {
         "card_number": 2,
-        "title": "Championship Glory and Tragedy",
-        "insight": "Maggie quickly rises through the amateur ranks, eventually earning a lucrative title shot in Las Vegas. However, a devastating illegal sucker punch during the match leaves her paralyzed and changes the trajectory of everyone's lives forever.",
-        "key_takeaway": "Mental Model: High-risk pursuits often carry irreversible consequences."
+        "title": "Giant Killing In Catalunya",
+        "insight": "The club achieved its most legendary milestone in 1994 by winning the Copa Catalunya. On their way to the trophy, they knocked out FC Barcelona in the semi-finals and edged out RCD Espanyol in a tense penalty shootout.",
+        "key_takeaway": "Mental Model: Underdogs win by staying resilient when giants least expect a fight."
       },
       {
         "card_number": 3,
-        "title": "The Meaning of Mo Cuishle",
-        "insight": "Throughout their journey, Frankie gifts Maggie a special boxing robe embroidered with the Gaelic nickname Mo Cuishle. In the film's emotional climax, he finally reveals its tender translation just before making an agonizing, life-altering choice.",
-        "key_takeaway": "Takeaway: True mentorship often evolves into a profound, unconditional familial bond."
+        "title": "A Star-Studded Takeover",
+        "insight": "In December 2018, the club was purchased by Gerard Piqué's Kosmos Holding Group. With fresh ownership and backing, the team rapidly surged upward, securing historic promotions into Spain's professional divisions.",
+        "key_takeaway": "Takeaway: Strategic capital and visionary leadership can completely transform an organization's trajectory."
       }
     ],
     "quiz": {
-      "question": "What is the translation of the Gaelic nickname Mo Cuishle given to Maggie by Frankie?",
+      "question": "Which Spanish football federation did FC Andorra affiliate with to play in the Spanish league system?",
       "options": [
-        "My fighter and my champion",
-        "My darling and my blood",
-        "My strength and my shield"
-      ],
-      "correct_index": 1,
-      "explanation": "Frankie reveals to Maggie that Mo Cuishle translates to 'my darling' and 'my blood'."
-    }
-  },
-  {
-    "wikipedia_page_id": 1131098,
-    "published_date": "2026-12-25",
-    "article_title": "Alison Eastwood",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Alison_Eastwood",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Alison_Eastwood_2012.jpg/330px-Alison_Eastwood_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Growing up with a legendary Hollywood icon as a father is wild, but Alison Eastwood carved out her own unique path across modeling, directing, and fierce animal rescue advocacy.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Multi-Talented Hollywood Upbringing",
-        "insight": "Born to actor Clint Eastwood, Alison got her start early with a child acting role in the thriller Tightrope. She balanced early onscreen appearances with high fashion, working as a runway model in Paris and gracing the pages of Vogue.",
-        "key_takeaway": "Takeaway: Growing up in the spotlight can launch a career, but true longevity requires branching out into diverse creative fields."
-      },
-      {
-        "card_number": 2,
-        "title": "Stepping Behind the Camera",
-        "insight": "Instead of just staying in front of the lens, Alison expanded her Hollywood footprint into directing. She made her feature directorial debut with the 2007 drama Rails and Ties, starring Kevin Bacon, and later directed Battlecreek.",
-        "key_takeaway": "Mental Model: Pivot from execution to creation to take total ownership of your craft."
-      },
-      {
-        "card_number": 3,
-        "title": "Championing Animal Welfare",
-        "insight": "Beyond entertainment, her deepest passion lies in animal rescue. She founded the Eastwood Ranch Foundation in 2012, which grew to open a dedicated rescue center in Agoura Hills and successfully advocate for systemic pet overpopulation laws in California.",
-        "key_takeaway": "Takeaway: Use your platform to build sustainable organizations that solve real-world problems long after the spotlight fades."
-      }
-    ],
-    "quiz": {
-      "question": "What is the name of the animal welfare organization founded by Alison Eastwood?",
-      "options": [
-        "Eastwood Ranch Foundation",
-        "Hollywood Animal Sanctuary",
-        "California Rescue Alliance"
+        "Catalan Football Federation",
+        "Madrid Football Federation",
+        "Andalusian Football Federation"
       ],
       "correct_index": 0,
-      "explanation": "Alison Eastwood founded the Eastwood Ranch Foundation in 2012 to rescue and rehome animals from high-kill shelters."
+      "explanation": "FC Andorra voluntarily affiliated with the Catalan Football Federation in 1948, allowing them to compete within the Spanish league structure."
     }
   },
   {
-    "wikipedia_page_id": 922085,
+    "wikipedia_page_id": 9641708,
     "published_date": "2026-12-25",
-    "article_title": "Frances Fisher",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Frances_Fisher",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/FrancesFisher-byPhilipRomano.jpg/330px-FrancesFisher-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Before she even turned 15, actress Frances Fisher had already lived in six different countries and raised her younger brother.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Globetrotting Childhood",
-        "insight": "Born in England to American parents, Fisher moved nine times before her fifteenth birthday. Her father's oil refinery construction work took the family everywhere from Turkey to Colombia and Brazil.",
-        "key_takeaway": "Takeaway: Early exposure to diverse cultures builds immense adaptability and resilience."
-      },
-      {
-        "card_number": 2,
-        "title": "Stepping Into Stardom",
-        "insight": "After losing her mother at age 15 and taking charge of her household, Fisher eventually pursued her passion for theater in New York City. She honed her craft studying with the legendary Lee Strasberg at the Actors Studio.",
-        "key_takeaway": "Mental Model: Deliberate practice under master mentors accelerates skill acquisition."
-      },
-      {
-        "card_number": 3,
-        "title": "Iconic Hollywood Roles",
-        "insight": "Fisher became a screen fixture with unforgettable performances in major hits like Clint Eastwood's Unforgiven and the blockbuster Titanic. She memorably played Kate Winslet's strict, high-society mother, Ruth DeWitt Bukater.",
-        "key_takeaway": "Takeaway: Versatility in character acting creates long-lasting staying power in a competitive industry."
-      }
-    ],
-    "quiz": {
-      "question": "Which famous blockbuster featured Frances Fisher as the mother of the main female protagonist?",
-      "options": [
-        "Avatar",
-        "Titanic",
-        "The Matrix"
-      ],
-      "correct_index": 1,
-      "explanation": "Frances Fisher famously played Ruth DeWitt Bukater, the mother of Kate Winslet's character Rose, in the 1997 blockbuster Titanic."
-    }
-  },
-  {
-    "wikipedia_page_id": 921972,
-    "published_date": "2026-12-25",
-    "article_title": "Sondra Locke",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Sondra_Locke",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Sondra_Locke_1969.jpg/330px-Sondra_Locke_1969.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Sondra Locke scored an Academy Award nomination right out of the gate, yet she spent her entire life hiding her real age and eccentric personal life.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Instant Hollywood Recognition",
-        "insight": "After beating out hundreds of hopefuls, Locke landed a breakout role in The Heart Is a Lonely Hunter at age 24. Her powerful performance earned her an Academy Award nomination and dual Golden Globe nods.",
-        "key_takeaway": "Takeaway: Bold preparation and a striking first impression can launch a career overnight."
-      },
-      {
-        "card_number": 2,
-        "title": "The Art of Reinvention",
-        "insight": "To secure younger roles, Locke shaved six years off her age and meticulously reshaped her public persona. Subterfuge became a consistent hallmark of her career and personal life management.",
-        "key_takeaway": "Mental Model: Identity control is a powerful tool, but it often requires immense effort to maintain."
-      },
-      {
-        "card_number": 3,
-        "title": "An Unconventional Partnership",
-        "insight": "While maintaining a long-term high-profile relationship with Clint Eastwood, Locke remained legally married to her childhood friend Gordon Anderson in an unconsummated union that lasted over fifty years.",
-        "key_takeaway": "Takeaway: Personal relationships do not need to follow conventional blueprints to be enduring."
-      }
-    ],
-    "quiz": {
-      "question": "For which film did Sondra Locke receive an Academy Award nomination for Best Supporting Actress?",
-      "options": [
-        "The Outlaw Josey Wales",
-        "The Heart Is a Lonely Hunter",
-        "Every Which Way but Loose"
-      ],
-      "correct_index": 1,
-      "explanation": "Locke earned her Academy Award and Golden Globe nominations for her very first major feature film role in 1968's The Heart Is a Lonely Hunter."
-    }
-  },
-  {
-    "wikipedia_page_id": 838560,
-    "published_date": "2026-12-25",
-    "article_title": "The Life and Loves of a She-Devil",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Life_and_Loves_of_a_She-Devil",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/5/5b/The_Life_and_Loves_of_a_She-Devil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "article_title": "The System of Doctor Tarr and Professor Fether",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/The_System_of_Doctor_Tarr_and_Professor_Fether",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Edgar_Allan_Poe_System_of_Doctor_Tarr_and_Professor_Fether.png/330px-Edgar_Allan_Poe_System_of_Doctor_Tarr_and_Professor_Fether.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "category": "History & Culture",
     "read_time_minutes": 1,
-    "hook": "What happens when a rejected housewife takes her husband's insult literally and transforms herself into his glamorous rival through sheer malice and plastic surgery?",
+    "hook": "Imagine visiting a revolutionary asylum only to realize the eccentric doctors hosting your grand dinner party are actually escaped patients who locked up the real staff.",
     "idea_cards": [
       {
         "card_number": 1,
-        "title": "Embracing the She-Devil Label",
-        "insight": "After her husband Bobbo abandons her for a wealthy romance novelist named Mary Fisher, an overlooked housewife named Ruth decides to own the insult he threw at her. Instead of mourning her ruined marriage, she burns down her own home and systematically plots the total destruction of her husband's new life.",
-        "key_takeaway": "Takeaway: Use labels given to you by your detractors as a blueprint for your own radical reinvention."
+        "title": "The Ultimate Asylum Role Reversal",
+        "insight": "In Poe's classic dark comedy, an oblivious visitor tours a French mental hospital famous for its gentle treatment methods. Unbeknownst to him, the patients recently revolted, locked the entire staff in their cells, and took full control of the facility.",
+        "key_takeaway": "Mental Model: Question institutional authority when appearances fail to align with common sense."
       },
       {
         "card_number": 2,
-        "title": "A Masterclass in Cold Revenge",
-        "insight": "Ruth doesn't just get mad; she gets methodical by framing Bobbo for massive corporate embezzlement and ruining Mary's peace by dumping demanding family members onto her doorstep. She manipulates every institutional system around her, from psychiatric hospitals to the courtroom, turning everyone into a pawn in her grand design.",
-        "key_takeaway": "Mental Model: Strategic patience and total emotional detachment can turn any underdog into an unstoppable force."
+        "title": "A Very Unhinged Dinner Party",
+        "insight": "The narrator attends a chaotic dinner with hosts wearing gaudy, ill-fitting clothes who loudly act out animal delusions. The self-proclaimed superintendent claims this odd behavior is part of a revolutionary breakthrough by Dr. Tarr and Professor Fether.",
+        "key_takeaway": "Takeaway: High confidence and plausible explanations can blind naive observers to glaring red flags."
       },
       {
         "card_number": 3,
-        "title": "The Ultimate Body Swap",
-        "insight": "In a truly wild twist, Ruth uses her stolen fortune to undergo massive plastic surgery over several years to completely restructure her face and body until she looks identical to Mary. She ends up buying Mary's old mansion and attending her funeral looking like her, completing a chilling psychological conquest.",
-        "key_takeaway": "Takeaway: True power sometimes means not just beating your rival, but literally becoming them."
-      }
-    ],
-    "quiz": {
-      "question": "According to author Fay Weldon, what is the core theme of The Life and Loves of a She-Devil?",
-      "options": [
-        "Envy",
-        "Forgiveness",
-        "Accidental fame"
-      ],
-      "correct_index": 0,
-      "explanation": "Fay Weldon explicitly stated that her 1983 novel is fundamentally about envy rather than just simple revenge."
-    }
-  },
-  {
-    "wikipedia_page_id": 774969,
-    "published_date": "2026-12-25",
-    "article_title": "Kelly Holmes",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Kelly_Holmes",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Kelly_Holmes_at_Athens_2004_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Before she became an Olympic champion, Kelly Holmes served as a British Army truck driver and judo champion.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "From Army Truck Driver to Athlete",
-        "insight": "Kelly Holmes left school early and joined the British Army, where she worked as a heavy goods vehicle driver and a physical training instructor. She even became the British Army judo champion while still serving. Watching the 1992 Olympics on TV and realizing she had previously beaten some of the competitors inspired her to return to athletics full-time.",
-        "key_takeaway": "Takeaway: Your unconventional background and diverse life experiences can become the ultimate foundation for future success."
-      },
-      {
-        "card_number": 2,
-        "title": "Overcoming Severe Injury Cycles",
-        "insight": "Throughout her career, Holmes battled a brutal cycle of injuries, including stress fractures that derailed her performance at the 1996 Atlanta Olympics. Despite years of physical setbacks and missed podium spots, she relentlessly pushed forward. Her perseverance finally culminated in a bronze medal at the 2000 Sydney Olympics.",
-        "key_takeaway": "Mental Model: Resilience is the art of absorbing continuous setbacks without losing sight of the final destination."
-      },
-      {
-        "card_number": 3,
-        "title": "Double Gold Glory at Athens",
-        "insight": "At the 2004 Athens Olympics, arriving mostly injury-free for the first time, Holmes made the bold decision to race in both the 800 and 1500 metre events. She timed her races to absolute perfection, outkicking the favorites on the final stretch to claim a stunning historic double gold.",
-        "key_takeaway": "Takeaway: Seize the rare moments when preparation and timing align perfectly to surpass all expectations."
+        "title": "The Wordplay Behind the Pun",
+        "insight": "The story reaches its climax when literal tarred and feathered figures burst through the windows—the original doctors who escaped through the sewers. The visitor finally realizes that Tarr and Fether were not medical experts, but the literal punishment inflicted on the staff.",
+        "key_takeaway": "Takeaway: Beware of sophisticated jargon used to conceal absurdity or chaos."
       },
       {
         "card_number": 4,
-        "title": "Championing Mental Health Awareness",
-        "insight": "Behind her glittering medals, Holmes quietly suffered from severe clinical depression and self-harm during the intense buildup to the 2004 Games. By bravely opening up about her hidden struggles after retirement, she shattered the illusion that elite athletes are immune to mental health crises.",
-        "key_takeaway": "Mental Model: True strength includes the courage to acknowledge vulnerability and seek professional help."
+        "title": "Satirizing 19th-Century Idealism",
+        "insight": "Poe wrote this story as a sharp satire on 19th-century asylum reform and political mob rule. By demonstrating how quickly a system of total freedom could collapse into absurd anarchy, Poe poked fun at overly optimistic utopian theories.",
+        "key_takeaway": "Mental Model: Noble intentions without practical boundaries can lead to chaotic outcomes."
       }
     ],
     "quiz": {
-      "question": "Which two events did Kelly Holmes win gold medals in at the 2004 Athens Olympics?",
+      "question": "What did the names 'Doctor Tarr' and 'Professor Fether' actually refer to in the story?",
       "options": [
-        "400m and 800m",
-        "800m and 1500m",
-        "1500m and 3000m"
+        "The real medical founders of modern French psychiatry",
+        "The physical punishment of tarring and feathering inflicted on the staff",
+        "Two fictional alter egos invented by the naive narrator"
       ],
       "correct_index": 1,
-      "explanation": "Kelly Holmes achieved a historic double gold by winning both the 800 and 1500 metre events at the 2004 Athens Olympics."
+      "explanation": "The names were a dark pun on literal tarring and feathering, which the revolting patients did to the asylum staff when locking them up."
     }
   },
   {
-    "wikipedia_page_id": 460052,
+    "wikipedia_page_id": 9581009,
     "published_date": "2026-12-25",
-    "article_title": "Mystic River (film)",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Mystic_River_(film)",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/9/93/Mystic_River_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "article_title": "Na h-Òganaich",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Na_h-%C3%92ganaich",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Cuirm_Celtic_Connections.jpg/330px-Cuirm_Celtic_Connections.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "category": "History & Culture",
     "read_time_minutes": 1,
-    "hook": "Did you know that Clint Eastwood convinced his hesitant screenwriter to sign on for Mystic River simply by showing up uninvited at his house for a cookie?",
+    "hook": "How did a chance meeting after a Scottish music competition accidentally ignite a cultural revival for Gaelic folk music across the globe?",
     "idea_cards": [
       {
         "card_number": 1,
-        "title": "Clint Eastwood showed up uninvited",
-        "insight": "Screenwriter Brian Helgeland initially turned down adapting the dark novel because he had young sons and wanted to avoid the grim material. Right after getting the rejection, Clint Eastwood drove straight to Helgeland's house, ate a cookie, and intensely asked if he was going to do the book.",
-        "key_takeaway": "Takeaway: Sometimes direct, personal confrontation is the ultimate persuasion tactic."
+        "title": "A Chance Meeting",
+        "insight": "In 1971, award-winning traditional singer Margaret MacLeod met guitarist Noel Eadie at a concert. Realizing her brother also played guitar, they formed the trio Na h-Òganaich, meaning young blood in Gaelic, and won a major competition just months later.",
+        "key_takeaway": "Takeaway: Spontaneous creative partnerships can spark massive cultural movements."
       },
       {
         "card_number": 2,
-        "title": "A haunting tale of trauma",
-        "insight": "The 2003 neo-noir drama follows three childhood friends whose lives are shattered when one of them is abducted and abused. Decades later, a tragic murder reconnects them, pulling the group into a devastating spiral of suspicion and grief.",
-        "key_takeaway": "Mental Model: Unresolved childhood trauma can quietly dictate the tragedies of adult life."
+        "title": "Reviving Forgotten Poetry",
+        "insight": "The band stumbled upon the recordings of the little-known Melbost Bard, Murdo Macfarlane. By putting his traditional lyrics to modern folk arrangements, they unlocked a treasure trove of Hebridean poetry that captivated international audiences.",
+        "key_takeaway": "Mental Model: Dig into local archives to find timeless, untapped inspiration."
       },
       {
         "card_number": 3,
-        "title": "Star-studded cast changes",
-        "insight": "Michael Keaton was originally cast as detective Sean Devine and even did table reads, but he dropped out due to creative differences with Clint Eastwood and was replaced by Kevin Bacon. Nicolas Cage was also offered a role but turned it down due to scheduling conflicts.",
-        "key_takeaway": "Takeaway: Behind-the-scenes casting shakeups can completely reshape the final masterpiece."
-      },
-      {
-        "card_number": 4,
-        "title": "Oscar-winning cinematic triumph",
-        "insight": "Mystic River was a massive critical and commercial success, earning six Academy Award nominations. Sean Penn and Tim Robbins took home gold for Best Actor and Best Supporting Actor, cementing the film's legacy in cinematic history.",
-        "key_takeaway": "Takeaway: High-risk, somber storytelling often yields the most powerful artistic rewards."
+        "title": "Global Celtic Ambassadors",
+        "insight": "Na h-Òganaich took traditional Gaelic music far beyond Scotland, touring through Wales, Ireland, Canada, and the United States. Their pioneering sound even inspired legendary Scottish Celtic rock bands like Runrig.",
+        "key_takeaway": "Takeaway: Cultural roots are strengthened when shared with the wider world."
       }
     ],
     "quiz": {
-      "question": "Which actor originally started out reading the role of detective Sean Devine before dropping out due to creative differences?",
+      "question": "What does the band name Na h-Òganaich translate to in English?",
       "options": [
-        "Michael Keaton",
-        "Nicolas Cage",
-        "Sean Penn"
+        "The young ones",
+        "Mountain echoes",
+        "Celtic journey"
       ],
       "correct_index": 0,
-      "explanation": "Michael Keaton did initial script readings and research for the role, but left the production due to creative differences with Clint Eastwood and was replaced by Kevin Bacon."
-    }
-  },
-  {
-    "wikipedia_page_id": 301798,
-    "published_date": "2026-12-25",
-    "article_title": "Dirty Harry",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Dirty_Harry",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/6/65/Dirty_harry.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Clint Eastwood was actually way down the casting list for Dirty Harry, as legendary stars like Frank Sinatra and John Wayne turned down the iconic role first!",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Real Life Monster",
-        "insight": "The movie drew heavy inspiration from the terrifying real-life crimes of the Zodiac Killer in San Francisco. This gave the fictional psychopath Scorpio a chillingly authentic and menacing edge that gripped audiences worldwide.",
-        "key_takeaway": "Takeaway: Grounding fiction in real-world fears creates unforgettable tension."
-      },
-      {
-        "card_number": 2,
-        "title": "Do You Feel Lucky?",
-        "insight": "The legendary rooftop bank robbery scene birthed one of the most quoted movie lines in cinematic history. Eastwood holding a .44 Magnum while taunting a criminal defined the badass anti-hero archetype.",
-        "key_takeaway": "Mental Model: Deliver high-stakes moments with absolute calm and confidence."
-      },
-      {
-        "card_number": 3,
-        "title": "Almost Starred Sinatra",
-        "insight": "Frank Sinatra was originally locked in to play Harry Callahan when the character was envisioned as an older man. When Sinatra injured his hand and dropped out, the role landed on a younger Clint Eastwood and changed film history.",
-        "key_takeaway": "Takeaway: Rejection or sudden changes often lead to your greatest breakthroughs."
-      },
-      {
-        "card_number": 4,
-        "title": "Blurring Cops And Criminals",
-        "insight": "The core conflict of the script explores how far a democratic society can go to protect itself using unlawful tactics. Harry Callahan skirts the law to get results, forcing viewers to question where justice truly ends.",
-        "key_takeaway": "Mental Model: Ends versus means remains one of humanity's deepest ethical dilemmas."
-      }
-    ],
-    "quiz": {
-      "question": "Which iconic actor was originally attached to star as Harry Callahan before Clint Eastwood got the part?",
-      "options": [
-        "Marlon Brando",
-        "Frank Sinatra",
-        "Paul Newman"
-      ],
-      "correct_index": 1,
-      "explanation": "Frank Sinatra was initially cast when the script was tailored for an older actor, but he had to drop out due to a hand injury."
-    }
-  },
-  {
-    "wikipedia_page_id": 232269,
-    "published_date": "2026-12-25",
-    "article_title": "Kingdom of Yugoslavia",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Kingdom_of_Yugoslavia",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Flag_of_Yugoslavia_%281918%E2%80%931941%29.svg/330px-Flag_of_Yugoslavia_%281918%E2%80%931941%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Imagine building an entire country out of the wreckage of World War I, only to have your king assassinated on live international tour.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Birth of a New Nation",
-        "insight": "Born in 1918 from the ashes of World War I and the collapsed Austro-Hungarian Empire, the Kingdom of Serbs, Croats, and Slovenes united diverse South Slavic groups under one crown. Pan-Slavic nationalists celebrated the dream of finally living together in the Land of the South Slavs.",
-        "key_takeaway": "Takeaway: Major geopolitical shifts often force disparate cultures into uneasy unions."
-      },
-      {
-        "card_number": 2,
-        "title": "The Royal Dictatorship",
-        "insight": "Internal ethnic tensions plagued the fragile state from day one. To keep the country from tearing apart, King Alexander I took drastic measures in 1929 by establishing a royal dictatorship and officially renaming the nation Yugoslavia.",
-        "key_takeaway": "Mental Model: Authoritarian control is rarely a sustainable cure for deep societal fractures."
-      },
-      {
-        "card_number": 3,
-        "title": "Assassination in Marseille",
-        "insight": "King Alexander's reign was cut short in 1934 when a revolutionary assassin shot him during an official state visit to France. The crown passed to his eleven-year-old son, plunging the vulnerable kingdom deeper into geopolitical crisis.",
-        "key_takeaway": "Takeaway: Centralizing power around a single charismatic leader makes a state dangerously fragile."
-      },
-      {
-        "card_number": 4,
-        "title": "Collapse and World War II",
-        "insight": "The kingdom's balancing act finally collapsed in 1941 when Axis powers invaded and carved up the country. The royal family fled to London while local partisans rallied for a brand new communist future.",
-        "key_takeaway": "Mental Model: External shocks will always shatter structures built on unresolved internal conflict."
-      }
-    ],
-    "quiz": {
-      "question": "What was the original name of the Kingdom of Yugoslavia when it was formed in 1918?",
-      "options": [
-        "Kingdom of Serbs, Croats, and Slovenes",
-        "The Greater Balkan Federation",
-        "The United Slavic Republic"
-      ],
-      "correct_index": 0,
-      "explanation": "From 1918 to 1929, the country was officially known as the Kingdom of Serbs, Croats, and Slovenes before being renamed Yugoslavia."
-    }
-  },
-  {
-    "wikipedia_page_id": 133574,
-    "published_date": "2026-12-25",
-    "article_title": "Unforgiven",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Unforgiven",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/4/4e/Unforgiven_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Clint Eastwood's masterpiece Unforgiven completely shattered romantic myths about the Wild West by proving that cold-blooded violence is messy, painful, and deeply unglamorous.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Revisionist Western Classic",
-        "insight": "Released in 1992 and directed by Clint Eastwood, Unforgiven deconstructs the traditional cowboy film. It follows William Munny, an aging, retired killer who takes on one last bounty to save his failing farm, showing the brutal and unromantic reality of frontier life.",
-        "key_takeaway": "Takeaway: True historical revisionism strips away the glamour to reveal the gritty, complex truth beneath."
-      },
-      {
-        "card_number": 2,
-        "title": "Deconstructing Gunfighter Myths",
-        "insight": "The film actively destroys Hollywood myths about legendary gunslingers and fast draws. Sheriff Little Bill Daggett famously notes that the best attribute in a gunfight is staying cool under pressure rather than having the fastest hands, while a young bounty hunter discovers that killing someone in cold blood is an ugly, humiliating act.",
-        "key_takeaway": "Mental Model: Myth vs Reality check helps separate romanticized fiction from brutal reality."
-      },
-      {
-        "card_number": 3,
-        "title": "Critical and Oscar Success",
-        "insight": "Despite its dark and gritty subject matter, Unforgiven became a massive box office hit and critical darling. It won four Academy Awards, including Best Picture and Best Director for Eastwood, cementing its legacy as only the third Western in cinematic history to win the top Oscar.",
-        "key_takeaway": "Takeaway: Subverting genre tropes with raw emotional honesty often leads to timeless artistic triumph."
-      }
-    ],
-    "quiz": {
-      "question": "Which major award did Unforgiven win at the Academy Awards?",
-      "options": [
-        "Best Original Song",
-        "Best Picture",
-        "Best Visual Effects"
-      ],
-      "correct_index": 1,
-      "explanation": "Unforgiven won four Academy Awards, including Best Picture, making it one of the rare Westerns to claim the top prize."
-    }
-  },
-  {
-    "wikipedia_page_id": 107769,
-    "published_date": "2026-12-25",
-    "article_title": "Carmel-by-the-Sea, California",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea%2C_California",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Carmel_Mission_Church.jpg/330px-Carmel_Mission_Church.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know that this dreamy California coastal town was largely populated by refugees from the catastrophic 1906 San Francisco earthquake?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Spanish Mission Origins",
-        "insight": "Long before it became a luxury enclave, the area served as the central headquarters for the Spanish mission system in California. Father Junípero Serra moved the mission there in 1771 to distance indigenous populations from conflicts with soldiers at nearby army garrisons.",
-        "key_takeaway": "Takeaway: Geography often shifts to protect communities from internal friction."
-      },
-      {
-        "card_number": 2,
-        "title": "Earthquake Refugees Create Haven",
-        "insight": "When the devastating 1906 San Francisco earthquake struck, hordes of displaced artists, writers, and poets packed up and migrated south to Carmel. They instantly transformed the quiet seaside settlement into a nationally recognized bohemian art colony.",
-        "key_takeaway": "Mental Model: Crisis displacement can spark unexpected cultural renaissance."
-      },
-      {
-        "card_number": 3,
-        "title": "Built Without Stiff Rules",
-        "insight": "Early developers hired master builders like Michael J. Murphy to construct hundreds of charming, fairy-tale cottages that defined the town's architectural identity. The community quickly incorporated in 1916 to protect its unique aesthetic and natural beauty.",
-        "key_takeaway": "Takeaway: Intentional preservation safeguards a unique cultural soul."
-      }
-    ],
-    "quiz": {
-      "question": "What major disaster triggered an influx of artists and writers to move to Carmel-by-the-Sea in the early 20th century?",
-      "options": [
-        "The 1906 San Francisco earthquake",
-        "The Great Depression of 1929",
-        "The Mexican secularization act of 1833"
-      ],
-      "correct_index": 0,
-      "explanation": "Following the 1906 San Francisco earthquake, many displaced creative professionals relocated to Carmel, turning it into a thriving arts colony."
-    }
-  },
-  {
-    "wikipedia_page_id": 80197,
-    "published_date": "2026-12-25",
-    "article_title": "Soviet–Afghan War",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Afghan_War",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mortar_attack_on_Shigal_Tarna_garrison%2C_Kunar_Province%2C_87.jpg/330px-Mortar_attack_on_Shigal_Tarna_garrison%2C_Kunar_Province%2C_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know a superpower went into Afghanistan expecting a quick one-year fix, only to watch it drain their resources and help shatter the entire Soviet Union?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "The Superpower Trap",
-        "insight": "In December 1979, the Soviet military invaded Afghanistan to prop up a struggling socialist government. They planned to secure the cities and withdraw within a year, but instead walked right into fierce guerrilla resistance.",
-        "key_takeaway": "Takeaway: Overconfidence in foreign interventions often leads to costly, prolonged quagmires."
-      },
-      {
-        "card_number": 2,
-        "title": "Global Proxy Battleground",
-        "insight": "The local mujahideen fighters received massive covert backing from the United States, Pakistan, China, and other nations. This high-stakes proxy conflict effectively ended the Cold War period of détente and escalated global tensions.",
-        "key_takeaway": "Mental Model: Proxy wars turn local struggles into testing grounds for global superpowers."
-      },
-      {
-        "card_number": 3,
-        "title": "The Soviet Vietnam",
-        "insight": "Facing rugged terrain and relentless guerrilla tactics, the Soviet military grew completely exhausted by the mid-1980s. The devastating human and economic toll of the conflict became a major catalyst for the total collapse of the Soviet Union by 1991.",
-        "key_takeaway": "Takeaway: Asymmetric warfare can exhaust even the mightiest military empires from within."
-      }
-    ],
-    "quiz": {
-      "question": "What major global consequence is often attributed to the Soviet–Afghan War?",
-      "options": [
-        "The peaceful reunification of Germany",
-        "The dissolution of the Soviet Union",
-        "The immediate creation of the European Union"
-      ],
-      "correct_index": 1,
-      "explanation": "The immense military, economic, and political exhaustion caused by the war in Afghanistan heavily contributed to the collapse of the Soviet Union by 1991."
-    }
-  },
-  {
-    "wikipedia_page_id": 68286,
-    "published_date": "2026-12-25",
-    "article_title": "Viet Cong",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Viet_Cong",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_the_National_Liberation_Front_of_South_Vietnam%2C_Flag_of_South_Vietnam_%281975%E2%80%931976%29.svg/330px-Flag_of_the_National_Liberation_Front_of_South_Vietnam%2C_Flag_of_South_Vietnam_%281975%E2%80%931976%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "The famous guerrillas known to the world as the Viet Cong never actually called themselves by that name—it was a derogatory label invented by their political enemies.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Slang Name That Stuck",
-        "insight": "The fighters known globally as the Viet Cong were formally organized as the National Liberation Front of South Vietnam. The term Việt Cộng was short for Vietnamese Communist and began as derogatory slang used by anti-communist rivals in the 1940s and 1950s. Within their own ranks, members simply referred to their movement as the Front.",
-        "key_takeaway": "Mental Model: Opponents often define historical labels through wartime propaganda."
-      },
-      {
-        "card_number": 2,
-        "title": "The Faceless Guerilla Network",
-        "insight": "To survive intense military crackdowns, the movement hid behind dozens of civilian front organizations claiming to represent farmers, religious sects, and peace advocates. This intentional stealth made their true communist leadership so elusive that Western observers called them the faceless Viet Cong. Secret cadres organized local peasants while receiving training and supplies along the Ho Chi Minh trail.",
-        "key_takeaway": "Takeaway: Asymmetric networks survive by hiding inside broader civilian movements."
-      },
-      {
-        "card_number": 3,
-        "title": "The High Stakes Tet Offensive",
-        "insight": "In 1968, the Viet Cong launched surprise attacks across more than 100 cities in South Vietnam, even breaching the grounds of the U.S. embassy in Saigon. Although the offensive resulted in massive casualties for the Viet Cong and overextended their forces, it dominated international news media for weeks. That public shock permanently shifted American public opinion against the war.",
-        "key_takeaway": "Takeaway: Strategic political impact can outweigh devastating tactical military losses."
-      }
-    ],
-    "quiz": {
-      "question": "Where did the name 'Viet Cong' originally come from?",
-      "options": [
-        "It was an official code name assigned by North Vietnamese generals.",
-        "It was a derogatory nickname used by anti-communist opponents.",
-        "It was an abbreviation created by American war correspondents."
-      ],
-      "correct_index": 1,
-      "explanation": "The term Việt Cộng was short for 'Vietnamese Communist' and was used as a derogatory label by anti-communist South Vietnamese publications starting in the late 1940s."
-    }
-  },
-  {
-    "wikipedia_page_id": 62046,
-    "published_date": "2026-12-25",
-    "article_title": "North Island",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/North_Island",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/NewZealand.A2002296.2220.250m_North_Island_crop.jpg/330px-NewZealand.A2002296.2220.250m_North_Island_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know New Zealand's North Island is spiritually and mythologically shaped like a giant fish pulled straight from the ocean by a demigod?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Fish of Māui",
-        "insight": "According to Māori mythology, the North Island was a massive fish caught by the demigod Māui during a fishing trip with his brothers. When his brothers hacked at the fish out of greed, the cuts and slashes formed the island's dramatic mountains and valleys.",
-        "key_takeaway": "Takeaway: Mythology often serves as an ancient, poetic map of a region's actual dramatic geography."
-      },
-      {
-        "card_number": 2,
-        "title": "Population Powerhouse",
-        "insight": "Home to over four million people, the North Island holds roughly seventy-six percent of New Zealand's total population. It features major urban hubs like Auckland and the capital city of Wellington, serving as the country's economic and cultural engine.",
-        "key_takeaway": "Takeaway: Island size does not dictate influence; economic gravity often centers on specific high-density hubs."
-      },
-      {
-        "card_number": 3,
-        "title": "Ice Age Bridges",
-        "insight": "During the Last Glacial Period, dramatically lower sea levels connected the North and South islands through a vast coastal plain. Subtropical rainforests covered the northern peninsula while the rest of the land was dominated by rugged scrubland.",
-        "key_takeaway": "Takeaway: Coastlines are never permanent fixtures and are constantly reshaped by global climate shifts over millennia."
-      }
-    ],
-    "quiz": {
-      "question": "According to Māori mythology, how was the North Island of New Zealand created?",
-      "options": [
-        "It was formed by a massive volcanic eruption",
-        "It was a giant fish pulled from the sea by Māui",
-        "It rose from the ocean when the ice age ended"
-      ],
-      "correct_index": 1,
-      "explanation": "Legend says the demigod Māui fished the island out of the ocean, and his brothers' fighting shaped its mountains and valleys."
-    }
-  },
-  {
-    "wikipedia_page_id": 43373,
-    "published_date": "2026-12-25",
-    "article_title": "Clint Eastwood",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Biography",
-    "read_time_minutes": 1,
-    "hook": "Did you know Clint Eastwood survived a plane crash in the ocean during the Korean War and had to swim two miles to safety?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Heavyweight Arrival",
-        "insight": "Born weighing a whopping eleven pounds and six ounces, hospital nurses immediately nicknamed the newborn Clint Samson. Growing up in California, he survived a tumultuous high school career before eventually finding his way into the US Army. His early life was packed with odd jobs ranging from forest firefighter to golf caddy.",
-        "key_takeaway": "Takeaway: Humble and unusual beginnings often pave the way for extraordinary paths."
-      },
-      {
-        "card_number": 2,
-        "title": "From Stiff Actor to Icon",
-        "insight": "When Eastwood first signed a Hollywood contract, directors criticized his stiff manner and his habit of delivering lines through clenched teeth. Despite these initial setbacks, those exact rugged traits became his legendary trademark. He shot to international fame defining the ultimate tough guy in spaghetti Westerns and gritty cop thrillers.",
-        "key_takeaway": "Mental Model: Lean into your perceived flaws until they become your defining strengths."
-      },
-      {
-        "card_number": 3,
-        "title": "Mastering Both Sides of the Camera",
-        "insight": "Not content with just acting, Eastwood took total creative control by launching his own production company and stepping into the director's chair. His gamble paid off massively, winning him multiple Academy Awards for Best Director and Best Picture. He continued directing powerhouse films well into his nineties.",
-        "key_takeaway": "Takeaway: True creative longevity belongs to those who learn to control their own output."
-      }
-    ],
-    "quiz": {
-      "question": "Which iconic role launched Clint Eastwood into international stardom during the mid-1960s?",
-      "options": [
-        "The Man with No Name",
-        "Indiana Jones",
-        "James Bond"
-      ],
-      "correct_index": 0,
-      "explanation": "Clint Eastwood rose to international fame playing the Man with No Name in Sergio Leone's Dollars Trilogy of spaghetti Westerns."
-    }
-  },
-  {
-    "wikipedia_page_id": 32044,
-    "published_date": "2026-12-25",
-    "article_title": "Libertarian Party (United States)",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Libertarian_Party_(United_States)",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/en/thumb/5/5b/Libertarian_Party_%28United_States%29_Banner_Logo.svg/330px-Libertarian_Party_%28United_States%29_Banner_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Society & Economics",
-    "read_time_minutes": 1,
-    "hook": "What if a political party wanted to legalize all drugs, eliminate income taxes, and abolish central banking all at the exact same time?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Neither Republican Nor Democrat",
-        "insight": "Founded in 1971, the Libertarian Party emerged as America's first explicitly libertarian political movement. It blends extreme economic conservatism with absolute social liberalism, standing apart from both major American political parties.",
-        "key_takeaway": "Takeaway: Libertarianism rejects traditional left-right binaries by pushing for absolute individual sovereignty in both fiscal and personal affairs."
-      },
-      {
-        "card_number": 2,
-        "title": "Hyper-Free Market Blueprint",
-        "insight": "The party platform proposes replacing government welfare programs like Medicare and Social Security entirely with private charities and voluntary free-market options. They also advocate abolishing the IRS and replacing the Federal Reserve with free banking.",
-        "key_takeaway": "Mental Model: Free-Market Absolutism relies on individual property rights and voluntary exchange over government-managed safety nets."
-      },
-      {
-        "card_number": 3,
-        "title": "Radical Personal Autonomy",
-        "insight": "On personal freedom, Libertarians champion ending mass surveillance, legalizing all drugs, protecting free speech, and maintaining unrestricted access to firearms. Their philosophy states that government authority stops where individual consent begins.",
-        "key_takeaway": "Takeaway: Civil libertarianism views absolute self-ownership as the foundational boundary against state power."
-      },
-      {
-        "card_number": 4,
-        "title": "Shattering Third-Party Limits",
-        "insight": "In 2016, former Governor Gary Johnson shattered party records by earning over 4.4 million votes nationwide. Although third parties struggle under the US system, they act as crucial political disrupters by pulling mainstream policy discussions in new directions.",
-        "key_takeaway": "Takeaway: Alternative political parties serve as pressure valves for voters dissatisfied with the dominant two-party system."
-      }
-    ],
-    "quiz": {
-      "question": "Which of the following economic policies is actively supported by the US Libertarian Party?",
-      "options": [
-        "Abolishing the Federal Reserve and ending federal income tax",
-        "Expanding public school funding and federal healthcare insurance",
-        "Increasing federal minimum wage laws and market regulations"
-      ],
-      "correct_index": 0,
-      "explanation": "The Libertarian Party favors minimal government footprint, calling for the elimination of central banking, the IRS, and government welfare programs in favor of strict free-market alternatives."
-    }
-  },
-  {
-    "wikipedia_page_id": 31756,
-    "published_date": "2026-12-25",
-    "article_title": "United States Congress",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/United_States_Congress",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Greater_coat_of_arms_of_the_United_States.svg/330px-Greater_coat_of_arms_of_the_United_States.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Society & Economics",
-    "read_time_minutes": 1,
-    "hook": "Did you know that Wyoming and California have drastically different populations, yet both wield the exact same number of votes in the U.S. Senate?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "Two Chambers Are Equal",
-        "insight": "The U.S. Congress splits legislative power between the House and the Senate, functioning as equal partners. No law can pass without the green light from both chambers.",
-        "key_takeaway": "Takeaway: Bicameral systems use structural checks and balances to prevent hasty legislation."
-      },
-      {
-        "card_number": 2,
-        "title": "Equal State Power in Senate",
-        "insight": "Every single U.S. state gets exactly two senators regardless of its physical size or total population. This brilliant historical compromise protected smaller states from being completely overshadowed.",
-        "key_takeaway": "Mental Model: Institutional design often reflects historical compromises rather than pure mathematical fairness."
-      },
-      {
-        "card_number": 3,
-        "title": "Staggered Terms Bring Stability",
-        "insight": "Senators serve long six-year terms that are staggered so only one-third of the Senate faces election every two years. This clever design ensures that the entire legislative body never turns over completely at once.",
-        "key_takeaway": "Takeaway: Staggered elections maintain institutional memory and prevent wild political pendulum swings."
-      }
-    ],
-    "quiz": {
-      "question": "How many voting members make up the United States Congress in total?",
-      "options": [
-        "435",
-        "535",
-        "635"
-      ],
-      "correct_index": 1,
-      "explanation": "Congress has a total of 535 voting members, which includes 100 senators and 435 representatives."
-    }
-  },
-  {
-    "wikipedia_page_id": 31557,
-    "published_date": "2026-12-25",
-    "article_title": "The Good, the Bad and the Ugly",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/The_Good%2C_the_Bad_and_the_Ugly",
-    "thumbnail_url": "https://upload.wikimedia.org/wikipedia/en/4/45/Good_the_bad_and_the_ugly_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know this legendary Western masterpiece was filmed on a tight budget in Spain, yet grossed a massive thirty-eight million dollars worldwide?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A Revolutionary Spaghetti Western",
-        "insight": "Directed by Sergio Leone, the film broke traditional Hollywood Western rules by embracing extreme close-ups, sweeping wide shots, and incredible moral ambiguity. Instead of clear-cut heroes, it introduced gritty anti-heroes operating in a brutal world during the American Civil War.",
-        "key_takeaway": "Takeaway: Breaking industry conventions often creates timeless cultural masterpieces."
-      },
-      {
-        "card_number": 2,
-        "title": "Unforgettable Music and Style",
-        "insight": "Ennio Morricone crafted one of the most iconic movie scores in cinema history, perfectly matching Leone's tension-filled visual pacing. The dramatic music and sweeping cinematography turned simple gunfights into epic operatic showdowns.",
-        "key_takeaway": "Mental Model: Exceptional sound design elevates a good story into an unforgettable experience."
-      },
-      {
-        "card_number": 3,
-        "title": "The Ultimate Mexican Standoff",
-        "insight": "The climax features a legendary three-way standoff at Sad Hill Cemetery, where shifting alliances finally collapse into pure survival. Blondie tricks both of his rivals, proving that wit and preparation beat raw firepower every single time.",
-        "key_takeaway": "Takeaway: Outsmarting your opponents always beats trying to overpower them."
-      }
-    ],
-    "quiz": {
-      "question": "What is the name of the composer who created the film's iconic musical score?",
-      "options": [
-        "Ennio Morricone",
-        "Hans Zimmer",
-        "John Williams"
-      ],
-      "correct_index": 0,
-      "explanation": "Ennio Morricone composed the legendary, genre-defining score that remains one of the most recognizable soundtracks in film history."
-    }
-  },
-  {
-    "wikipedia_page_id": 20394,
-    "published_date": "2026-12-25",
-    "article_title": "Tatmadaw",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/Tatmadaw",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Full_Emblem_of_the_Myanmar_Armed_Forces.svg/330px-Full_Emblem_of_the_Myanmar_Armed_Forces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "History & Culture",
-    "read_time_minutes": 1,
-    "hook": "Did you know that the word Tatmadaw literally translates to royal armed forces, even though Myanmar hasn't had a monarchy for over a century?",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "A State Within A State",
-        "insight": "The Tatmadaw is the combined military of Myanmar and has operated as an independent power since the country gained independence in 1948. Despite civilian governments occasionally winning democratic elections, the military has repeatedly staged coups to reclaim absolute control.",
-        "key_takeaway": "Mental Model: Institutional Capture occurs when a military branch places itself above the constitution it is sworn to protect."
-      },
-      {
-        "card_number": 2,
-        "title": "Origins Under British Rule",
-        "insight": "During British colonial rule, the British largely mistrusted the ethnic Burmese population and instead recruited minority groups like the Karens, Kachins, and Chins for their colonial military forces. It was only much later that indigenous Burmese troops began enlisting in significant numbers.",
-        "key_takeaway": "Takeaway: Colonial powers historically relied on divide and rule tactics by favoring ethnic minorities in security forces."
-      },
-      {
-        "card_number": 3,
-        "title": "Language And Public Resistance",
-        "insight": "Because the name Tatmadaw carries a flattering royal connotation, modern civilian protestors have rejected it entirely. Instead, citizens prefer the neutral term Sit-Tat, which simply means military without any positive spin.",
-        "key_takeaway": "Takeaway: Language matters in political conflict, and linguistic reclamation is a powerful form of peaceful protest."
-      }
-    ],
-    "quiz": {
-      "question": "What does the term Tatmadaw literally mean in the Burmese language?",
-      "options": [
-        "People's Defence",
-        "Royal Armed Forces",
-        "National Guardian"
-      ],
-      "correct_index": 1,
-      "explanation": "Although Burma has not been a monarchy since the British colonial era, the name Tatmadaw literally means Royal Armed Forces, though it is now often interpreted as Grand Army."
-    }
-  },
-  {
-    "wikipedia_page_id": 13443,
-    "published_date": "2026-12-25",
-    "article_title": "HTTP",
-    "wikipedia_url": "https://en.wikipedia.org/wiki/HTTP",
-    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/HTTP_logo.svg/330px-HTTP_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "category": "Science & Tech",
-    "read_time_minutes": 1,
-    "hook": "Every single time you load a webpage, an invisible digital handshake happens behind the scenes to fetch your content.",
-    "idea_cards": [
-      {
-        "card_number": 1,
-        "title": "The Request and Response Loop",
-        "insight": "HTTP acts like a digital waiter. Your browser is the customer placing an order, and the web server is the kitchen cooking up your requested web page.",
-        "key_takeaway": "Mental Model: Client-server architecture treats web browsing as a continuous exchange of questions and answers."
-      },
-      {
-        "card_number": 2,
-        "title": "Evolving for Speed and Scale",
-        "insight": "Early versions of HTTP opened a brand new connection for every single image and script on a page. Modern versions like HTTP/2 and HTTP/3 reuse connections and pack data tightly to make the internet lightning fast.",
-        "key_takeaway": "Takeaway: Protocol upgrades directly reduce latency and keep the web moving smoothly under heavy traffic."
-      },
-      {
-        "card_number": 3,
-        "title": "Switching to UDP with HTTP/3",
-        "insight": "While older protocols relied entirely on TCP for reliable data delivery, HTTP/3 shifts to QUIC over UDP. This clever shift solves network bottlenecks and keeps your connection stable even when signals drop.",
-        "key_takeaway": "Takeaway: Underlying transport layers dictate how resilient modern digital communications truly are."
-      }
-    ],
-    "quiz": {
-      "question": "What core model does HTTP use to communicate data between a browser and a server?",
-      "options": [
-        "Peer-to-peer file sharing",
-        "Request-response protocol",
-        "Continuous broadcast streaming"
-      ],
-      "correct_index": 1,
-      "explanation": "HTTP is designed as a request-response protocol where a client submits a request and the server returns a corresponding response."
+      "explanation": "Na h-Òganaich is Scottish Gaelic for 'the young ones', though it is also frequently translated as 'young blood'."
     }
   }
 ]
