@@ -74,3 +74,5 @@ body {
 .animate-pulse-subtle {
   animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
+
+.apple-hover{transition:transform .3s cubic-bezier(0,0,.5,1),box-shadow .3s cubic-bezier(0,0,.5,1)} @media(hover:hover) and (pointer:fine){.apple-hover:hover{transform:scale(1.01);box-shadow:0 16px 40px rgba(2,6,23,.55),0 0 0 1px rgba(34,211,238,.25),0 8px 32px rgba(139,92,246,.28)}} .apple-hover:focus-visible{transform:scale(1.01)} @media(prefers-reduced-motion:reduce){.apple-hover{transition:none}.apple-hover:hover{transform:none}}
