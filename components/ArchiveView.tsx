@@ -216,7 +216,7 @@ export function ArchiveView({
                       key={art.wikipedia_page_id}
                       type="button"
                       onClick={() => handleOpenEntry(art)}
-                      className={`text-left p-4 rounded-2xl bg-[#121322]/90 border border-white/10 ${theme.cardBorder} hover:bg-[#17192d] transition-all flex flex-col justify-between group`}
+                      className={`text-left p-4 rounded-2xl bg-[#121322]/90 border border-white/10 ${theme.cardBorder} hover:bg-[#17192d] apple-hover flex flex-col justify-between group`}
                     >
                       <div>
                         <div className="flex items-center justify-between gap-2 mb-2">
