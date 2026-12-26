@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 82672691,
+    "published_date": "2026-12-26",
+    "article_title": "Hail Mary (2026 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Can an ordinary school bus driver outrun a dark secret from his past when it threatens his brand new life?"
+  },
+  {
+    "wikipedia_page_id": 78443443,
+    "published_date": "2026-12-26",
+    "article_title": "HMT Night Hawk",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine spending Christmas Day 1914 dragging cables through freezing ocean water to catch hidden naval mines, only for your ship to vanish into the deep in just ten seconds."
+  },
+  {
+    "wikipedia_page_id": 78227883,
+    "published_date": "2026-12-26",
+    "article_title": "Jumanji: Open World",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a broken video game console spills jungle avatars and wild animals straight into a quiet neighborhood in demo mode?"
+  },
+  {
+    "wikipedia_page_id": 73267756,
+    "published_date": "2026-12-26",
+    "article_title": "Air Moana",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Ever wondered how a brand new airline breaks a decades-old island monopoly while battling court battles and financial rollercoasters?"
+  },
+  {
+    "wikipedia_page_id": 68781355,
+    "published_date": "2026-12-26",
+    "article_title": "Harry Potter (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Finding the new trio required sorting through a massive casting call of forty thousand actors before landing on the final stars."
+  },
+  {
+    "wikipedia_page_id": 62049120,
+    "published_date": "2026-12-26",
+    "article_title": "Assault Lily",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a major Japanese media franchise combines teenage girls, science-magic weapons, and terrifying monsters into a unique universe dubbed technical yuri?"
+  },
+  {
+    "wikipedia_page_id": 52057358,
+    "published_date": "2026-12-26",
+    "article_title": "Sayyid Abu al-Fadl Burqaʻi",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine reaching the highest ranks of a religious hierarchy only to spend the rest of your life writing books to completely destroy your own past work."
+  },
+  {
+    "wikipedia_page_id": 51021695,
+    "published_date": "2026-12-26",
+    "article_title": "Jake Paul",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "From Vine prankster to Disney star firing and finally blockbuster boxing promoter, Jake Paul turned internet notoriety into a multi-million-dollar combat sports empire."
+  },
+  {
+    "wikipedia_page_id": 50722540,
+    "published_date": "2026-12-26",
+    "article_title": "Cédric Doumbé",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know a former university psychology student traded lecture halls for the fighting ring to become a world-dominating champion?"
+  },
+  {
+    "wikipedia_page_id": 47419033,
+    "published_date": "2026-12-26",
+    "article_title": "Robert Eggers",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that modern technology disgusts a filmmaker so much he refuses to set any of his movies past the 1950s?"
+  },
+  {
+    "wikipedia_page_id": 46586171,
+    "published_date": "2026-12-26",
+    "article_title": "DeRay Mckesson",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "DeRay Mckesson traded his career as a school administrator for the front lines of the Black Lives Matter movement, eventually becoming one of the most recognizable modern civil rights activists."
+  },
+  {
+    "wikipedia_page_id": 27545900,
+    "published_date": "2026-12-26",
+    "article_title": "Sagina procumbens",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Could a tiny sidewalk weed once believed to ward off fairies and bind lovers forever quietly take over remote Antarctic islands?"
+  },
+  {
+    "wikipedia_page_id": 26343041,
+    "published_date": "2026-12-26",
+    "article_title": "Unser Mund sei voll Lachens, BWV 110",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know Johann Sebastian Bach once recycled his own orchestral dance music to illustrate holy laughter in a Christmas church service?"
+  },
+  {
+    "wikipedia_page_id": 25558793,
+    "published_date": "2026-12-26",
+    "article_title": "Northwest Airlines Flight 253",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine sitting on a crowded Christmas Day flight when the passenger next to you suddenly sets his own clothes on fire with explosives hidden in his underwear."
+  },
+  {
+    "wikipedia_page_id": 18437910,
+    "published_date": "2026-12-26",
+    "article_title": "John H. Dialogue",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a 19th-century master shipbuilder once helped reconstruct the legendary USS Constitution before his own shipyard was secretly swallowed up by a railroad company?"
+  },
+  {
+    "wikipedia_page_id": 9365142,
+    "published_date": "2026-12-26",
+    "article_title": "Tandridge",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a sleepy English village in Surrey holds a living tree that was already sprouting when the Roman Empire was collapsing?"
+  },
+  {
+    "wikipedia_page_id": 5778038,
+    "published_date": "2026-12-26",
+    "article_title": "Việt Nam Quốc Dân Đảng",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine forming a secret revolutionary party modeled after China's Kuomintang, only to launch a daring military mutiny that forever changed the trajectory of a nation."
+  },
+  {
+    "wikipedia_page_id": 5673838,
+    "published_date": "2026-12-26",
+    "article_title": "Civil War token",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "When the US government ran out of coins during the Civil War, everyday citizens simply started minting their own illegal money."
+  },
+  {
+    "wikipedia_page_id": 5100927,
+    "published_date": "2026-12-26",
+    "article_title": "Ahmed Abdul Qader",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine spending nearly thirteen years locked inside Guantanamo Bay without a trial, only to be suddenly relocated to Estonia as a refugee."
+  },
+  {
+    "wikipedia_page_id": 4062411,
+    "published_date": "2026-12-26",
+    "article_title": "RAF Grimsby",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a vital Second World War bomber station is now used for learner drivers and go-karting?"
+  },
+  {
+    "wikipedia_page_id": 3701905,
+    "published_date": "2026-12-26",
+    "article_title": "The Polar Express (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Tom Hanks didn't just star in The Polar Express; he practically ran the entire train by playing five different roles using cutting-edge motion capture technology."
+  },
+  {
+    "wikipedia_page_id": 2639709,
+    "published_date": "2026-12-26",
+    "article_title": "Astley, Shropshire",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you expect a tiny English village of under 500 people to casually hide a 13th-century church bell and a Greek temple?"
+  },
+  {
+    "wikipedia_page_id": 2388084,
+    "published_date": "2026-12-26",
+    "article_title": "John Heard (actor)",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "You probably know him as the frantic dad in Home Alone, but John Heard was actually a fiercely acclaimed theater titan who once got married for just six days."
+  },
+  {
+    "wikipedia_page_id": 1557022,
+    "published_date": "2026-12-26",
+    "article_title": "San Francisco Zoo",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know this coastal California landmark was once famous for pioneering bar-less animal exhibits and even hatching a bald eagle named after Stephen Colbert?"
+  },
+  {
+    "wikipedia_page_id": 1364467,
+    "published_date": "2026-12-26",
+    "article_title": "Dalit",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know the Sanskrit root of the word Dalit actually means broken, split, or scattered?"
+  },
+  {
+    "wikipedia_page_id": 1170144,
+    "published_date": "2026-12-26",
+    "article_title": "Russell Hoult",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a Premier League goalkeeper who saved crucial penalty kicks and achieved promotion glory later spent his post-football career delivering mail as a Royal Mail postman?"
+  },
+  {
+    "wikipedia_page_id": 1026150,
+    "published_date": "2026-12-26",
+    "article_title": "Scott Caan",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before he was dodging explosions in Hollywood blockbusters, Scott Caan was dropping rap verses as Mad Skillz in a signed hip-hop duo."
+  },
+  {
+    "wikipedia_page_id": 930692,
+    "published_date": "2026-12-26",
+    "article_title": "Romanian revolution",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine a dictator being overthrown, tried, and executed on live television all within the span of a single Christmas week."
+  },
+  {
+    "wikipedia_page_id": 877570,
+    "published_date": "2026-12-26",
+    "article_title": "Jacob S. Coxey Sr.",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine marching hundreds of unemployed workers all the way to Washington, D.C., just to demand that Congress print money to build better roads."
+  },
+  {
+    "wikipedia_page_id": 646888,
+    "published_date": "2026-12-26",
+    "article_title": "Longford",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the Irish town of Longford got its name from an old fortress, and its stunning cathedral once survived a devastating Christmas Day fire?"
+  },
+  {
+    "wikipedia_page_id": 436753,
+    "published_date": "2026-12-26",
+    "article_title": "Catherine O'Hara",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know comedy icon Catherine O'Hara once quit Saturday Night Live without airing a single episode just because she hated living in New York City?"
+  },
+  {
+    "wikipedia_page_id": 394710,
+    "published_date": "2026-12-26",
+    "article_title": "Induced demand",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Why does adding more lanes to a crowded highway almost always result in even worse traffic?"
+  },
+  {
+    "wikipedia_page_id": 370064,
+    "published_date": "2026-12-26",
+    "article_title": "Love Actually",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know Hugh Grant considered his iconic dancing scene as the British Prime Minister to be absolute hell to film?"
+  },
+  {
+    "wikipedia_page_id": 358659,
+    "published_date": "2026-12-26",
+    "article_title": "De-Loused in the Comatorium",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a rock band channels a real-life friend's tragic overdose into a mind-bending sci-fi concept album?"
+  },
+  {
+    "wikipedia_page_id": 229917,
+    "published_date": "2026-12-26",
+    "article_title": "Tupolev Tu-154",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know this roaring Soviet trijet was built tough enough to land on gravel airfields in the freezing Arctic wilderness?"
+  },
+  {
+    "wikipedia_page_id": 216072,
+    "published_date": "2026-12-26",
+    "article_title": "Home Alone",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Warner Bros. completely shut down production on Home Alone just days before filming because the budget crept slightly over their limit, only for 20th Century Fox to swoop in and make nearly half a billion dollars."
+  },
+  {
+    "wikipedia_page_id": 127738,
+    "published_date": "2026-12-26",
+    "article_title": "Rutherford College, North Carolina",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine living in a town named after a college that hasn't existed for nearly a century!"
+  },
+  {
+    "wikipedia_page_id": 97646,
+    "published_date": "2026-12-26",
+    "article_title": "Die Hard",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that Hollywood thought casting Bruce Willis in an action movie was a terrible investment before it became a legendary blockbuster?"
+  },
+  {
+    "wikipedia_page_id": 64673,
+    "published_date": "2026-12-26",
+    "article_title": "Bruce Willis",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Hollywood action legend Bruce Willis originally discovered acting as a teenager because it miraculously cured his childhood stutter?"
+  },
+  {
+    "wikipedia_page_id": 60164,
+    "published_date": "2026-12-26",
+    "article_title": "It's a Wonderful Life",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that one of the most beloved Christmas movies of all time was actually a massive box office failure when it first hit theaters in 1946?"
+  },
+  {
+    "wikipedia_page_id": 44849,
+    "published_date": "2026-12-26",
+    "article_title": "Brad Pitt",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before becoming a global icon, Brad Pitt dropped out of college just two weeks shy of graduating and drove straight to Hollywood to chase his cinematic dreams."
+  },
+  {
+    "wikipedia_page_id": 39879,
+    "published_date": "2026-12-26",
+    "article_title": "Alan Rickman",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that one of the most iconic villains in Hollywood history almost turned down his breakout movie role because he thought action films were beneath him?"
+  },
+  {
+    "wikipedia_page_id": 32817,
+    "published_date": "2026-12-26",
+    "article_title": "Vladimir Putin",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Before becoming the longest-serving Russian leader since Joseph Stalin, Vladimir Putin spent 16 years working as a KGB intelligence officer."
+  },
+  {
+    "wikipedia_page_id": 30034,
+    "published_date": "2026-12-26",
+    "article_title": "Tim Berners-Lee",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know the creator of the World Wide Web admitted that the double slashes in web addresses were completely unnecessary?"
+  },
+  {
+    "wikipedia_page_id": 21836,
+    "published_date": "2026-12-26",
+    "article_title": "North Pole",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Did you know that at the North Pole, every single direction you look points straight south?"
+  },
+  {
+    "wikipedia_page_id": 20979,
+    "published_date": "2026-12-26",
+    "article_title": "Mikhail Gorbachev",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine accidentally destroying the world's largest superpower simply by trying to fix it."
+  },
+  {
+    "wikipedia_page_id": 16273,
+    "published_date": "2026-12-26",
+    "article_title": "James Stewart",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before he became a Hollywood legend, Jimmy Stewart was a real-life bomber pilot who rose to the rank of brigadier general in the United States Air Force."
+  },
+  {
+    "wikipedia_page_id": 15043,
+    "published_date": "2026-12-26",
+    "article_title": "International Space Station",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the International Space Station loops around our entire planet 15.5 times every single day, traveling at a mind-blowing 17,500 miles per hour?"
+  },
+  {
+    "wikipedia_page_id": 6237,
+    "published_date": "2026-12-26",
+    "article_title": "Christmas",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that December 25 was chosen for Christmas partly because it coincided with an ancient Roman festival celebrating the birth of the invincible sun?"
+  },
+  {
+    "wikipedia_page_id": 4010,
+    "published_date": "2026-12-26",
+    "article_title": "Bing Crosby",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Long before streaming and digital editing, Bing Crosby single-handedly invented the modern entertainment industry and once beat out the Pope to be named the most admired man alive."
+  },
+  {
     "wikipedia_page_id": 83943146,
     "published_date": "2026-12-25",
     "article_title": "Takurō Matsunaga",
