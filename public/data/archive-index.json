@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 79067669,
+    "published_date": "2026-12-28",
+    "article_title": "John Threadgill",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you believe a teenage Confederate soldier, prisoner of war, and frontier doctor would later help outlaw political bribery in the American West?"
+  },
+  {
+    "wikipedia_page_id": 74256882,
+    "published_date": "2026-12-28",
+    "article_title": "Eileen Niedfield",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine dropping out of college to become a nun, only to graduate as the top medical student in the United States and spend decades performing life-saving surgeries in remote regions."
+  },
+  {
+    "wikipedia_page_id": 71702380,
+    "published_date": "2026-12-28",
+    "article_title": "Vecihi K-VI",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine building an entire airplane by hand, taking it for a spin without permission, and getting thrown in jail as your reward."
+  },
+  {
+    "wikipedia_page_id": 68739089,
+    "published_date": "2026-12-28",
+    "article_title": "Jaxon Smith-Njigba",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "What started as a firefighter dad putting his kids through 6 a.m. workouts just to tire them out accidentally birthed an NFL Offensive Player of the Year and Super Bowl champion."
+  },
+  {
+    "wikipedia_page_id": 59651886,
+    "published_date": "2026-12-28",
+    "article_title": "Louisiana French",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Louisiana French is a vibrant linguistic mashup shaped by French settlers, Spanish rule, Native American tribes, and West African influences?"
+  },
+  {
+    "wikipedia_page_id": 57372012,
+    "published_date": "2026-12-28",
+    "article_title": "Ipana griseata",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "How does a native New Zealand caterpillar dodge hungry birds? By disguising its body as a convincing fake twig on parasitic mistletoe!"
+  },
+  {
+    "wikipedia_page_id": 57267355,
+    "published_date": "2026-12-28",
+    "article_title": "Zaire Franklin",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "How does a seventh-round draft pick transform into an elite team captain and one of the most prolific tacklers in NFL history?"
+  },
+  {
+    "wikipedia_page_id": 53087452,
+    "published_date": "2026-12-28",
+    "article_title": "Vinko Vrbanić",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine working in construction and fighting in a war, only to become a celebrated voice of gritty, unromanticized village life."
+  },
+  {
+    "wikipedia_page_id": 44872249,
+    "published_date": "2026-12-28",
+    "article_title": "Guardia alla Frontiera",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine building a massive wall of one thousand underground bunkers to protect your borders, only to use obsolete tanks as stationary flower pots."
+  },
+  {
+    "wikipedia_page_id": 44744988,
+    "published_date": "2026-12-28",
+    "article_title": "Laura Glauser",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that French handball star Laura Glauser won a European championship final with a mind-blowing save percentage above 50%?"
+  },
+  {
+    "wikipedia_page_id": 44259884,
+    "published_date": "2026-12-28",
+    "article_title": "Arnold Williams (cricketer)",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you play through a painful elbow injury to lead your national cricket team to a historic victory against elite international bowlers?"
+  },
+  {
+    "wikipedia_page_id": 27453399,
+    "published_date": "2026-12-28",
+    "article_title": "The Ghost and the Guest",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine spending your honeymoon in a rundown house with a corpse in a coffin, only to find out it is not even the right property."
+  },
+  {
+    "wikipedia_page_id": 23243428,
+    "published_date": "2026-12-28",
+    "article_title": "Sanctuary season 1",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know this hit sci-fi show completely revolutionized television by shooting almost entirely in front of green screens using brand-new digital cameras?"
+  },
+  {
+    "wikipedia_page_id": 23215553,
+    "published_date": "2026-12-28",
+    "article_title": "2009 Iranian presidential election protests",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "When a disputed election sparked massive street protests in 2009, everyday citizens used Twitter to broadcast a revolution to the entire world."
+  },
+  {
+    "wikipedia_page_id": 22175811,
+    "published_date": "2026-12-28",
+    "article_title": "Gaetano Fichera",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine entering university at age 16, escaping a Nazi prison camp during wartime, and going on to help purchase Italy's very first computer."
+  },
+  {
+    "wikipedia_page_id": 21777191,
+    "published_date": "2026-12-28",
+    "article_title": "Deadalive",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a decomposing television character rising from the dead in The X-Files was deliberately designed to trick fans into thinking the lead actor had quit forever?"
+  },
+  {
+    "wikipedia_page_id": 20949908,
+    "published_date": "2026-12-28",
+    "article_title": "Johnny Flynn",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that multi-talented artist Johnny Flynn survived a dog attack as a toddler, went on to play both David Bowie and Albert Einstein, and leads a successful folk band?"
+  },
+  {
+    "wikipedia_page_id": 19721214,
+    "published_date": "2026-12-28",
+    "article_title": "Quince cheese",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the word marmalade actually comes from the Portuguese word for quince paste, meaning the original marmalade didn't contain any oranges at all?"
+  },
+  {
+    "wikipedia_page_id": 17670854,
+    "published_date": "2026-12-28",
+    "article_title": "Boeing 737 Next Generation",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a competitor's flashy new plane forced Boeing to completely reinvent one of the best-selling commercial jets in history?"
+  },
+  {
+    "wikipedia_page_id": 16210714,
+    "published_date": "2026-12-28",
+    "article_title": "Karim Ansarifard",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Discovered purely by chance in his hometown by his own football idol, this Iranian starlet was once named alongside Javier Hernandez as one of the best young talents in world football."
+  },
+  {
+    "wikipedia_page_id": 11402229,
+    "published_date": "2026-12-28",
+    "article_title": "Aaron Taylor-Johnson",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know this Hollywood action star started his career on stage playing Macduff's son at just nine years old?"
+  },
+  {
+    "wikipedia_page_id": 11329144,
+    "published_date": "2026-12-28",
+    "article_title": "Michele Scarponi",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Known for his infectious smile and fierce loyalty, Italian cycling champion Michele Scarponi won a Giro d'Italia title through a rival's disqualification while leaving an unforgettable legacy in the sport."
+  },
+  {
+    "wikipedia_page_id": 9730747,
+    "published_date": "2026-12-28",
+    "article_title": "Betfred",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "A single winning bet on England in the 1966 World Cup accidentally birthed one of the UK's biggest betting empires."
+  },
+  {
+    "wikipedia_page_id": 7133551,
+    "published_date": "2026-12-28",
+    "article_title": "Polyarnye Zori",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Imagine living in a town whose name literally translates to polar dawns, built purely because a massive nuclear power plant needed workers."
+  },
+  {
+    "wikipedia_page_id": 6840008,
+    "published_date": "2026-12-28",
+    "article_title": "Leonas Bistras",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine rising to become your country's Prime Minister, only to spend your later years surviving in poverty and obscurity after clashing with totalitarian regimes."
+  },
+  {
+    "wikipedia_page_id": 5903906,
+    "published_date": "2026-12-28",
+    "article_title": "Second VA-65 (U.S. Navy)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine spending 246 days straight at sea with only a single five-day port visit to break the monotony."
+  },
+  {
+    "wikipedia_page_id": 4652475,
+    "published_date": "2026-12-28",
+    "article_title": "1939 Erzincan earthquake",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know a single massive earthquake in 1939 triggered a domino effect of violent tremors that marched steadily across an entire country for decades?"
+  },
+  {
+    "wikipedia_page_id": 4186974,
+    "published_date": "2026-12-28",
+    "article_title": "Katherine Parkinson",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before winning BAFTAs and starring in hit comedies, Oxford classics graduate Katherine Parkinson seriously applied to become an MI5 spy and once met her future husband when he played a dog in a workshop."
+  },
+  {
+    "wikipedia_page_id": 3913684,
+    "published_date": "2026-12-28",
+    "article_title": "Bolgar, Spassky District, Republic of Tatarstan",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine an entire town forced to pack up and relocate closer to its medieval roots just to survive a massive reservoir project."
+  },
+  {
+    "wikipedia_page_id": 2599461,
+    "published_date": "2026-12-28",
+    "article_title": "Puzzle Bobble 3",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Puzzle Bobble 3 completely ditched its classic mechanical ceiling press for floating nodes that completely changed how bubbles dropped?"
+  },
+  {
+    "wikipedia_page_id": 1696008,
+    "published_date": "2026-12-28",
+    "article_title": "Beautiful (Christina Aguilera song)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that one of the most iconic pop anthems of all time is actually just an unpolished voice memo?"
+  },
+  {
+    "wikipedia_page_id": 592100,
+    "published_date": "2026-12-28",
+    "article_title": "Wong Kei-ying",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know this legendary martial artist funded his family by combining street acrobatics with a herbal medicine shop?"
+  },
+  {
+    "wikipedia_page_id": 240940,
+    "published_date": "2026-12-28",
+    "article_title": "LeBron James",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that LeBron James was already gracing national magazine covers and selling out college arenas as a high school junior?"
+  },
+  {
+    "wikipedia_page_id": 236104,
+    "published_date": "2026-12-28",
+    "article_title": "Imperial Japanese Navy",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that after two centuries of total isolation, Japan transformed its navy from wooden feudal ships into the third-largest naval force on Earth in just a few decades?"
+  },
+  {
+    "wikipedia_page_id": 206646,
+    "published_date": "2026-12-28",
+    "article_title": "Zakk Wylde",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that heavy metal icon Zakk Wylde once practiced guitar so relentlessly between school sessions that he would be completely exhausted in class the next day?"
+  },
+  {
+    "wikipedia_page_id": 201528,
+    "published_date": "2026-12-28",
+    "article_title": "Romani music",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the roots of Spanish flamenco and legendary jazz guitar trace back to the ancient migration of Romani musicians from India?"
+  },
+  {
+    "wikipedia_page_id": 193737,
+    "published_date": "2026-12-28",
+    "article_title": "Benazir Bhutto",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "How did a young woman who studied at Harvard and Oxford become the first female prime minister of a Muslim-majority nation, only to face imprisonment, exile, and a tragic assassination?"
+  },
+  {
+    "wikipedia_page_id": 170810,
+    "published_date": "2026-12-28",
+    "article_title": "Radio City Music Hall",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Radio City Music Hall was originally supposed to be a grand opera house before the Great Depression crushed those plans and turned it into the ultimate movie palace?"
+  },
+  {
+    "wikipedia_page_id": 160313,
+    "published_date": "2026-12-28",
+    "article_title": "Primatology",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that primatology officially groups humans right alongside lemurs, monkeys, and apes in the exact same taxonomic order?"
+  },
+  {
+    "wikipedia_page_id": 149243,
+    "published_date": "2026-12-28",
+    "article_title": "Emma Watson",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before becoming a global icon and UN ambassador, Emma Watson landed her legendary role as Hermione Granger after eight intense auditions despite having zero professional film experience."
+  },
+  {
+    "wikipedia_page_id": 112813,
+    "published_date": "2026-12-28",
+    "article_title": "Greene, Iowa",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know this peaceful Iowa town literally picked up and moved three miles just to chase the railroad tracks?"
+  },
+  {
+    "wikipedia_page_id": 98630,
+    "published_date": "2026-12-28",
+    "article_title": "President of South Korea",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Did you know that every single living former president of South Korea has faced prison time or scandal after leaving office?"
+  },
+  {
+    "wikipedia_page_id": 78239,
+    "published_date": "2026-12-28",
+    "article_title": "Julie Andrews",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before she was Hollywood royalty singing on Alpine mountaintops, young Julie Andrews possessed a voice so pure and high that dogs would literally come running from miles around."
+  },
+  {
+    "wikipedia_page_id": 63779,
+    "published_date": "2026-12-28",
+    "article_title": "Loyalist Volunteer Force",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a paramilitary commander breaks a ceasefire to wage his own violent holy war?"
+  },
+  {
+    "wikipedia_page_id": 48827,
+    "published_date": "2026-12-28",
+    "article_title": "Wittenberg",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a single dramatic protest in a sleepy German town accidentally spawned a massive global religious revolution?"
+  },
+  {
+    "wikipedia_page_id": 43451,
+    "published_date": "2026-12-28",
+    "article_title": "New Netherland",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that New York City's very first non-native resident was actually a free Black merchant and fur trader named Juan Rodriguez?"
+  },
+  {
+    "wikipedia_page_id": 17422,
+    "published_date": "2026-12-28",
+    "article_title": "Kwanzaa",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Kwanzaa was purposefully given seven letters in its name just to match its seven core principles?"
+  },
+  {
+    "wikipedia_page_id": 16027,
+    "published_date": "2026-12-28",
+    "article_title": "J. K. Rowling",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that J. K. Rowling’s publishers used initials instead of her first name because they were terrified young boys wouldn't want to read a book written by a woman?"
+  },
+  {
+    "wikipedia_page_id": 13942,
+    "published_date": "2026-12-28",
+    "article_title": "HMS Beagle",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the famous ship carrying Charles Darwin was originally considered a dangerous coffin brig prone to sinking?"
+  },
+  {
+    "wikipedia_page_id": 4681,
+    "published_date": "2026-12-28",
+    "article_title": "Boxing Day",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Ever wonder why the day after Christmas is named after cardboard boxes, even though it has nothing to do with prizefighting?"
+  },
+  {
     "wikipedia_page_id": 81321262,
     "published_date": "2026-12-27",
     "article_title": "Ghanshyamsinhji Ajitsinhji",
