@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 85146488,
+    "published_date": "2026-12-30",
+    "article_title": "2026 United States attack on Cuba",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "In late 2026, the United States launched its most direct military strike on Cuba since 1961, despite over 60% of Americans opposing the action."
+  },
+  {
+    "wikipedia_page_id": 84584468,
+    "published_date": "2026-12-30",
+    "article_title": "Radomir Saičić",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Can a university chemistry professor who survived a severe lab explosion as a teenager accidentally become the president-elect of his country?"
+  },
+  {
+    "wikipedia_page_id": 79642258,
+    "published_date": "2026-12-30",
+    "article_title": "The Hand That Signed the Paper",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine winning your country's highest literary prize for a heart-wrenching novel about your Ukrainian roots, only to be exposed as an English fake who made the whole identity up."
+  },
+  {
+    "wikipedia_page_id": 78748114,
+    "published_date": "2026-12-30",
+    "article_title": "Jeju Air Flight 2216",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine surviving a catastrophic plane crash simply because you were seated in the tail section that miraculously snapped off and detached from the fuselage."
+  },
+  {
+    "wikipedia_page_id": 75695940,
+    "published_date": "2026-12-30",
+    "article_title": "Lebanon–Libya relations",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when the mysterious disappearance of a single religious leader in 1978 freezes diplomatic ties for nearly half a century?"
+  },
+  {
+    "wikipedia_page_id": 63205387,
+    "published_date": "2026-12-30",
+    "article_title": "Lisa Emelia Svensson",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "How did a high-ranking Swedish diplomat dedicated to global sustainability find her career entangled in leaked files years later?"
+  },
+  {
+    "wikipedia_page_id": 51129387,
+    "published_date": "2026-12-30",
+    "article_title": "Lords of Black",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine being an underground metal band singer and suddenly getting picked by rock royalty Ritchie Blackmore to front the revival of Rainbow."
+  },
+  {
+    "wikipedia_page_id": 49969378,
+    "published_date": "2026-12-30",
+    "article_title": "Goliath (TV series)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a washed-up, heavy-drinking lawyer living in a cheap motel takes on unstoppable corporate giants?"
+  },
+  {
+    "wikipedia_page_id": 47605246,
+    "published_date": "2026-12-30",
+    "article_title": "Francis Spear",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you spend your wartime nights dodging bombs as a firefighter, only to spend your days rescuing priceless cathedral stained glass from destruction?"
+  },
+  {
+    "wikipedia_page_id": 47312022,
+    "published_date": "2026-12-30",
+    "article_title": "Amir Tataloo",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine building a cult following of millions from Iran's music underground, setting global social media records, and ultimately facing a death sentence after returning from exile."
+  },
+  {
+    "wikipedia_page_id": 41176160,
+    "published_date": "2026-12-30",
+    "article_title": "Jarman Impey",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "From locking down the league's toughest small forwards to achieving career-best All-Australian status, Jarman Impey's inspiring AFL journey was tragically cut short at the peak of his powers."
+  },
+  {
+    "wikipedia_page_id": 39242908,
+    "published_date": "2026-12-30",
+    "article_title": "1975 LaGuardia Airport bombing",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "In December 1975, a massive locker bomb devastated NYC's LaGuardia Airport, sparking the largest investigation in NYPD history—yet to this day, no one was ever charged."
+  },
+  {
+    "wikipedia_page_id": 38630938,
+    "published_date": "2026-12-30",
+    "article_title": "Miguel Díaz-Canel",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "After nearly six decades of continuous rule by the Castro family, an electrical engineer named Miguel Díaz-Canel became the first non-Castro leader of modern Cuba."
+  },
+  {
+    "wikipedia_page_id": 35746531,
+    "published_date": "2026-12-30",
+    "article_title": "John Lessard",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "At sixteen, John Lessard was offered a dream scholarship with modern music legend Arnold Schoenberg—only to reject it because he found the sound repulsive."
+  },
+  {
+    "wikipedia_page_id": 32820695,
+    "published_date": "2026-12-30",
+    "article_title": "Ignaz von Sonnleithner",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know a single Viennese lawyer was close personal friends with both Beethoven and Schubert while hosting the ultimate musical salon of the 19th century?"
+  },
+  {
+    "wikipedia_page_id": 28389666,
+    "published_date": "2026-12-30",
+    "article_title": "Aleppo vilayet",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a single canal opening in 1869 completely derailed the economy of a major imperial powerhouse second only to Constantinople?"
+  },
+  {
+    "wikipedia_page_id": 22743118,
+    "published_date": "2026-12-30",
+    "article_title": "K. Jayakumar",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine running an entire state government by day while writing hit cinema lyrics and hosting solo art exhibitions by night."
+  },
+  {
+    "wikipedia_page_id": 22326684,
+    "published_date": "2026-12-30",
+    "article_title": "Triplemanía III-B",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you risk your identity and dignity by wagering your wrestling mask in an ultimate showdown?"
+  },
+  {
+    "wikipedia_page_id": 16924666,
+    "published_date": "2026-12-30",
+    "article_title": "Wojciech Młynarski",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Wojciech Młynarski illuminates how polish writer, singer, translator and director reshaped our understanding of nature & space."
+  },
+  {
+    "wikipedia_page_id": 13623554,
+    "published_date": "2026-12-30",
+    "article_title": "Che Guevara",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before becoming the ultimate global symbol of rebellion, Che Guevara was an asthmatic medical student who loved rugby and embarked on radical motorcycle road trips across South America."
+  },
+  {
+    "wikipedia_page_id": 8039019,
+    "published_date": "2026-12-30",
+    "article_title": "KODM",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you believe a local radio station handed over its entire album collection to a rival just to survive an angry mob of rock fans?"
+  },
+  {
+    "wikipedia_page_id": 6913293,
+    "published_date": "2026-12-30",
+    "article_title": "2006 Oakland Raiders season",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "How did an NFL franchise hire an offensive coordinator straight off a dude ranch and stumble into one of the worst scoring seasons in modern football history?"
+  },
+  {
+    "wikipedia_page_id": 5502549,
+    "published_date": "2026-12-30",
+    "article_title": "Marco Rubio",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Marco Rubio went from wearing leg braces as a child in Miami to holding two of the most powerful national security roles in America at the exact same time."
+  },
+  {
+    "wikipedia_page_id": 3276027,
+    "published_date": "2026-12-30",
+    "article_title": "Cathedral of Saint Augustine (Kalamazoo, Michigan)",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Cathedral of Saint Augustine (Kalamazoo, Michigan) illuminates how church in michigan, united states reshaped our understanding of biography."
+  },
+  {
+    "wikipedia_page_id": 2575901,
+    "published_date": "2026-12-30",
+    "article_title": "Houghton Mill",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a medieval mill's quest for more water power caused an entire village to flood and sparked a legendary community revolt?"
+  },
+  {
+    "wikipedia_page_id": 1979975,
+    "published_date": "2026-12-30",
+    "article_title": "Raging Grannies",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you suspect a choir of grandmothers wearing outrageous hats of being a national security threat?"
+  },
+  {
+    "wikipedia_page_id": 1951095,
+    "published_date": "2026-12-30",
+    "article_title": "Barbacoa",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the word barbacoa actually meant a raised wooden bed or storage rack long before it ever described a hole in the ground full of slow-roasted meat?"
+  },
+  {
+    "wikipedia_page_id": 1707087,
+    "published_date": "2026-12-30",
+    "article_title": "Garth Williams",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before drawing the definitive pictures for Charlotte's Web and Stuart Little, Garth Williams survived a horrific bomb blast in London during World War II and nearly became a full-time architect."
+  },
+  {
+    "wikipedia_page_id": 1617538,
+    "published_date": "2026-12-30",
+    "article_title": "Barbara Mandrell",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before she was a country music superstar winning consecutive Entertainer of the Year awards, a teenage Barbara Mandrell was touring with legends like Johnny Cash and sharing hotel rooms with Patsy Cline."
+  },
+  {
+    "wikipedia_page_id": 1469432,
+    "published_date": "2026-12-30",
+    "article_title": "Sioux Wars",
+    "category": "History & Culture",
+    "read_time_minutes": 2,
+    "hook": "Did you know that the largest official mass execution in U.S. history took place in 1862, when 38 Dakota warriors were hanged simultaneously on a single gallows?"
+  },
+  {
+    "wikipedia_page_id": 1121527,
+    "published_date": "2026-12-30",
+    "article_title": "Ashtabula River railroad disaster",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "When a railway president personally designed an experimental iron bridge against the desperate warnings of his own engineers, it resulted in one of the deadliest train wrecks in American history."
+  },
+  {
+    "wikipedia_page_id": 1051659,
+    "published_date": "2026-12-30",
+    "article_title": "Rollerball (2002 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a major Hollywood remake was so heavily altered after disastrous test screenings that it lost its original R-rated vision and became a legendary box office bomb?"
+  },
+  {
+    "wikipedia_page_id": 651979,
+    "published_date": "2026-12-30",
+    "article_title": "Gerard Gallant",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Long before leading expansion teams to historic victories, Gerard Gallant earned his iconic nickname by sweeping arena stands just to get extra ice time."
+  },
+  {
+    "wikipedia_page_id": 623439,
+    "published_date": "2026-12-30",
+    "article_title": "Sheikh Hasina",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "How did the daughter of Bangladesh's founding father go from escaping a bloody family massacre to becoming the world's longest-serving female head of state, only to be ousted by a student-led revolt?"
+  },
+  {
+    "wikipedia_page_id": 469887,
+    "published_date": "2026-12-30",
+    "article_title": "David Foster",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine having your absolute pitch discovered at age three, only to go on and shape the soundscape of pop music for five consecutive decades."
+  },
+  {
+    "wikipedia_page_id": 410270,
+    "published_date": "2026-12-30",
+    "article_title": "Prime Minister of Algeria",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Algeria's prime minister can either be a prime minister or a head of government depending entirely on which political party controls parliament?"
+  },
+  {
+    "wikipedia_page_id": 383256,
+    "published_date": "2026-12-30",
+    "article_title": "French Navy",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that France operates the only nuclear-powered aircraft carrier outside of the United States?"
+  },
+  {
+    "wikipedia_page_id": 344124,
+    "published_date": "2026-12-30",
+    "article_title": "Andy Garcia",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know a severe illness in high school accidentally pushed Andy Garcia into becoming one of Hollywood's most iconic actors?"
+  },
+  {
+    "wikipedia_page_id": 233102,
+    "published_date": "2026-12-30",
+    "article_title": "Northern Expedition",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "How did a young military commander unite a fractured China dominated by ruthless warlords in just two years?"
+  },
+  {
+    "wikipedia_page_id": 221749,
+    "published_date": "2026-12-30",
+    "article_title": "Raúl Castro",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Long before he led a nation, Raúl Castro helped spark a revolution by kidnapping dozens of Americans to force a military ceasefire."
+  },
+  {
+    "wikipedia_page_id": 184511,
+    "published_date": "2026-12-30",
+    "article_title": "Bay of Pigs Invasion",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a secret CIA paramilitary force lands on a foreign beach expecting massive support, only to be completely abandoned by its own president?"
+  },
+  {
+    "wikipedia_page_id": 174956,
+    "published_date": "2026-12-30",
+    "article_title": "Ossuary",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "When burial space runs out, societies don't stop burying people—they recycle the graves and turn skeletons into stunning, bone-lined art."
+  },
+  {
+    "wikipedia_page_id": 108892,
+    "published_date": "2026-12-30",
+    "article_title": "Hartly, Delaware",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Imagine living in a town so small that the entire local government completely collapsed just because everyone got too tired to run for office."
+  },
+  {
+    "wikipedia_page_id": 100691,
+    "published_date": "2026-12-30",
+    "article_title": "Paul Anka",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that teen idol Paul Anka wrote Frank Sinatra's legendary anthem 'My Way' and co-wrote massive hits with Michael Jackson decades later?"
+  },
+  {
+    "wikipedia_page_id": 38301,
+    "published_date": "2026-12-30",
+    "article_title": "Fidel Castro",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Fidel Castro survived over six hundred assassination plots, some involving exploding cigars and poisoned wetsuits, while leading Cuba for nearly fifty years?"
+  },
+  {
+    "wikipedia_page_id": 34059,
+    "published_date": "2026-12-30",
+    "article_title": "War of 1812",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know the most famous American victory of the War of 1812 actually happened after the war had already officially ended?"
+  },
+  {
+    "wikipedia_page_id": 25523,
+    "published_date": "2026-12-30",
+    "article_title": "Richard Feynman",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that one of history's greatest theoretical physicists once refused to join Mensa because he thought his IQ was too low?"
+  },
+  {
+    "wikipedia_page_id": 25457,
+    "published_date": "2026-12-30",
+    "article_title": "Republic of Texas",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Before it became a U.S. state, Texas spent nearly a decade as an independent country that Mexico refused to acknowledge as legitimate."
+  },
+  {
+    "wikipedia_page_id": 8351,
+    "published_date": "2026-12-30",
+    "article_title": "David Mamet",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Before crafting iconic, fast-talking Hollywood classics, Pulitzer-winner David Mamet honed his razor-sharp instincts while working as a cab driver and busboy in Chicago."
+  },
+  {
+    "wikipedia_page_id": 6176,
+    "published_date": "2026-12-30",
+    "article_title": "Cecil B. DeMille",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Hollywood's founding father Cecil B. DeMille once changed the spelling of his last name simply because he thought it would look better on a movie theater marquee?"
+  },
+  {
     "wikipedia_page_id": 83854413,
     "published_date": "2026-12-29",
     "article_title": "Bigg Boss Kannada season 13",
