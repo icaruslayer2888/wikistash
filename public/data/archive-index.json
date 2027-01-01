@@ -1,5 +1,405 @@
 [
   {
+    "wikipedia_page_id": 80169322,
+    "published_date": "2027-01-01",
+    "article_title": "Atsuyuki Okabe",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Ever wonder how computers map out the world around us, from the layout of cities to the spread of global ideas?"
+  },
+  {
+    "wikipedia_page_id": 77777299,
+    "published_date": "2027-01-01",
+    "article_title": "Battle of Maglaj (1878)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Who knew that a bloody 19th-century military ambush could permanently alter everyday slang?"
+  },
+  {
+    "wikipedia_page_id": 76368791,
+    "published_date": "2027-01-01",
+    "article_title": "Cam Crabtree",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that a rising darts champion was born the exact same year his father won a major comedy award?"
+  },
+  {
+    "wikipedia_page_id": 75959546,
+    "published_date": "2027-01-01",
+    "article_title": "Diógenes (footballer, born 2001)",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine fighting through years of being the backup goalkeeper at a legendary club, finally making it to the starting lineup, only for tragedy to strike just as your career takes off."
+  },
+  {
+    "wikipedia_page_id": 75806942,
+    "published_date": "2027-01-01",
+    "article_title": "Alexandr Wang",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "At just 24 years old, this college dropout became the world's youngest self-made billionaire by teaching artificial intelligence how to see."
+  },
+  {
+    "wikipedia_page_id": 75245412,
+    "published_date": "2027-01-01",
+    "article_title": "Peng Daxun",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine being an accidental revolutionary who just wanted to read history books, only to end up commanding one of Myanmar's most powerful rebel armies."
+  },
+  {
+    "wikipedia_page_id": 70700137,
+    "published_date": "2027-01-01",
+    "article_title": "David Watson (British Army officer)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a military mapping project sparked by a rebellion ultimately laid the foundation for modern geographic surveys?"
+  },
+  {
+    "wikipedia_page_id": 67871717,
+    "published_date": "2027-01-01",
+    "article_title": "Mamitha Baiju",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Imagine accidentally getting a completely different first name on your official birth certificate and just rolling with it for the rest of your life."
+  },
+  {
+    "wikipedia_page_id": 66837294,
+    "published_date": "2027-01-01",
+    "article_title": "El Cholo Spanish Cafe",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you believe that one historic Los Angeles diner is single-handedly responsible for bringing the very first burrito and plate of nachos to US restaurant menus?"
+  },
+  {
+    "wikipedia_page_id": 63287451,
+    "published_date": "2027-01-01",
+    "article_title": "Wells and Wellington affair",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Imagine a college freshman hijacking an academic journal to rename an entire continent's reptiles overnight, completely bypassing peer review."
+  },
+  {
+    "wikipedia_page_id": 61858888,
+    "published_date": "2027-01-01",
+    "article_title": "Just a Stone's Throw Away",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine releasing a debut album backed by members of both Little Feat and Earth, Wind & Fire, only for it to become a hidden cult classic instead of a massive blockbuster."
+  },
+  {
+    "wikipedia_page_id": 57071944,
+    "published_date": "2027-01-01",
+    "article_title": "Mae Young Classic (2018)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a single groundbreaking tournament featuring 32 elite female wrestlers from around the globe helped permanently reshape the landscape of modern professional wrestling?"
+  },
+  {
+    "wikipedia_page_id": 56895168,
+    "published_date": "2027-01-01",
+    "article_title": "Harvey Hilbert",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Can you imagine surviving a severe combat head wound in Vietnam only to dedicate your life to healing others through psychotherapy and Zen meditation?"
+  },
+  {
+    "wikipedia_page_id": 54328044,
+    "published_date": "2027-01-01",
+    "article_title": "The Teacher of Literature",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What starts as a cozy romance in Anton Chekhov's classic tale turns into a psychological trap overnight because of a single throwaway comment."
+  },
+  {
+    "wikipedia_page_id": 45492284,
+    "published_date": "2027-01-01",
+    "article_title": "I'm Alive (Elhaida Dani song)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine winning a massive music contest with one song, only to have the composer suddenly withdraw it and force a total reinvention just months before Eurovision!"
+  },
+  {
+    "wikipedia_page_id": 45379583,
+    "published_date": "2027-01-01",
+    "article_title": "The Witch (2015 film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know the director of The Witch built historically accurate 17th-century colonial houses and shot scenes using only natural light and actual candles?"
+  },
+  {
+    "wikipedia_page_id": 43761938,
+    "published_date": "2027-01-01",
+    "article_title": "Philomena Lee",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine spending fifty years carrying heavy secret grief, only to discover your lost child had spent his final days trying to find you at the very place you were separated."
+  },
+  {
+    "wikipedia_page_id": 42793232,
+    "published_date": "2027-01-01",
+    "article_title": "The Spectacular Jihad of Taz Rahim",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a struggling immigrant rapper gets blackmailed by the police to become an undercover counterterrorism informant?"
+  },
+  {
+    "wikipedia_page_id": 41186044,
+    "published_date": "2027-01-01",
+    "article_title": "Michael A. Hess",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a top political lawyer in Washington spent his entire life searching for the mother who was forced to give him up in an Irish convent?"
+  },
+  {
+    "wikipedia_page_id": 37315711,
+    "published_date": "2027-01-01",
+    "article_title": "May Mellanby",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a pioneering 20th-century researcher proved your teeth are actually built by what you eat, specifically calling out Vitamin D and cereals?"
+  },
+  {
+    "wikipedia_page_id": 31043665,
+    "published_date": "2027-01-01",
+    "article_title": "Mari Takano",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine studying composition under the heavyweights of modern classical music, only to craft an abstract opera featuring three synthesizers and a female choir."
+  },
+  {
+    "wikipedia_page_id": 27714917,
+    "published_date": "2027-01-01",
+    "article_title": "Random Harvest",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you spend years married to the love of your life, only to find out she was actually the stranger living right under your nose all along?"
+  },
+  {
+    "wikipedia_page_id": 24565614,
+    "published_date": "2027-01-01",
+    "article_title": "Outlander (book series)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a time-traveling historical romance empire was accidentally sparked by a science fiction television character wearing a kilt?"
+  },
+  {
+    "wikipedia_page_id": 22892661,
+    "published_date": "2027-01-01",
+    "article_title": "Phytophthora kernoviae",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Meet the stealthy plant pathogen named after the ancient name for Cornwall that turns magnificent beech trees and rhododendrons into bleeding timber."
+  },
+  {
+    "wikipedia_page_id": 21573898,
+    "published_date": "2027-01-01",
+    "article_title": "Cassandra Freedman",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine moving to a suburban street just to hunt for a wealthy husband while acting more like a jealous sister than a mother to your famous daughter, Margot Robbie's on-screen parent."
+  },
+  {
+    "wikipedia_page_id": 11156173,
+    "published_date": "2027-01-01",
+    "article_title": "Black Fury (film)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know a 1935 Hollywood film about a brutal coal strike was so politically explosive that several states actually banned it from being screened?"
+  },
+  {
+    "wikipedia_page_id": 9813901,
+    "published_date": "2027-01-01",
+    "article_title": "U.S. Route 31 in Michigan",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a major Michigan highway once required travelers to cross the open water by ferry before a massive bridge changed everything?"
+  },
+  {
+    "wikipedia_page_id": 9091354,
+    "published_date": "2027-01-01",
+    "article_title": "Cherry Chevapravatdumrong",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "How does a Yale psychology major and NYU law graduate end up writing for Family Guy and becoming the ultimate running gag of the show?"
+  },
+  {
+    "wikipedia_page_id": 8834394,
+    "published_date": "2027-01-01",
+    "article_title": "Zieria",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Did you know that an entire genus of fragrant, citrus-scented shrubs practically built its entire empire in Australia while completely skipping the western half of the continent?"
+  },
+  {
+    "wikipedia_page_id": 8309794,
+    "published_date": "2027-01-01",
+    "article_title": "Dupont Plaza Hotel arson",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a bitter labor dispute collides with locked emergency exits and open cans of chafing fuel on New Year's Eve?"
+  },
+  {
+    "wikipedia_page_id": 8258388,
+    "published_date": "2027-01-01",
+    "article_title": "Drapht",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Ever wondered how an iconic Australian hip hop star got his stage name from a humble beer logo on his dad's watch?"
+  },
+  {
+    "wikipedia_page_id": 7952467,
+    "published_date": "2027-01-01",
+    "article_title": "Dresden Academy of Fine Arts",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that one of Europe's most famous art academies features a stunning glass dome right in the middle of town that locals affectionately call the Lemon Squeezer?"
+  },
+  {
+    "wikipedia_page_id": 6069615,
+    "published_date": "2027-01-01",
+    "article_title": "War in Somalia (2006–2009)",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "What happens when a foreign army wins a conventional war in a week, only to lose the entire country to an insurgency two years later?"
+  },
+  {
+    "wikipedia_page_id": 5630446,
+    "published_date": "2027-01-01",
+    "article_title": "Leake and Watts Services",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Would you rewrite your entire life plan and change your name just to inherit a massive multi-hundred-thousand-dollar fortune?"
+  },
+  {
+    "wikipedia_page_id": 4148015,
+    "published_date": "2027-01-01",
+    "article_title": "Jeff Monson",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "An American MMA heavyweight champion and former mental health counselor became a Russian politician and renounced his US citizenship."
+  },
+  {
+    "wikipedia_page_id": 2270005,
+    "published_date": "2027-01-01",
+    "article_title": "Atlantic menhaden",
+    "category": "Nature & Space",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a tiny, oily fish called the Atlantic menhaden might be the actual secret weapon behind the very first Thanksgiving feast?"
+  },
+  {
+    "wikipedia_page_id": 1740278,
+    "published_date": "2027-01-01",
+    "article_title": "Serenade to Music",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine sitting in the audience and weeping purely because a piece of music was too impossibly gorgeous to handle."
+  },
+  {
+    "wikipedia_page_id": 1268800,
+    "published_date": "2027-01-01",
+    "article_title": "Hilla Limann",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine sticking strictly to the rule of law and democratic principles, only for that exact commitment to cost you the presidency and trigger a military coup."
+  },
+  {
+    "wikipedia_page_id": 1157394,
+    "published_date": "2027-01-01",
+    "article_title": "Song Yoon-ah",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know this award-winning South Korean actress was discovered purely by chance while studying cultural anthropology in college?"
+  },
+  {
+    "wikipedia_page_id": 1020888,
+    "published_date": "2027-01-01",
+    "article_title": "Ravello",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know this cliffside Italian village once housed ten times more people than it does today, serving as a powerhouse medieval republic?"
+  },
+  {
+    "wikipedia_page_id": 563299,
+    "published_date": "2027-01-01",
+    "article_title": "Human behavior",
+    "category": "Psychology & Philosophy",
+    "read_time_minutes": 1,
+    "hook": "Did you know your daily choices are secretly pulled by invisible cultural strings and ancient genetic code you never signed up for?"
+  },
+  {
+    "wikipedia_page_id": 430144,
+    "published_date": "2027-01-01",
+    "article_title": "Gene Wilder",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that Gene Wilder's legendary career in comedy started because a doctor told an eight-year-old boy to try and make his ailing mother laugh?"
+  },
+  {
+    "wikipedia_page_id": 384805,
+    "published_date": "2027-01-01",
+    "article_title": "Manhattan Bridge",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that heavy subway trains running on just one side of the Manhattan Bridge actually caused the massive steel structure to twist and tilt sideways for decades?"
+  },
+  {
+    "wikipedia_page_id": 335543,
+    "published_date": "2027-01-01",
+    "article_title": "European Exchange Rate Mechanism",
+    "category": "Society & Economics",
+    "read_time_minutes": 1,
+    "hook": "Did you know a single investor once made over one billion pounds by aggressively betting against the entire British economy?"
+  },
+  {
+    "wikipedia_page_id": 102868,
+    "published_date": "2027-01-01",
+    "article_title": "Brandon Teena",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that the tragic murder of Brandon Teena in a small Nebraska town fundamentally changed how American law enforcement handles hate crimes and transgender safety?"
+  },
+  {
+    "wikipedia_page_id": 92931,
+    "published_date": "2027-01-01",
+    "article_title": "Jean-Bédel Bokassa",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Imagine an ordinary military veteran crowning himself emperor of his own country in a lavish ceremony modeled after Napoleon."
+  },
+  {
+    "wikipedia_page_id": 28406,
+    "published_date": "2027-01-01",
+    "article_title": "Scopes trial",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know the famous Scopes Monkey Trial was entirely staged by a small town just to get on the map?"
+  },
+  {
+    "wikipedia_page_id": 25901,
+    "published_date": "2027-01-01",
+    "article_title": "Roberto Clemente",
+    "category": "Biography",
+    "read_time_minutes": 1,
+    "hook": "Did you know that baseball legend Roberto Clemente was once an Olympic hopeful in track and field before choosing the diamond?"
+  },
+  {
+    "wikipedia_page_id": 16772,
+    "published_date": "2027-01-01",
+    "article_title": "Korean War",
+    "category": "History & Culture",
+    "read_time_minutes": 1,
+    "hook": "Did you know that a split-second decision made by two American colonels using a National Geographic map in 1945 effectively divided a nation and sparked a global conflict?"
+  },
+  {
+    "wikipedia_page_id": 12460,
+    "published_date": "2027-01-01",
+    "article_title": "Green",
+    "category": "Science & Tech",
+    "read_time_minutes": 1,
+    "hook": "Did you know that in historical Europe, green was the ultimate flex for wealthy merchants, while red was strictly reserved for the nobility?"
+  },
+  {
     "wikipedia_page_id": 68645595,
     "published_date": "2026-12-31",
     "article_title": "J. J. McCarthy",
